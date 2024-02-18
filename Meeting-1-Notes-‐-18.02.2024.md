@@ -1,9 +1,9 @@
 # Meeting Details
-_**Where?**_ \ 
+_**Where?**_ 
 > Zoom \
-_**When?**_  \ 
+_**When?**_  
 > 18.02.2024, 20:00 - 20:45 \
-_**Notes by:**_ \
+_**Notes by:**_ 
 > Zeynep Buse Aydın
 ## Attendees
 * Nurullah Uçan
