@@ -2,7 +2,7 @@
 ---
 ## About
 
-Hi, I'm Kaan, a third year computer engineering student. My main interest is on artificial intelligence and machine learning at this time of my education. I also love being occupied with any kind of sports or their analysis in my free time.
+Hi, I'm Kaan, a third year computer engineering student. My main interest is on artificial intelligence and machine learning at this time of my education. I also love being occupied with any kind of sports or any kind of comedy material in my free time.
 
 ---
 
