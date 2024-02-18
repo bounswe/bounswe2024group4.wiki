@@ -25,6 +25,7 @@ Hey, I'm Berat! I'm a junior computer engineering student. In the times I'm not 
 - History (mostly Ottomans these days but also Classical Antiquity)
 - Architecture
 - Science fiction
+- Anything related to Star Wars
 - Board games
 
 ---
