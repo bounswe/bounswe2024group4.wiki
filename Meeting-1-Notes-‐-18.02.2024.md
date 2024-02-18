@@ -1,7 +1,7 @@
 # Meeting Details
-*Where?* Zoom
-*When?* 18.02.2024, 20:00 - 20:45
-*Notes by:* Zeynep Buse Aydın
+*Where?* Zoom \
+*When?* 18.02.2024, 20:00 - 20:45 \
+*Notes by:* Zeynep Buse Aydın \
 *Attendees:*
 * Nurullah Uçan
 * Talha Ordukaya
