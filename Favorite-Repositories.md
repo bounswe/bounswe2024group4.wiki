@@ -70,3 +70,12 @@ The repository hosts a dynamic and active developer community who actively engag
 
 -Nurullah Uçan
 
+---
+
+##[Best-websites-a-programmer-should-visit](https://github.com/sdmg15/Best-websites-a-programmer-should-visit)
+
+This is a very comprehensive repository for people who are interested in programming. In the ReadMe file of this repo there are links to useful resources for topics related to computer science in a very organized manner. The repository is very simple because there is no code file in this repository, the only things users need is the ReadMe file. At the beginning of the file there is a little explanation and below that all the topics are listed. This is a long and comprehensive list which covers topics for every level of proficiency from beginner to advanced. And there are topics like magazine which are only about the sector, therefore this is not only a educative repository. 
+When you click a topics name, you are sent to the content of the header and these contents are comprehensive too. For example, when you click the topic 'Blogs of Developers' you will see a list of blogs which is so long but not too long so that you know these are filtered and you are choosing among good blogs. Also, there is a a one-line info near all the links which explains the content briefly so, you are not doing a blind search. 
+People who would like to contribute or who face problems are welcome to create issues or pull requests in the repo. People are allowed to add links too. There is no public wiki page, but I think it is not necessary for this repo so this is not a problem.
+
+- Bilge Kaan Güneyli
