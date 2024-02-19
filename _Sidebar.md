@@ -9,3 +9,9 @@
 
 ## [Communication Plan](wiki/Communication-Plan)
 
+
+## Meeting Notes
+* [Meeting1 Notes](wiki/Meeting-1-Notes---18.02.2024)
+
+
+
