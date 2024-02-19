@@ -3,6 +3,7 @@
 ## About
 
 Hi, I'm Fatih, currently a 3rd year student in Bogazici University Computer Engineering Department. This is my personal page for the CMPE352 software engineering course. I possess a strong enthusiasm for tackling challenges, adept project management, and delving into diverse areas of coding.
+
 ---
 
 ## Skills
