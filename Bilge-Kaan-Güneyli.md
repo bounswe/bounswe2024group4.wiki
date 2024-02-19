@@ -45,11 +45,6 @@ Hi, I'm Kaan, a third year computer engineering student. My main interest is on 
 | Document the git research | Documentation | 1 hour | - |
 | Research and document my fav repo | Research and Documentation | 1 hour | - |
 | Create my wiki page | Documentation | 30 mins | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
 
 </details>
 
