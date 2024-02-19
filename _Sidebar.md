@@ -8,11 +8,11 @@
 * [Zeynep Buse Aydın](https://github.com/bounswe/bounswe2024group4/wiki/Zeynep-Buse-Ayd%C4%B1n)
 
 
-## [Communication Plan](wiki/Communication-Plan)
+## [Communication Plan](https://github.com/bounswe/bounswe2024group4/wiki/Communication-Plan)
 
 
 ## Meeting Notes
-* [Meeting1 Notes](wiki/Meeting-1-Notes---18.02.2024)
+* [Meeting1 Notes](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-1-Notes-%E2%80%90-18.02.2024)
 
 
 
