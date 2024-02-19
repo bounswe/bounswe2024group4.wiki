@@ -36,16 +36,10 @@ Hi, I am Ceyhun, a third year Computer Engineering student at Bogazici Universit
 
 | Description | Type | Duration | Additional Info |
 |-------------|------|-------|-----------------|
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
+| Attending weekly meeting | Meeting | 1 hour | - |
+| Studying Git | Research | 2 hours | - |
+| Exploring repositories | Research | 1 hour | - |
+| Creating introduction page | Documenting | 30 minutes | - |
 
 </details>
 
@@ -66,6 +60,25 @@ Hi, I am Ceyhun, a third year Computer Engineering student at Bogazici Universit
 | - | - | - | - |
 
 </details>
+
+<details>
+  <summary>Week 3</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| - | - | - | - |
+| - | - | - | - |
+| - | - | - | - |
+| - | - | - | - |
+| - | - | - | - |
+| - | - | - | - |
+| - | - | - | - |
+| - | - | - | - |
+| - | - | - | - |
+| - | - | - | - |
+
+</details>
+
 
 
 
