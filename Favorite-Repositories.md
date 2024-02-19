@@ -22,3 +22,18 @@ It's also a very significant codebase as its widely utilized in the applications
 -Berat Yılmaz
 
 ---
+
+
+## [PyTorch](https://github.com/pytorch/pytorch)
+
+`PyTorch` is a crucial tool in the world of machine learning. It's a popular library for building models, providing an easy and flexible way to work with tensors and create neural networks. With its GPU support and dynamic approach to neural networks, PyTorch stands out for its simplicity and ease of use.
+
+Just like other libraries like TensorFlow, PyTorch integrates well with Python packages like NumPy. It's known for its clear design and the ability to use it naturally with Python, making it a favorite among developers.
+
+Key features include its support for GPUs, dynamic neural network building, and a minimalistic framework that ensures fast performance. PyTorch is widely used in research and applications, and its clean design and ease of extension make it a top choice for many.
+
+The repository is well-documented, actively maintained by a community, and widely trusted for its role in machine learning. Its impact is significant, supporting applications on GPU platforms and influencing millions of developers and researchers globally.
+
+-Fatih Demir
+
+---
