@@ -46,3 +46,17 @@ TensorFlow is a free and open-source software library for machine learning and a
 -Ahmet Batuhan Canlı
 
 ---
+
+## [openai/whisper](https://github.com/openai/whisper)
+
+> Whisper is a general-purpose speech recognition model. It is trained on a large dataset of diverse audio and is also a multitasking model that can perform multilingual speech recognition, speech translation, and language identification.
+
+Firstly, I like this project because it is open source, free and very easy to use. There are lots of tools that can be used to detect the spoken language given an audio file or to transcript the audio file into text, but most of them support not many languages, are expensive or difficult to use. Whisper, on the other hand, is the opposite, it supports many languages and its accuracy is very high.
+
+What I like most about the repository itself is its README. The steps of using Whisper are explained clearly and the schema that describes how Whisper works is very good, the schema makes it easier to understand the mechanism. There are also lots of interesting details and plots about the models that were trained for Whisper.
+
+However, I didn't like the fact that the repository doesn't have Issues tab even though it is an open source project.
+
+-Zeynep Buse Aydın
+
+---
