@@ -60,3 +60,13 @@ However, I didn't like the fact that the repository doesn't have Issues tab even
 -Zeynep Buse Aydın
 
 ---
+
+
+## [microsoft/vscode](https://github.com/microsoft/vscode)
+
+The GitHub repository for VS Code hosts the source code, development processes, and project management of Visual Studio Code, a popular code editor developed by Microsoft. Managed by Microsoft, this repository is an open-source project.
+
+The repository hosts a dynamic and active developer community who actively engage in discussions, contribute pull requests, and offer valuable feedback. Additionally, it includes comprehensive documentation covering various aspects of using and contributing to Visual Studio Code.
+
+-Nurullah Uçan
+
