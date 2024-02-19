@@ -1,4 +1,4 @@
 ###  Group Members
 * [Berat Yılmaz](wiki/Berat-Yılmaz)
-* [Meeting Note Template](wiki/meeting-note-template)
-* [Weekly Effort Template](wiki/weekly-effort-template)
+* [Bilge Kaan Güneyli](wiki/Bilge-Kaan-Güneyli)
+* [Fatih Demir](wiki/Fatih-Demir)
