@@ -5,6 +5,7 @@
 * [Bilge Kaan Güneyli](wiki/Bilge-Kaan-Güneyli)
 * [Fatih Demir](wiki/Fatih-Demir)
 * [Murat Can Kocakulak](wiki/Murat-Can-Kocakulak)
+* [Zeynep Buse Aydın](https://github.com/bounswe/bounswe2024group4/wiki/Zeynep-Buse-Ayd%C4%B1n)
 
 
 ## [Communication Plan](wiki/Communication-Plan)
