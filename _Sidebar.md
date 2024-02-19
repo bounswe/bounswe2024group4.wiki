@@ -1,6 +1,6 @@
-#  Bounswe2024 Group4
+#  BOUNSWE2024 Group4
 
-## Group Members
+## 👥 Group Members
 * [Berat Yılmaz](https://github.com/bounswe/bounswe2024group4/wiki/Berat-Yılmaz)
 * [Bilge Kaan Güneyli](https://github.com/bounswe/bounswe2024group4/wiki/Bilge-Kaan-Güneyli)
 * [Fatih Demir](https://github.com/bounswe/bounswe2024group4/wiki/Fatih-Demir)
@@ -11,17 +11,17 @@
 * [Ahmet Batuhan Canlı](https://github.com/bounswe/bounswe2024group4/wiki/Ahmet-Batuhan-Canlı)
 
 
-## [Communication Plan](https://github.com/bounswe/bounswe2024group4/wiki/Communication-Plan)
+## 📞 [Communication Plan](https://github.com/bounswe/bounswe2024group4/wiki/Communication-Plan)
 
-## Meeting Notes
+## 📝 Meeting Notes
 * [Meeting1 Notes](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-1-Notes-%E2%80%90-18.02.2024)
 
-## Research
+## 🧪 Research
 * [Git Research](https://github.com/bounswe/bounswe2024group4/wiki/Git-Research)
 * [Favorite Repositories](https://github.com/bounswe/bounswe2024group4/wiki/Favorite-Repositories)
 * [Worth Reading](https://github.com/bounswe/bounswe2024group4/wiki/worth-reading)
 
-## Templates
+## 📁 Templates
 * [Group Member Introduction Template](https://github.com/bounswe/bounswe2024group4/wiki/Group-Member-Introduction-Template)
 
 
