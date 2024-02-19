@@ -35,16 +35,12 @@ I am a third-year computer engineering student at Bogazici University. Throughou
 
 | Description | Type | Duration | Additional Info |
 |-------------|------|-------|-----------------|
-| Attend weekly meeting | Meeting | 1 hour | - |
+| Attend Weekly Meeting | Meeting | 1 hour | - |
 | Study Git  | Research  | 2 hours | - |
+| Create Personal Wiki Page | Documentation | 30 minutes | - |
+| Explore GitHub Repositories | Research | 1 hour | - |
 | - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
+
 
 </details>
 
