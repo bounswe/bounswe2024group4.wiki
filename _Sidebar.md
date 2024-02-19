@@ -1,4 +1,4 @@
-#  Group Members
+#  Bounswe2024 Group4
 
 ## Group Members
 * [Berat Yılmaz](wiki/Berat-Yılmaz)
@@ -6,7 +6,3 @@
 * [Fatih Demir](wiki/Fatih-Demir)
 
 
-## Group Members2
-* [Berat Yılmaz](wiki/Berat-Yılmaz)
-* [Bilge Kaan Güneyli](wiki/Bilge-Kaan-Güneyli)
-* [Fatih Demir](wiki/Fatih-Demir)
