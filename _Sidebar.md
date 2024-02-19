@@ -7,6 +7,7 @@
 * [Murat Can Kocakulak](wiki/Murat-Can-Kocakulak)
 * [Zeynep Buse Aydın](https://github.com/bounswe/bounswe2024group4/wiki/Zeynep-Buse-Ayd%C4%B1n)
 * [Nurullah Uçan](wiki/Nurullah-Uçan)
+* [Ceyhun Sonyürek](wiki/Ceyhun-Sonyürek)
 
 
 ## [Communication Plan](https://github.com/bounswe/bounswe2024group4/wiki/Communication-Plan)
