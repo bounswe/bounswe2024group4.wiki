@@ -81,3 +81,14 @@ When you click a topics name, you are sent to the content of the header and thes
 People who would like to contribute or who face problems are welcome to create issues or pull requests in the repo. People are allowed to add links too. There is no public wiki page, but I think it is not necessary for this repo so this is not a problem.
 
 -Bilge Kaan Güneyli
+
+---
+
+
+## [30-Days-Of-React](https://github.com/Asabeneh/30-Days-Of-React)
+
+30 Days of React challenge is a step by step guide for both beginners and advanced developers to learn React in 30 days. Time duration for the challenge is changeable according to pace of learner, denotation of "30 Days" is just for the motivation.
+
+I like this repo because it is easy to read and practical guide to learning React. The repo also helps to improve programming and problem solving skills with practices. 
+
+-Ceyhun Sonyürek
