@@ -40,11 +40,11 @@ Hi, I'm Kaan, a third year computer engineering student. My main interest is on 
 
 | Description | Type | Duration | Additional Info |
 |-------------|------|-------|-----------------|
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
+| Attend the weekly meeting | - | 1 hour | - |
+| Research git | - | 2 hours | - |
+| Document the git research | - | 1 hour | - |
+| Research and document my fav repo | - | 1 hour | - |
+| Create my wiki page | - | 30 mins | - |
 | - | - | - | - |
 | - | - | - | - |
 | - | - | - | - |
