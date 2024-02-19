@@ -1,4 +1,4 @@
-# Zeynep-Buse-Aydın
+# Zeynep Buse Aydın
 ---
 ## About
 
