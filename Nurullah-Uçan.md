@@ -35,8 +35,8 @@
 
 | Description | Type | Duration | Additional Info |
 |-------------|------|-------|-----------------|
-| - | - | - | - |
-| - | - | - | - |
+| Attend weekly meeting | Meeting | 1 hour | - |
+| Study Git  | Research  | 2 hours | - |
 | - | - | - | - |
 | - | - | - | - |
 | - | - | - | - |
