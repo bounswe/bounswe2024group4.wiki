@@ -92,3 +92,12 @@ People who would like to contribute or who face problems are welcome to create i
 I like this repo because it is easy to read and practical guide to learning React. The repo also helps to improve programming and problem solving skills with practices. 
 
 -Ceyhun Sonyürek
+
+## [public-apis](https://github.com/public-apis/public-apis)
+
+As software engineers, we often need to develop applications or projects about a limitless range of topics. During this process, we need to make use of APIs. This is where public APIs like public-apis come in extremely useful. If you are in the development phase of your project or simply not interested in creating your own API and database, they make accessing data super easy.
+
+I really like this repo and I've used it many times before when creating my own projects. No matter what I'm working on or what kind of data I'm looking for, I usually always know I can find it. They cover 51 different main topics such as animals, finance, books, shopping and many more. It's possible to find fun APIs such as ones about cats and dogs as well as more useful ones like Gmail API or Google Analytics API.  Different APIs are categorised and listed under different topics and documentation is clear which makes it easy to navigate. Issues are well managed and repo is updated regularly.
+-Ümmü Sena Özpınar
+
+---
