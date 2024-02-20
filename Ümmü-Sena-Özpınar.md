@@ -38,16 +38,10 @@ Hi! I am Sena, a senior computer engineering student at Bogazici University.
 
 | Description | Type | Duration | Additional Info |
 |-------------|------|-------|-----------------|
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
+| Attend the group meeting | Communication | 1 hour | - |
+| Research git | Research | 2 hours | - |
+| Explore Github and document my favorite repo | Research and documentation | 2 hours | - |
+| Create my personal page | Documentation | 30 mins | - |
 
 </details>
 
