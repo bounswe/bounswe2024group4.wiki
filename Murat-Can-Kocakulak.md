@@ -8,24 +8,24 @@ Hello, I am Murat Can Kocakulak, senior computer engineering student in Bogazici
 
 ## Skills
 
-- skill #1 (e.g a programming language or a soft skill)
-- skill #2 
-- skill #3 
+- Python
+- Java
+
 
 ---
 
 ## Interests
 
-- interest #1 (e.g a field of study or a hobby)
-- interest #2 
-- interest #3 
+- Sport
+- Work
+- Music
 
 ---
 
 ## Contact
-- Email: [my_email@example.com](my_email@example.com)
-- [Github](https://github.com/your-github-account-name-here)
-- [LinkedIn](linkedin-profile-here)
+- Email: [murat.kocakulak@std.bogazici.com](murat.kocakulak@std.bogazici.com)
+- [Github](https://github.com/cankocakulak)
+- [LinkedIn](https://www.linkedin.com/in/murat-can-kocakulak-141702195/)
 
 ---
 
