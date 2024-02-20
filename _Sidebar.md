@@ -9,6 +9,7 @@
 * [Nurullah Uçan](https://github.com/bounswe/bounswe2024group4/wiki/Nurullah-Uçan)
 * [Ceyhun Sonyürek](https://github.com/bounswe/bounswe2024group4/wiki/Ceyhun-Sonyürek)
 * [Ahmet Batuhan Canlı](https://github.com/bounswe/bounswe2024group4/wiki/Ahmet-Batuhan-Canlı)
+* [Ümmü Sena Özpınar](https://github.com/bounswe/bounswe2024group4/wiki/%C3%9Cmm%C3%BC-Sena-%C3%96zp%C4%B1nar)
 
 
 ## 📞 [Communication Plan](https://github.com/bounswe/bounswe2024group4/wiki/Communication-Plan)
