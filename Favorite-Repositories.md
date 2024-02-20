@@ -101,3 +101,9 @@ I really like this repo and I've used it many times before when creating my own 
 -Ümmü Sena Özpınar
 
 ---
+
+## [Roadmap](https://github.com/kamranahmedse/developer-roadmap)
+
+This repo does a comprehensive review and scheming on general parts like backend/frontend/web development, docker, git etc. Thanks to various roadmaps on different topics, it becomes easier to embrace the general perspective of a development process
+
+-Murat Can Kocakulak
