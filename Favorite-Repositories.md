@@ -110,6 +110,6 @@ This repo does a comprehensive review and scheming on general parts like backend
 
 ## [Alamofire](https://github.com/Alamofire/Alamofire)
 
-Alamofire is an elegant HTTP networking library for Swift. It simplifies a variety of tasks related to networking, such as making requests, handling responses, and managing authentication. I am using it for my all projects. It greatly simplifies my work with HTTP requests. It's community is really big, so that I can find any problem that I faced.
+Alamofire is an elegant HTTP networking library for Swift. It simplifies a variety of tasks related to networking, such as making requests, handling responses, and managing authentication. I am using it for my all projects. It greatly simplifies my work with HTTP requests. Its community is really big so I can find any problem that I face.
 
--Your Name
+-Talha Ordukaya
