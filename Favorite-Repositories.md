@@ -39,9 +39,13 @@ The repository is well-documented, actively maintained by a community, and widel
 ---
 
 
-## [TensorFlow](https://github.com/tensorflow/tensorflow)
+## [ML for beginners](https://github.com/microsoft/ML-For-Beginners?tab=readme-ov-file#readme)
 
-TensorFlow is a free and open-source software library for machine learning and artificial intelligence. It can be used across a range of tasks but has a particular focus on training and inference of deep neural networks.
+It serves as a starting point for those with no prior experience with machine learning and looks to build core competencies using Scikit-learn and Python.
+
+Each lesson features supplemental materials including pre- and post-quizzes, written instructions, solutions, assignments, and other resources to complement the hands-on activities.
+
+What I like about it :It's Beginner-Friendly Content,diverse range of Topics and supportive community and documentation
 
 -Ahmet Batuhan Canlı
 
