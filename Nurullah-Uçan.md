@@ -23,7 +23,7 @@ I am a third-year computer engineering student at Bogazici University. Throughou
 ---
 
 ## Contact
-- Email: [nurullah.ucan@std.boun.edu.tr](nurullah.ucan@std.boun.edu.tr) or [nucan1996@gmail.com](nucan1996@gmail.com)
+- Email: [nurullah.ucan@std.boun.edu.tr](mailto:nurullah.ucan@std.boun.edu.tr) or [mailto:nucan1996@gmail.com](nucan1996@gmail.com)
 - [Github](https://github.com/nucan25)
 - [LinkedIn](https://www.linkedin.com/in/nurullah-u%C3%A7an-60668028a)
 
