@@ -25,6 +25,7 @@
 
 ## 📁 Templates
 * [Group Member Introduction Template](https://github.com/bounswe/bounswe2024group4/wiki/Group-Member-Introduction-Template)
+* [Meeting Notes Template](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-Notes-Template)
 
 
 
