@@ -16,8 +16,12 @@ _**Notes by:**_ \
 * Ahmet Batuhan Canlı
 * Zeynep Buse Aydın
 
+# Agenda
+* Communication plan will be decided.
+* The issue structure will be determined.
+* Tasks will be assigned.
 
-# Outcomes
+# Action List
 * We decided that the we will hold weekly meetings on Zoom on *Thursday*s at *19:30*. In those meetings, we will discuss our progress and determine the tasks and their assignees for that week.
 * At each meeting another member will document the meeting notes.
 * Communication plan is determined and can be found [here.](https://github.com/bounswe/bounswe2024group4/wiki/Communication-Plan)
@@ -27,7 +31,7 @@ _**Notes by:**_ \
     * Tasks with high priority are the ones that need to be completed in 2 days, medium priority means the deadline is in 1 week. Low priority tasks do not have a strict deadline.
 * Each issue should have a priority label and -at least one- type label.
 
-# Tasks
+## Tasks
 | Task        | Assignee |
 | ----------- | ----------- |
 | Create the communication plan      | Zeynep Buse Aydın       |
