@@ -20,7 +20,7 @@ _**Notes by:**_ \
 # Action Items
 * Issue template will be created.
 * A Github project will be created to improve managing of tasks.
-* Research will be conducted on Wikidata, linked data, SPARQL semantic queries, mobile, web, and API developments, and these research will be documented.
+* Research will be conducted on Wikidata, linked data, SPARQL semantic queries, mobile, web, and API developments, and this research will be documented.
 
 ## Tasks
 | Task        | Assignee |
