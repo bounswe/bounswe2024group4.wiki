@@ -18,4 +18,3 @@ _**Notes by:**_ \
 | Task        | Assignee |
 | ----------- | ----------- |
 |       |       |
-| Modify README.md | Fatih Demir        |
