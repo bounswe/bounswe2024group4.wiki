@@ -17,6 +17,7 @@
 
 ## 📝 Meeting Notes
 * [Meeting1 Notes](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-1-Notes-%E2%80%90-18.02.2024)
+* [Meeting2 Notes](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-2-Notes-%E2%80%90-03.03.2024)
 
 ## 🧪 Research
 * [Git Research](https://github.com/bounswe/bounswe2024group4/wiki/Git-Research)
