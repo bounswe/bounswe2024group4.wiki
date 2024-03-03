@@ -18,7 +18,9 @@ _**Notes by:**_ \
 - Lecturer's look ahead message will be discussed and its related tasks will be distributed.
 
 # Action Items
-* 
+* Issue template will be created.
+* A Github project will be created to improve managing of tasks.
+* Research will be conducted on Wikidata, linked data, SPARQL semantic queries, mobile, web, and API developments, and these research will be documented.
 
 ## Tasks
 | Task        | Assignee |
