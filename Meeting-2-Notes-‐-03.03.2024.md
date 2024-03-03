@@ -25,4 +25,9 @@ _**Notes by:**_ \
 ## Tasks
 | Task        | Assignee |
 | ----------- | ----------- |
-|       |       |
+|Create an issue template       |Fatih Demir       |
+|Create a meeting notes template | Zeynep Buse Aydın |
+|Add an estimation column to effort tracker | Berat Yılmaz | 
+|Create a project | Can Kocakulak |
+|Create a document for mobile development | Nurullah Uçan | 
+|Create a document for rest of topics mentioned above | TBD |
