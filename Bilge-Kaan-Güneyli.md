@@ -20,9 +20,9 @@ Hi, I'm Kaan, a third year computer engineering student. My main interest is on 
 - AI and ML
 - Time series analysis
 - Semantic search 
-- Turkish stock market
-- Sports and analysis
-- Close-up magic
+- Full-stack development
+- Trading
+- Sports
 - Sitcoms
 
 ---
