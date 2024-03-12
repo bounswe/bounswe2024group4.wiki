@@ -54,14 +54,24 @@ Hi, I'm Kaan, a third year computer engineering student. My main interest is on 
 | Description | Type | Duration | Additional Info |
 |-------------|------|-------|-----------------|
 | - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
+
+</details>
+
+<details>
+  <summary>Week 3</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Attend the weekly meeting | Communication | 30 mins | - |
+
+</details>
+
+<details>
+  <summary>Week 4</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Attend the first weekly meeting | Communication | 1 hour | - |
+| Attend the second weekly meeting | Communication | 1.30 hour | - |
 
 </details>
