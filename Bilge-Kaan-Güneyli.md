@@ -75,3 +75,13 @@ Hi, I'm Kaan, a third year computer engineering student. My main interest is on 
 | Attend the second weekly meeting | Communication | 1.30 hour | - |
 
 </details>
+
+<details>
+  <summary>Week 5</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Document the system requirements for search constraints |  | 10 mins | - |
+| | | | - |
+
+</details>
