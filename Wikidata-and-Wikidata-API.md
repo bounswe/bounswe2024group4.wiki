@@ -12,7 +12,7 @@ Wikidata is a free and open knowledge base which is maintained by Wikidata edito
 **Comprehensive Data:** Wikidata tries to hold as much data as possible under a subject and it is successful at doing this.
 
 ## How Does Wikidata Operate
-Data is maintained by human editor or automatic bots which update statistics.
+Data is maintained by human editors or automatic bots which update statistics.
 Data is Wikidata mainly consists of items with unique identifiers which start with the letter Q followed by a number. This item contains a description and properties. Description is the main text which basically explains what the item is. Properties are specifications of the item. One item can consists of so many properties which can be linked to different data from Wikidata. For example, in the Wikidata page for [Lebron James](https://www.wikidata.org/wiki/Q36159), member of sports team is one of our properties and it contains links to all pages James has played for in the NBA and it also contains some specifications as start time and end time.
 
 ## Wikidata Query Service
