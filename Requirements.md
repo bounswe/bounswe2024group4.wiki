@@ -47,7 +47,11 @@
 
 <details><summary>1.2.1 Teams page </summary>
 
-- 1.2.1.1 req
+- 1.2.1.1 The teams page should display the posts of users about the teams.
+- 1.2.1.2 The teams page should refresh automatically to show the latest posts.
+- 1.2.1.3 The teams page should feature a scroll option for viewing older posts.
+- 1.2.1.4 The teams page should maintain acceptable refresh and loading times for posts, images, videos, and external links.
+
 
 </details>
 
