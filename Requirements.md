@@ -57,13 +57,13 @@
 
 <details><summary>1.2.2 Team pages </summary>
 
-- 1.2.2.1 req
+- 1.2.2.1 Each team's page should showcase relevant information about that team.
 
 </details>
 
 <details><summary>1.2.3 Player pages </summary>
 
-- 1.2.3.1 req
+- 1.2.3.1 Each player's page should showcase relevant information about that player.
 
 </details>
 
