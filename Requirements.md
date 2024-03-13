@@ -45,25 +45,31 @@
 
 ### 1.2 System requirements
 
-<details><summary>1.2.1 Teams page </summary>
+<details><summary>1.2.1 Main page </summary>
 
-- 1.2.1.1 The teams page should display the posts of users about the teams.
-- 1.2.1.2 The teams page should refresh automatically to show the latest posts.
-- 1.2.1.3 The teams page should feature a scroll option for viewing older posts.
-- 1.2.1.4 The teams page should maintain acceptable refresh and loading times for posts, images, videos, and external links.
+- 1.2.1.1 The main page should display the posts of users about the teams and the players.
+- 1.2.1.2 The main page should refresh automatically to show the latest posts.
+- 1.2.1.3 The main page should feature a scroll option for viewing older posts.
+- 1.2.1.4 The main page should maintain acceptable refresh and loading times for posts, images, videos, and external links.
 
 
 </details>
 
-<details><summary>1.2.2 Players page </summary>
+<details><summary>1.2.2 Team pages </summary>
 
 - 1.2.2.1 req
 
 </details>
 
-<details><summary>1.2.3 Search constraints </summary>
+<details><summary>1.2.3 Player pages </summary>
 
 - 1.2.3.1 req
+
+</details>
+
+<details><summary>1.2.4 Search constraints </summary>
+
+- 1.2.4.1 req
 
 </details>
 
