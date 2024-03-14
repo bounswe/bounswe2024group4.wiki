@@ -3,3 +3,12 @@
 - Should the members be able to follow or befriend each other?
 
 - Should the application support many languages, if yes, which languages?
+
+- What details should be presented on the pages dedicated to teams and players?
+
+
+
+
+
+
+
