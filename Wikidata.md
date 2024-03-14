@@ -1,4 +1,4 @@
-//TODO: Wikidata API part
+//TODO: Wikidata API
 ## What is Wikidata
 Wikidata is a free and open knowledge base which is maintained by Wikidata editors and also automatic bots. Wikidata assist Wikipedia and other Wikimedia services with easily maintainable and nicely structured information.
 
