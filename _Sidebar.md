@@ -18,10 +18,10 @@
 ## 📞 [Communication Plan](https://github.com/bounswe/bounswe2024group4/wiki/Communication-Plan)
 
 ## 📝 Meeting Notes
-* [Meeting1 Notes](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-1-Notes-%E2%80%90-18.02.2024)
-* [Meeting2 Notes](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-2-Notes-%E2%80%90-03.03.2024)
-* [Meeting3 Notes](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-3-Notes-%E2%80%90-07.03.2024)
 * [Meeting4 Notes](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-4-Notes-%E2%80%90-10.03.2024)
+* [Meeting3 Notes](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-3-Notes-%E2%80%90-07.03.2024)
+* [Meeting2 Notes](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-2-Notes-%E2%80%90-03.03.2024)
+* [Meeting1 Notes](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-1-Notes-%E2%80%90-18.02.2024)
 
 ## 🧪 Research
 * [Git Research](https://github.com/bounswe/bounswe2024group4/wiki/Git-Research)
