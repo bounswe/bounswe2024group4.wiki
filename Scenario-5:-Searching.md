@@ -1,0 +1,17 @@
+## BAŞLIK
+***
+### Persona
+- **Name:** Orkun Özdemir
+- **Age:** 16
+- **Occupation:** High school student
+- **Background:** Orkun is high school student who loves all sports, especially basketball. Orkun loves talking about the NBA with others and has the ability to make great comments about the games and players. He dreams about becoming a basketball journalist.
+
+### Scenario
+- One day browsing on the internet to find some information about the NBA, Orkun finds our webpage. While trying to figure out whether he likes the page or not before signing up, he finds the search bar.
+
+- Orkun types ``Los Angeles Lakers`` on the search bar, to see what will be returned. He sees a team page which contains the main information about the Lakers and some user entries about the team below.
+
+- Trying to find out more he searchs for a player but this time he doesn't type the full name, he just types ``Kyrie`` and sees the player page for Kyrie Irving because this was the most semantically relevant result among players and teams and user entries below.
+
+- He continues with looking for information about one of the last nights games he types ``Boston - Phoenix``. In return of that query he actually sees many user comments about the game and decides that he loves our page.
+  
