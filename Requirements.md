@@ -1,8 +1,13 @@
 ## Glossary
 
--
--
--
+- User:
+- Member:
+- Guest:
+- Main Page:
+- Post:
+- Team:
+- Player:
+- Platform:
 
 ---
 
