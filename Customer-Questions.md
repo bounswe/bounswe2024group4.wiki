@@ -12,6 +12,8 @@
 
 - What is the expected number of users? How much responsiveness do you need?
 
+- What color palette would you like us to use in the user interface?
+
 
 
 
