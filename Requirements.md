@@ -38,7 +38,7 @@
 
 - 1.1.1.3.1 Members shall be able to do all the activities listed in the 1.1.2.1 Guest activities section.
 - 1.1.1.3.2 Members shall be able to create posts containing text, images and videos.
-- 1.1.3.2.3 Members should be able to like and comment on other member posts.
+- 1.1.3.2.3 Members should be able to like and comment on other member posts, and should be able to like other user's comments.
 
 </details>
 
