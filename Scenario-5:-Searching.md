@@ -1,7 +1,7 @@
-## BAŞLIK
-***
+## 
+*** Start of a NBA Journalist's Career: Orkun Finds his NBA Forum
 ### Persona
-- **Name:** Orkun Kural
+- **Name:** Orkun Colakoglu
 - **Age:** 16
 - **Occupation:** High school student
 - **Background:** Orkun is high school student who loves all sports, especially basketball. Orkun loves talking about the NBA with others and has the ability to make great comments about the games and players. He dreams about becoming a basketball journalist.
@@ -17,6 +17,6 @@
 
 - After that he starts to create different inputs like `dunk` and sees user comments about nice slam dunks happened in the last night. As he keeps scrolling down, he observes that he is starting see comment about previous games. As surfing through these comments he sees that some player or team names are links that he can click which send him to the related Wikidata page which contains more detailed information.
 
-- Finally, just to have some fun, he types irrelevant words and finds some comments that include the same word or some similar words and he decides that he loves our website.
+- Finally, just to have some fun, he types irrelevant words and finds some comments that include the same words or some similar words and he decides that he has found the true platform to share his opinions about the games.
 
 **Note:** Despite this scenario is created using an unregistered user, searching works the same for registered or unregistered users. So, if the user had registered before starting to search, they would have had the exact same experience.
