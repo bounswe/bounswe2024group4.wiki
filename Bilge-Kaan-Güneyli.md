@@ -28,7 +28,7 @@ Hi, I'm Kaan, a third year computer engineering student. My main interest is on 
 ---
 
 ## Contact
-- Email: [bilge.guneyli@std.bogazici.edu.tr](bilge.guneyli@std.bogazici.edu.tr)
+- Email: [bilge.guneyli@std.bogazici.edu.tr](bilge.guneyli@std.bogazici.edu.tr) / [bkaanguneyli@gmail.com](bkaanguneyli@gmail.com)
 - [Github](https://github.com/kaanguneyli)
 - [LinkedIn](https://linkedin.com/bilge-kaan-guneyli)
 
@@ -84,5 +84,6 @@ Hi, I'm Kaan, a third year computer engineering student. My main interest is on 
 | Document the system requirements for search constraints | Deliverable | 10 mins | - |
 | Research and document Wikidata page | Documentation | 45 mins | - |
 | Attend the weekly meeting | Communication | 1.10 hours | - |
+| Create the search scenario page | Deliverable | 1.15 hour | - |
 
 </details>
