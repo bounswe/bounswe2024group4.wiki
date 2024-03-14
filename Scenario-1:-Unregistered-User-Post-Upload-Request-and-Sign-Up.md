@@ -1,0 +1,16 @@
+## Defending the Legend: Emre's Passionate Defense of Stephen Curry
+
+### Persona
+- **Name:** Emre Johnson
+- **Age:** 23
+- **Occupation:** College Student & Biggest Stephen Curry Fan
+- **Background:** Emre is a die-hard NBA fan, particularly passionate about the Golden State Warriors and their star player, Stephen Curry. He's studying industrial engineering in college but his actual dream is working in the sports industry one day. Emre spends most of his free time watching NBA games, analyzing player performances, and engaging with other fans on social media platforms.
+
+### Scenario
+- Emre's friend, Alp, a fellow NBA enthusiast, reaches out to him one evening. Alp mentions that he stumbled upon some negative posts about Stephen Curry while browsing an NBA forum earlier in the day. As a staunch supporter of Stephen Curry and the Golden State Warriors, Emre feels a mix of disappointment and frustration upon hearing about the negative posts. He's deeply invested in Curry's success and finds it unsettling to hear such criticism directed towards his favorite player. Motivated by his unwavering loyalty to Stephen Curry and his desire to defend his idol, Emre decides to take action. He decides to visit that platform, and create a post where he can explain everyone why Stephen Curry is the G.O.A.T. 
+
+- Emre navigates to the platform. 
+- After clicking on the "Create a Post" button, Emre encounters a message indicating that he needs to be registered to post. 
+- Understanding the necessity, he proceeds to sign up without hesitation.
+- Emre goes to the sign up page, quickly fills out the registration form, providing a unique user name (goat_curry), his email address (emre_johnson@boun.edu.tr), and a password (123Nba*).
+- After verifying his email address with the verification email sent to him, Emre gains access to the NBA platform as a registered user. He feels a sense of determination and urgency as he prepares to share his passionate argument in support of Stephen Curry.
