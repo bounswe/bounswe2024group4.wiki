@@ -19,5 +19,4 @@
 
 - Finally, just to have some fun, he types irrelevant words and finds some comments that include the same word or some similar words and he decides that he loves our website.
 
-#### Note
-- Despite this scenario is created using an unregistered user, searching works the same for registered or unregistered users. So, if Orkun had registered before starting to search, he would have had the exact same experience.
+**Note:** Despite this scenario is created using an unregistered user, searching works the same for registered or unregistered users. So, if the user had registered before starting to search, they would have had the exact same experience.
