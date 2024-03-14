@@ -1,7 +1,7 @@
 ## BAŞLIK
 ***
 ### Persona
-- **Name:** Orkun Özdemir
+- **Name:** Orkun Colakoğlu
 - **Age:** 16
 - **Occupation:** High school student
 - **Background:** Orkun is high school student who loves all sports, especially basketball. Orkun loves talking about the NBA with others and has the ability to make great comments about the games and players. He dreams about becoming a basketball journalist.
