@@ -6,6 +6,8 @@
 
 - What details should be presented on the pages dedicated to teams and players?
 
+- Should we enter data related to past, such as team histories?
+
 
 
 
