@@ -14,6 +14,10 @@
 
 - What color palette would you like us to use in the user interface?
 
+- Is the information we present in the team and player pages sufficient, if not, what can be improved?
+
+- What should the layout look like? What information or content should be in focus?
+
 
 
 
