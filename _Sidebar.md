@@ -15,7 +15,7 @@
 ## 🏗️ Project
 * [Requirements](https://github.com/bounswe/bounswe2024group4/wiki/Requirements)
 * [Scenario 1](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-1:-Unregistered-User-Post-Upload-Request-and-Sign-Up)
-* [Scenario 5]()
+* [Scenario 5](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-5:-Searching)
 
 ## 📞 [Communication Plan](https://github.com/bounswe/bounswe2024group4/wiki/Communication-Plan)
 
