@@ -82,6 +82,7 @@ Hi, I'm Kaan, a third year computer engineering student. My main interest is on 
 | Description | Type | Duration | Additional Info |
 |-------------|------|-------|-----------------|
 | Document the system requirements for search constraints | Deliverable | 10 mins | - |
-| | | | - |
+| Research and document Wikidata page | Documentation | 45 mins | - |
+| Attend the weekly meeting | Communication | 1.10 hours | - |
 
 </details>
