@@ -20,4 +20,5 @@ There are different ways to make use of Wikidata such as built-in tools and exte
 
 ## Resources
 [Wikidata Introduction Page](https://www.wikidata.org/wiki/Wikidata:Introduction)
+
 [Wikidata Main Page](https://www.wikidata.org/wiki/Main_Page)
