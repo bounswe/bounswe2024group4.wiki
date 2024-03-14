@@ -13,7 +13,11 @@
 
 - Trying to find out more he searchs for a player but this time he doesn't type the full name, he just types ``Kyrie`` and sees the player page for Kyrie Irving because this was the most semantically relevant result among players and teams and user entries below.
 
-- He continues with looking for information about one of the last nights games he types ``Boston - Phoenix``. In return of that query he actually sees many user comments about the game and decides that he loves our page.
+- He continues with looking for information about one of the last nights games he types ``Boston - Phoenix``. In return of that query he actually sees many user comments about the game.
 
-**Note:** Despite this scenario is created using an unregistered user, searching works the same for registered or unregistered users.
-  
+- After that he starts to create different inputs like `dunk` and sees user comments about nice slam dunks happened in the last night. As he keeps scrolling down, he observes that he is starting see comment about previous games. As surfing through these comments he sees that some player or team names are links that he can click which send him to the related Wikidata page which contains more detailed information.
+
+- Finally, just to have some fun, he types irrelevant words and finds some comments that include the same word or some similar words and he decides that he loves our website.
+
+#### Note
+- Despite this scenario is created using an unregistered user, searching works the same for registered or unregistered users. So, if Orkun had registered before starting to search, he would have had the exact same experience.
