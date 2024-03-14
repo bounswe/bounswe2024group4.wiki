@@ -30,6 +30,8 @@ See how we plan to communicate [here](https://github.com/bounswe/bounswe2024grou
 * [Git Research](https://github.com/bounswe/bounswe2024group4/wiki/Git-Research)
 * [Favorite Repositories](https://github.com/bounswe/bounswe2024group4/wiki/Favorite-Repositories)
 * [Worth Reading](https://github.com/bounswe/bounswe2024group4/wiki/worth-reading)
+* [Mobile Application Development](https://github.com/bounswe/bounswe2024group4/wiki/Mobile-Application-Development)
+* [Web Application Development](https://github.com/bounswe/bounswe2024group4/wiki/Web-Application-Development)
 
 ## 📁 Templates
 * [Group Member Introduction Template](https://github.com/bounswe/bounswe2024group4/wiki/Group-Member-Introduction-Template)
