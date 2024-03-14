@@ -1,5 +1,5 @@
 ##  Start of a NBA Journalist's Career: Orkun Finds his NBA Forum
-***
+
 ### Persona
 - **Name:** Orkun Colakoglu
 - **Age:** 16
