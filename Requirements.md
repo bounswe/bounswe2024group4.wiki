@@ -79,6 +79,14 @@
 
 </details>
 
+<details><summary>1.2.5 Posts </summary>
+
+- 1.2.5.1 Posts shall support having text, images, and videos and contain user-curated content.
+- 1.2.5.2 Posts shall have redirections to information pages about teams and players.
+- 1.2.5.3 The redirections to information pages shall be created by the system and shall trigger when a certain keyword (e.g. Player name, team name) is present in the content of a post. 
+
+</details>
+
 ## 2. Non-functional requirements
 
 <details><summary>2.1 Accessibility & Availability </summary>
