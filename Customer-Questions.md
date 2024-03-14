@@ -8,6 +8,8 @@
 
 - Should we enter data related to past, such as team histories?
 
+- In which platforms should the application be available, web, Android and/or IOS?
+
 
 
 
