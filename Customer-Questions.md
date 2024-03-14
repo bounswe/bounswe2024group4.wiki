@@ -10,6 +10,8 @@
 
 - In which platforms should the application be available, web, Android and/or IOS?
 
+- What is the expected number of users? How much responsiveness do you need?
+
 
 
 
