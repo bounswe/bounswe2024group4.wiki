@@ -14,4 +14,6 @@
 - Trying to find out more he searchs for a player but this time he doesn't type the full name, he just types ``Kyrie`` and sees the player page for Kyrie Irving because this was the most semantically relevant result among players and teams and user entries below.
 
 - He continues with looking for information about one of the last nights games he types ``Boston - Phoenix``. In return of that query he actually sees many user comments about the game and decides that he loves our page.
+
+**Note:** Despite this scenario is created using an unregistered user, searching works the same for registered or unregistered users.
   
