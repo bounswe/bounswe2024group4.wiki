@@ -1,0 +1,18 @@
+## Confusion of Adem Elmas: Commenting on a Confusing Post
+
+### Persona
+- **Name:** Adem Elmas
+- **Age:** 26
+- **Occupation:** Motorcycle courier
+- **Background:** Adem grew up playing basketball with his friends from the neighborhood, and he and his friends used to stay up way late in the night to watch NBA games so that they can pretend like they are their favorite players. They all wanted to be a NBA player once they grow up, but only Adem did some progress on this path, and actually got accepted into the youth basketball team of his municipality later on, the Akşemseddin Belediyespor Youth Team. Even though he was a promising player, life got in the way, and he got injured. After his high school days, his interest in NBA mostly transformed into watching the games so that he can place bets on them, yet he still enjoys them as they remind him of his childhood and he watches them regularly. He also frequents this NBA forum on his phone, scrolling whenever he is idling between the takeout deliveries, so that he can stay up to date and be informed about the recent developments.
+
+### Scenario
+- While scrolling through the feed, Adem stumbles upon the following post with only an image attached.
+
+<p align="center">
+  <img src="https://github.com/bounswe/bounswe2024group4/assets/70844497/6e9ff140-5901-4d20-9f24-ab3e84c152a4" width="500" />
+</p>
+
+- Confused about this post as he can't make sense of it, Adem taps on the comment section icon to see what other people said about the post. 
+- He sees a list of text comments ordered from the top to bottom, seemingly only repeating "chicago bulls". His confusion heightens when he notices the high like counts of these nonsense comments repeating the name of a famous NBA team, shown below the like icon. 
+- As he can't make sense of the content or the comments, he decides to make a comment of his own and he taps the text box below of the comments section, and the keyboard of his phone pops up and he types the following text: "i don't understand this, what is this?" and he taps the send icon so that the comment is registered and displayed to other users.
