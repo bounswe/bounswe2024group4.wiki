@@ -7,6 +7,7 @@
 - **Background:** Adem grew up playing basketball with his friends from the neighborhood, and he and his friends used to stay up way late in the night to watch NBA games so that they can pretend like they are their favorite players. They all wanted to be a NBA player once they grow up, but only Adem did some progress on this path, and actually got accepted into the youth basketball team of his municipality later on, the Akşemseddin Belediyespor Youth Team. Even though he was a promising player, life got in the way, and he got injured. After his high school days, his interest in NBA mostly transformed into watching the games so that he can place bets on them, yet he still enjoys them as they remind him of his childhood and he watches them regularly. He also frequents this NBA forum on his phone, scrolling whenever he is idling between the takeout deliveries, so that he can stay up to date and be informed about the recent developments.
 
 ### Scenario
+- Adem opens his mobile app where he is already signed in as he frequents the app to read people's posts about NBA.
 - While scrolling through the feed, Adem stumbles upon the following post with only an image attached.
 
 <p align="center">
