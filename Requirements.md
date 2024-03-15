@@ -1,8 +1,8 @@
 ## Glossary
 
-- User:Individual that interacts with the software to perform tasks, access information, or utilize its features.
-- Member:Member is a user who has previously signed up
-- Guest:Guest is a user who use the software without signing up
+- **User**:Individual that interacts with the software to perform tasks, access information, or utilize its features.
+- **Member**:Member is a user who has previously signed up
+- **Guest**:Guest is a user who use the software without signing up
 - Main Page:
 - Post:
 - Team:
