@@ -17,4 +17,7 @@
 - Confused about this post as he can't make sense of it, Adem taps on the comment section icon to see what other people said about the post. 
 - He sees a list of text comments ordered from the top to bottom, seemingly only repeating "chicago bulls". 
 - His confusion heightens when he notices the high like counts of these nonsense comments repeating the name of a famous NBA team, shown below the like icon. 
-- As he can't make sense of the content or the comments, he decides to make a comment of his own and he taps the text box below of the comments section, and the keyboard of his phone pops up and he types the following text: "i don't understand this, what is this?" and he taps the send icon so that the comment is registered and displayed to other users.
+- As he can't make sense of the content or the comments, he decides to make a comment of his own and he taps the text box below of the comments section.
+
+- Keyboard of his phone pops up and he types the following text: "i don't understand this, what is this?".
+- He taps the send icon so that the comment is registered and displayed to other users.
