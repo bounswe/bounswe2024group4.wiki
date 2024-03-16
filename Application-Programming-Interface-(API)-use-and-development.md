@@ -21,16 +21,16 @@ While the data transfer will differ depending on the web service being used, the
 * **Travel booking comparisons:** Travel booking sites aggregate thousands of flights, showcasing the cheapest options for every date and destination. APIs enable this service by providing application users access to the latest information about availability from hotels and airlines.
 * **Internet of Things (IoT):** These “smart devices” offer added functionality, such as internet-enabled touchscreens and data collection, through APIs. For example, a smart fridge can connect to recipe applications or take and send notes to mobile phones through text message.
 ## Steps to develop an API
-1. Define Clear API Objectives and Goals
-2. Use Meaningful and Consistent Naming Conventions
-3. Version Your APIs to Maintain Backward Compatibility
-4. Implement Proper Authentication and Authorization Mechanisms
-5. Document Your APIs Comprehensively
-6. Provide Descriptive Error Messages and Status Codes
-7. Validate Input Data and Handle Validation Errors
-8. Optimize API Endpoints for Performance and Scalability
-9. Implement Rate Limiting and Throttling to Prevent Abuse
-10. Use Appropriate HTTP Methods (GET, POST, PUT, DELETE) for CRUD Operations
+1. **Define Clear API Objectives and Goals**:Every successful API starts with a clear purpose. Define the objectives and goals of your API project before writing a single line of code. What problem does your API solve, and who are the intended users? 
+2. **Use Meaningful and Consistent Naming Conventions**:Choosing meaningful and consistent naming conventions for your API endpoints, methods, and data structures is essential. It makes your API more intuitive and user-friendly, reducing the learning curve for developers interacting with it.
+3. **Version Your APIs to Maintain Backward Compatibility**:As your API evolves, it’s critical to maintain backward compatibility with existing clients. Versioning your API allows you to make changes and improvements without breaking the functionality for users of older versions.
+4. **Implement Proper Authentication and Authorization Mechanisms**:Security should be a top priority in API development. Implement robust authentication and authorization mechanisms to ensure that only authorized users can access your API’s endpoints.
+5. **Document Your APIs Comprehensively**:Comprehensive and well-maintained documentation is the lifeblood of any API. It serves as a reference guide for developers, making it easier for them to understand how to use your API effectively. Include clear examples, use cases, and details about endpoints, requests, and response formats.
+6. **Provide Descriptive Error Messages and Status Codes**:Users should receive informative error messages and status codes when something goes wrong in an API request. Well-documented error responses help developers quickly identify and resolve issues, improving the overall user experience.
+7. **Validate Input Data and Handle Validation Errors**:Input data validation is essential for the security and reliability of your API. Validate user input to prevent common security vulnerabilities like SQL injection and cross-site scripting. Ensure that you handle validation errors and provide meaningful feedback to users.
+8. **Optimize API Endpoints for Performance and Scalability**:API performance can significantly impact the user experience. Optimize your API endpoints for speed and scalability. Use techniques like caching, pagination, and asynchronous processing to enhance performance while ensuring your API can handle increasing loads of user requests.
+9. **Implement Rate Limiting and Throttling to Prevent Abuse**:To prevent abuse or overuse of your API, implement rate limiting and throttling. Set limits on the number of API requests a user or client can make within a specific time frame. This helps maintain fair usage and protects your API from abuse.
+10. **Use Appropriate HTTP Methods (GET, POST, PUT, DELETE) for CRUD Operations**:Follow the HTTP methods (GET, POST, PUT, DELETE) convention for Create, Read, Update, Delete operations. This aligns your API with standard practices, making it more intuitive for other developers to work with.
 ## Sources
 * [astera](https://www.astera.com/type/blog/api-development/)
 * [ibm](https://www.ibm.com/topics/api)
