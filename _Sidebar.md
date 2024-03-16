@@ -33,6 +33,7 @@
 * [Git Research](https://github.com/bounswe/bounswe2024group4/wiki/Git-Research)
 * [Favorite Repositories](https://github.com/bounswe/bounswe2024group4/wiki/Favorite-Repositories)
 * [Worth Reading](https://github.com/bounswe/bounswe2024group4/wiki/worth-reading)
+* [Similar Projects](https://github.com/bounswe/bounswe2024group4/wiki/Similar-Projects)
 * [Mobile Application Development](https://github.com/bounswe/bounswe2024group4/wiki/Mobile-Application-Development)
 * [Web Application Development](https://github.com/bounswe/bounswe2024group4/wiki/Web-Application-Development)
 * [Wikidata](https://github.com/bounswe/bounswe2024group4/wiki/Wikidata)
