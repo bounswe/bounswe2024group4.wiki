@@ -5,8 +5,8 @@
 - **Guest**:Guest is a user who use the software without signing up
 - Main Page:
 - Post:
-- Team:
-- Player:
+- Team: A team in NBA league that has its own page which can be found relevant information about the team.
+- Player: A player in NBA league that has his own page which can be found relevant information about the player.
 - Platform:
 
 ---
@@ -66,13 +66,13 @@
 
 <details><summary>1.2.2 Team pages </summary>
 
-- 1.2.2.1 Each team's page should showcase relevant information about that team.
+- 1.2.2.1 Each team's page should showcase which conference the team is playing in, head coach of the team, team's stadium and location.
 
 </details>
 
 <details><summary>1.2.3 Player pages </summary>
 
-- 1.2.3.1 Each player's page should showcase relevant information about that player.
+- 1.2.3.1 Each player's page should showcase which teams the player had played for, player's current team, position, jersey number, height, age and social media account.
 
 </details>
 
