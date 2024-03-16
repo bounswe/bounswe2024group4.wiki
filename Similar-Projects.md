@@ -10,11 +10,11 @@ Below are the websites that we will explore and the compare to our project. Some
 
 - [Basketballforum](https://www.basketballforum.com/)
 - [Hoops.com](https://www.hoops.com.au/)
-- (https://www.interbasket.net/forums/forum)
-- (https://forums.realgm.com/boards/viewforum.php?f=243)
-- (https://pregame.com/pregame-forums/p/main-forums)
-- (https://www.spurstalk.com/)
-- (http://www.insidehoops.com/forum/forumdisplay.php?2-NBA-Forum)
+- [Interbasket Bulletin](https://www.interbasket.net/forums/forum)
+- [RealGM](https://forums.realgm.com/boards/viewforum.php?f=243)
+- [Pregame](https://pregame.com/pregame-forums/p/main-forums)
+- [SpursTalk](https://www.spurstalk.com/)
+- [InsideHoops](http://www.insidehoops.com/forum/forumdisplay.php?2-NBA-Forum)
 
 ## Comparison
 
