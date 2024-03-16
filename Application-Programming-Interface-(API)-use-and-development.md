@@ -20,3 +20,17 @@ While the data transfer will differ depending on the web service being used, the
 * **Universal logins:** A popular API example is the function that enables people to log in to websites by using their Facebook, Twitter or Google profile login details. This convenient feature allows any website to leverage an API from one of the more popular services for quick authentication. This capability helps save them the time and hassle of setting up a new profile for every web application or new membership.
 * **Travel booking comparisons:** Travel booking sites aggregate thousands of flights, showcasing the cheapest options for every date and destination. APIs enable this service by providing application users access to the latest information about availability from hotels and airlines.
 * **Internet of Things (IoT):** These “smart devices” offer added functionality, such as internet-enabled touchscreens and data collection, through APIs. For example, a smart fridge can connect to recipe applications or take and send notes to mobile phones through text message.
+## Steps to develop an API
+1. Define Clear API Objectives and Goals
+2. Use Meaningful and Consistent Naming Conventions
+3. Version Your APIs to Maintain Backward Compatibility
+4. Implement Proper Authentication and Authorization Mechanisms
+5. Document Your APIs Comprehensively
+6. Provide Descriptive Error Messages and Status Codes
+7. Validate Input Data and Handle Validation Errors
+8. Optimize API Endpoints for Performance and Scalability
+9. Implement Rate Limiting and Throttling to Prevent Abuse
+10. Use Appropriate HTTP Methods (GET, POST, PUT, DELETE) for CRUD Operations
+##Sources
+[astera](https://www.astera.com/type/blog/api-development/)
+[ibm](https://www.ibm.com/topics/api)
