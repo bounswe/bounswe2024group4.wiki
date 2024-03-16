@@ -5,8 +5,8 @@
 - **Guest**:Guest is a user who use the software without signing up
 - Main Page:
 - Post:
-- Team: A team in NBA league that has its own page which can be found relevant information about the team.
-- Player: A player in NBA league that has his own page which can be found relevant information about the player.
+- Team: A team in NBA league that has its own page in which relevant information about the team can be found.
+- Player: A player in NBA league that has his own page in which relevant information about the player can be found.
 - Platform:
 
 ---
