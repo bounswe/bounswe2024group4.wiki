@@ -85,5 +85,6 @@ Hi, I'm Kaan, a third year computer engineering student. My main interest is on 
 | Research and document Wikidata page | Documentation | 45 mins | - |
 | Attend the weekly meeting | Communication | 1.10 hours | - |
 | Create the search scenario page | Deliverable | 1.15 hour | - |
+| Perform the research for similar pages in the domain and document | Research and Documentation | 45 mins | - |
 
 </details>
