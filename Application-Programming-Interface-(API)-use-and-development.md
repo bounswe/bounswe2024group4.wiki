@@ -32,5 +32,5 @@ While the data transfer will differ depending on the web service being used, the
 9. Implement Rate Limiting and Throttling to Prevent Abuse
 10. Use Appropriate HTTP Methods (GET, POST, PUT, DELETE) for CRUD Operations
 ## Sources
-[astera](https://www.astera.com/type/blog/api-development/)
-[ibm](https://www.ibm.com/topics/api)
+* [astera](https://www.astera.com/type/blog/api-development/)
+* [ibm](https://www.ibm.com/topics/api)
