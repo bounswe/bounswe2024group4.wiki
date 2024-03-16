@@ -38,7 +38,6 @@ Hi, I'm Kaan, a third year computer engineering student. My main interest is on 
 <details>
   <summary>Week 1</summary>
 
-
 | Description | Type | Duration | Additional Info |
 |-------------|------|-------|-----------------|
 | Attend the weekly meeting | Communication | 1 hour | - |
@@ -52,7 +51,6 @@ Hi, I'm Kaan, a third year computer engineering student. My main interest is on 
 <details>
   <summary>Week 2</summary>
 
-
 | Description | Type | Duration | Additional Info |
 |-------------|------|-------|-----------------|
 | - | - | - | - |
@@ -61,7 +59,6 @@ Hi, I'm Kaan, a third year computer engineering student. My main interest is on 
 
 <details>
   <summary>Week 3</summary>
-
 
 | Description | Type | Duration | Additional Info |
 |-------------|------|-------|-----------------|
@@ -72,7 +69,6 @@ Hi, I'm Kaan, a third year computer engineering student. My main interest is on 
 <details>
   <summary>Week 4</summary>
 
-
 | Description | Type | Duration | Additional Info |
 |-------------|------|-------|-----------------|
 | Attend the first weekly meeting | Communication | 1 hour | - |
@@ -82,7 +78,6 @@ Hi, I'm Kaan, a third year computer engineering student. My main interest is on 
 
 <details>
   <summary>Week 5</summary>
-
 
 | Description | Type | Duration | Additional Info |
 |-------------|------|-------|-----------------|
