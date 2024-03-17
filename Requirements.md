@@ -40,6 +40,8 @@
 - 1.1.1.3.1 Members shall be able to do all the activities listed in the 1.1.2.1 Guest activities section.
 - 1.1.1.3.2 Members shall be able to create posts containing text, images and videos.
 - 1.1.3.2.3 Members should be able to like and comment on other member posts, and should be able to like other user's comments.
+- 1.1.3.2.4 Member should be able to delete their posts and comments.
+- 1.1.3.2.5 Members should be able to follow other members.
 
 </details>
 
@@ -89,7 +91,7 @@
 
 - 1.2.5.1 Posts shall support having text, images, and videos and contain user-curated content.
 - 1.2.5.2 Posts shall have redirections to information pages about teams and players.
-- 1.2.5.3 The redirections to information pages shall be created by the system and shall trigger when a certain keyword (e.g. player name, team name) is present in the content of a post. 
+- 1.2.5.3 The redirections to information pages shall be created by the system and shall trigger when a certain keyword (e.g. player name, team name) is present in the content of a post.
 
 </details>
 
