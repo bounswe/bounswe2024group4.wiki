@@ -1,13 +1,13 @@
 ## Glossary
 
-- **Guest**:Guest is a user who use the software without signing up
+- **Guest**: Guest is a user who use the software without signing up
 - **Main Page**:
-- **Member**:Member is a user who has previously signed up
+- **Member**: Member is a user who has previously signed up
 - **Platform**: A software or hardware-based system designed to serve a specific purpose, enabling users to perform certain functions.
 - **Player**: A player in NBA league that has his own page in which relevant information about the player can be found.
 - **Post**:
 - **Team**: A team in NBA league that has its own page in which relevant information about the team can be found.
-- **User**:Individual that interacts with the software to perform tasks, access information, or utilize its features.
+- **User**: Individual that interacts with the software to perform tasks, access information, or utilize its features.
 ---
 
 ## 1. Functional requirements
