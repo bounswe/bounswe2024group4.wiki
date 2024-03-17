@@ -35,16 +35,12 @@ Hello, I am Murat Can Kocakulak, senior computer engineering student in Bogazici
 
 | Description | Type | Duration | Additional Info |
 |-------------|------|-------|-----------------|
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
+| Weekly meeting attendance | Communication | 1 hour | - |
+| Creation of personal wiki pages | Documentation | 30 minutes | - |
+| Research about git | Research | 30 minutes | - |
+| Discovering group repositories | Research | 1 hour | - |
+| Discovering wiki and structure | Research | 30 minutes | - |
+
 
 </details>
 
