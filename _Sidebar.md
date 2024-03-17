@@ -19,6 +19,7 @@
 * [Scenario 3](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-3:-Registered-User-Commenting-on-a-Post)
 * [Scenario 4](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-4:-Liking-Posts-and-Comments)
 * [Scenario 5](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-5:-Searching)
+* [Mockups](https://github.com/bounswe/bounswe2024group4/wiki/Mockups)
 
 ## 📞 [Communication Plan](https://github.com/bounswe/bounswe2024group4/wiki/Communication-Plan)
 
