@@ -14,3 +14,14 @@
 - Understanding the necessity, he proceeds to sign up without hesitation.
 - Emre goes to the sign up page, quickly fills out the registration form, providing a unique user name (goat_curry), his email address (emre_johnson@boun.edu.tr), and a password (123Nba*).
 - After verifying his email address with the verification email sent to him, Emre gains access to the NBA platform as a registered user. He feels a sense of determination and urgency as he prepares to share his passionate argument in support of Stephen Curry.
+
+### Mockups
+- Unregistered user clicks "Create a Post" button:
+
+<img width="700" alt="Screenshot 2024-03-18 at 12 52 37" src="https://github.com/bounswe/bounswe2024group4/assets/73758627/43564686-debb-441c-9801-b5265de971bb">
+
+***
+
+- Unregistered user clicks "Sign up now" button:
+
+<img width="700" alt="Screenshot 2024-03-18 at 12 52 50" src="https://github.com/bounswe/bounswe2024group4/assets/73758627/b24fc7e4-51b4-4092-854f-50cd237683e9">
