@@ -21,3 +21,8 @@
 
 - Keyboard of his phone pops up and he types the following text: "i don't understand this, what is this?".
 - He taps the send icon so that the comment is registered and displayed to other users.
+
+### Mockups
+- Registered user comments on a post:
+<img width="700" alt="Screenshot 2024-03-18 at 14 19 21" src="https://github.com/bounswe/bounswe2024group4/assets/73758627/35d5b5d3-c41c-4bf3-ab61-4735d299f4d4">
+
