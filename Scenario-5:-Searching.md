@@ -20,3 +20,16 @@
 - Finally, just to have some fun, he types irrelevant words and finds some comments that include the same words or some similar words and he decides that he has found the true platform to share his opinions about the games.
 
 **Note:** Despite this scenario is created using an unregistered user, searching works the same for registered or unregistered users. So, if the user had registered before starting to search, they would have had the exact same experience.
+
+### Mockups
+- User searches for "Los Angeles Lakers":
+<img width="700" alt="Screenshot 2024-03-18 at 12 54 01" src="https://github.com/bounswe/bounswe2024group4/assets/73758627/59d9dcca-aa93-41b5-ad45-be4df1d5db6a">
+
+***
+
+- User navigates to Los Angeles Lakers info page:
+<img width="700" alt="Screenshot 2024-03-18 at 12 54 18" src="https://github.com/bounswe/bounswe2024group4/assets/73758627/aa089451-d692-41a5-a64f-81f3ae0d6edf">
+
+***
+- User navigates to Lebron James' info page:
+<img width="700" alt="Screenshot 2024-03-18 at 12 54 30" src="https://github.com/bounswe/bounswe2024group4/assets/73758627/31137b67-7b61-4c1a-8a90-acdde613de3a">
