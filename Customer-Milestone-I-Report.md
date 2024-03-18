@@ -7,7 +7,7 @@ We are basically making a forum about NBA(National Basketball Association) which
 
 | Deliverable | Status     | Due Date   |
 |-------------|-------------|-------------------|
-| Project repository: wiki pages, issue tracking         | Up to date           | Monday, March 18, 2024 |
+| Project repository: wiki pages, issue tracking         | Up to date           | - |
 | Requirements and Customer questions                               | Delivered on time    | Monday, March 18, 2024 |
 | Scenarios and Mockups                                            | Delivered on time    | Monday, March 18, 2024 |
 | RAM (Responsibility Assignment Matrix)                           | Delivered on time    | Monday, March 18, 2024 |
