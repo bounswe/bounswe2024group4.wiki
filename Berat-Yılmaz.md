@@ -60,18 +60,42 @@ Hey, I'm Berat! I'm a junior computer engineering student. In the times I'm not 
 
 | Description | Type | Duration | Additional Info |
 |-------------|------|-------|-----------------|
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
 
 
 </details>
 
+<details>
+  <summary>Week 3</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Attended the meeting. | Communication | 1 hour | - |
+
+
+</details>
+
+
+<details>
+  <summary>Week 4</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Attended the meeting. | Communication | 1 hour | - |
+
+
+</details>
+
+<details>
+  <summary>Week 5</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Attended the meeting. | Communication | 1 hour | - |
+| Created requirements page draft. | Deliverable | 1 hour | - |
+| Added estimation column to personal effort tracker template. | Documentation | 10 min | - |
+| Write the requirements for guest and member activities | Deliverable | 30 min | - |
+| Write the requirements for posts | Deliverable | 1 hour | - |
+| Documented and researched SPARQL. | Documentation and Research | 2 hour | - |
+
+</details>
 
