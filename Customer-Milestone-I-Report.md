@@ -1,5 +1,13 @@
 ##  Executive Summary
 
+### Summary of project and overall status
+
+### List the status of deliverables
+
+### Decisions and choices we have made
+
+### Challenges
+
 ## Project Plan
 
 Roadmap can be accessed [here](https://github.com/orgs/bounswe/projects/47/views/4).
