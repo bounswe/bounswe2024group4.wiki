@@ -26,6 +26,9 @@ Our first choice was to decide on a project topic. Among the ideas, the NBA stoo
 * Deciding on what attributes the user will have and in which ways these attributes are going to be used (eg. Following users, seeing related posts)
 * Determining which data to show to the user and finding the way to show it from the backend side
 * Designing the notification process of users about new posts, comments, likes, or follows in real-time via an efficient backend process
+* Deciding the domain of the search and how to sort the items that will be returned
+* Deciding on what filter options will be added to search
+* Determining how the team/player pages will be integrated with user posts especially in case of search
 
 ## Project Plan
 
