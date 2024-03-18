@@ -14,11 +14,11 @@
 
 ## 🏗️ Project
 * [Requirements](https://github.com/bounswe/bounswe2024group4/wiki/Requirements)
-* [Scenario 1](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-1:-Unregistered-User-Post-Upload-Request-and-Sign-Up)
-* [Scenario 2](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-2:-Sharing-a-post)
-* [Scenario 3](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-3:-Registered-User-Commenting-on-a-Post)
-* [Scenario 4](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-4:-Liking-Posts-and-Comments)
-* [Scenario 5](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-5:-Searching)
+* [Scenario 1 and Mockup](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-1:-Unregistered-User-Post-Upload-Request-and-Sign-Up)
+* [Scenario 2 and Mockup](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-2:-Sharing-a-post)
+* [Scenario 3 and Mockup](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-3:-Registered-User-Commenting-on-a-Post)
+* [Scenario 4 and Mockup](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-4:-Liking-Posts-and-Comments)
+* [Scenario 5 and Mockup](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-5:-Searching)
 * [Customer Questions and Answers](https://github.com/bounswe/bounswe2024group4/wiki/Customer-Questions)
 * [Customer Milestone I Report](https://github.com/bounswe/bounswe2024group4/wiki/Customer-Milestone-I-Report)
 
