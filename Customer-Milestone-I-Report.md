@@ -53,11 +53,14 @@ Roadmap can be accessed [here](https://github.com/orgs/bounswe/projects/47/views
 
 
 ## Responsibility Assignment Matrix (RAM)
+:red_circle: C -> Contributed \
+:large_blue_circle: R -> Reviewed \
+empty cell -> None \
 | Responsibility | Berat Yılmaz | Bilge Kaan Güneyli | Fatih Demir | Murat Can Kocakulak | Zeynep Buse Aydın | Nurullah Uçan | Ceyhun Sonyürek | Ahmet Batuhan Canlı | Ümmü Sena Özpınar | Talha Ordukaya |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| **Infrastructure Setup** | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Create personal introduction page template | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Create personal introduction page | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| **Infrastructure Setup** |  |
+| Create personal introduction page template |  |   |   |   |   |   |   |   | :red_circle: C |  
+| Create personal introduction page | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C |   |  
 | Create custom sidebar for wiki | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create communication plan | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Update README.md | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
