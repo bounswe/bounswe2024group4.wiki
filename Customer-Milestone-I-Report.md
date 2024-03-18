@@ -32,6 +32,7 @@ On our wiki page, we prioritize the 'About Project' section to inform the users.
 * Deciding the domain of the search and how to sort the items that will be returned
 * Deciding on what filter options will be added to search
 * Determining how the team/player pages will be integrated with user posts especially in case of search
+* We decided that mockups should be all similar. So distibuting the work was a challenge, we tried to compansate this in other tasks
 
 ## Project Plan
 
