@@ -51,6 +51,8 @@ The powerful aspect of this format of storing data is that an object can be the 
 
 In the first relation, `Lebron James` is the subject, while `a player of` is the predicate and the `Los Angeles Lakers` is the object. In the second relation, `Los Angeles Lakers` is the object, `is a participant in` is the predicate and `NBA` is the object.
 
+By capturing these relations in an SQL-like query langauge which is SPARQL, we can query a semantic database for information.
+
 
 
 
