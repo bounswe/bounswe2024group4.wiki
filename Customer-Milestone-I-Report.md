@@ -55,71 +55,71 @@ Roadmap can be accessed [here](https://github.com/orgs/bounswe/projects/47/views
 ## Responsibility Assignment Matrix (RAM)
 :red_circle: C -> Contributed \
 :large_blue_circle: R -> Reviewed \
-empty cell -> None \
-| Responsibility | Berat Yılmaz | Bilge Kaan Güneyli | Fatih Demir | Murat Can Kocakulak | Zeynep Buse Aydın | Nurullah Uçan | Ceyhun Sonyürek | Ahmet Batuhan Canlı | Ümmü Sena Özpınar | Talha Ordukaya |
+empty cell -> None 
+| | Berat Yılmaz | Bilge Kaan Güneyli | Fatih Demir | Murat Can Kocakulak | Zeynep Buse Aydın | Nurullah Uçan | Ceyhun Sonyürek | Ahmet Batuhan Canlı | Ümmü Sena Özpınar | Talha Ordukaya |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| **Infrastructure Setup** |  |
-| Create personal introduction page template |  |   |   |   |   |   |   |   | :red_circle: C |  
-| Create personal introduction page | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C |   |  
-| Create custom sidebar for wiki | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Create communication plan | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Update README.md | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Update wiki home page | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Create issue template | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| **Research** | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Study git | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Explore repositories | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Research mobile application development | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Research web application development | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Research API use and development | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Research Wikidata and Wikidata API | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Research linked data and SPARQL semantic queries | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Analyze NBA related softwares | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| **Documentation** | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Document git research | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Document favorite repository | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Document mobile application research | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Document web application research | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Document API research | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Document Wikidata and Wikidata API research | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Document linked data and SPARQL research | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| **Requirements** | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Create the requirements page draft | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Member activities | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Guest activities | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Team page | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Player page | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Authentication of users | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Search constraints | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Non-Functional requirements | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Posts (under the System Requirements) | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| User profile page | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Main page | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| **Scenarios** | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| 1.Unregistered user post upload request and sign up | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| 2.Sharing a post | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| 3.Commenting on posts | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| 4.Liking posts and comments | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| 5.Search | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| **Mockups** | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Scenario1 desktop | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Scenario1 mobile | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Scenario2 desktop | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Scenario2 mobile | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Scenario3 desktop | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Scenario3 mobile | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Scenario4 desktop | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Scenario4 mobile | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Scenario5 desktop | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Scenario5 mobile | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Milestone I Report | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Summary of the project and overall status | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Decisions and choices made | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Evaluation of tools and processes | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Challenges | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Status of deliverables | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| RAM (Responsibility assignment matrix) | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| List the deliverables | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+**INFRASTRUCTURE SETUP**| - | - | - | - | - | - | - | - | - | - |
+| > Create personal introduction page template |  |   |   |   |   |   |   |   | :red_circle: C |  
+| > Create personal introduction page | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C |   |  
+| > Create custom sidebar for wiki | :red_circle: C |   |   |   |   |   |   |   |   |  
+| > Create communication plan |   |   |   |   | :red_circle: C |   |   |   |   |  
+| > Update README.md |   |   | :red_circle: C |   |   |   |   |   |   |  
+| > Update wiki home page | :red_circle: C |   |   |   |   |   |   |   |   |  
+| > Create issue template |   |   | :red_circle: C |   |   |   |   |   |   |  
+**RESEARCH** | - | - | - | - | - | - | - | - | - | - |
+| > Study git | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C |  
+| > Explore repositories | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C |  
+| > Research mobile application development |   |   |   |   |   | :red_circle: C |   |   |   |  
+| > Research web application development |   |   | :red_circle: C |   | :red_circle: C |   |   |   |   |  
+| > Research API use and development |   |   |   |   |   |   |   | :red_circle: C |   |  
+| > Research Wikidata and Wikidata API |   | :red_circle: C |   |   |   |   |   |   |   |  
+| > Research linked data and SPARQL semantic queries | :red_circle: C |   |   |   |   |   | :red_circle: C |   |   |  
+| > Analyze NBA related softwares |   | :red_circle: C | :large_blue_circle: R |   |   |   |   |   |   |  
+**DOCUMENTATION** | - | - | - | - | - | - | - | - | - | - |  
+| > Document git research |   | :red_circle: C |   |   |   |   |   | :large_blue_circle: R |   |  
+| > Document favorite repository | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C |  
+| > Document mobile application research |   |   |   |   |   | :red_circle: C |   |   |   |  
+| > Document web application research |   |   | :red_circle: C |   | :red_circle: C |   |   |   |   |  
+| > Document API research |   |   |   |   |   |   |   | :red_circle: C |   |  
+| > Document Wikidata and Wikidata API research |   | :red_circle: C | :large_blue_circle: R |   |   |   |   |   |   |  
+| > Document linked data and SPARQL research | :red_circle: C |   |   |   |   |   | :red_circle: C |   |   |  
+**REQUIREMENTS** | - | - | - | - | - | - | - | - | - | - |  
+| > Create the requirements page draft | :red_circle: C |   |   |   |   |   |   |   |   |  
+| > Member activities | :red_circle: C |   |   |   | :large_blue_circle: R |   |   | :red_circle: C |   |  
+| > Guest activities | :red_circle: C |   |   |   | :large_blue_circle: R |   |   | :red_circle: C |   |  
+| > Team page |:large_blue_circle: R |:large_blue_circle: R | :red_circle: C |   | :large_blue_circle: R |   | :large_blue_circle: R |   |   | 
+| > Player page |:large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R |   | :large_blue_circle: R |   | :red_circle: C |   | |
+| > Authentication of users | :large_blue_circle: R |   |   |   | :red_circle: C |   |   |   |   |  
+| > Search constraints | :large_blue_circle: R | :red_circle: C |   |   | :large_blue_circle: R | :large_blue_circle: R |   |   |   |  
+| > Non-Functional requirements |   | :large_blue_circle: R |   | :red_circle: C | :large_blue_circle: R | :red_circle: C |   |   |   |  
+| > Posts (under the System Requirements) | :red_circle: C | :large_blue_circle: R |   |   |   |   |   |   |   |  
+| > User profile page |   | :large_blue_circle: R |   |   |   |   |   |   | :red_circle: C |  
+| > Main page | :large_blue_circle: R |   | :red_circle: C |   |   |   |   |   |   |  
+**SCENARIOS** | - | - | - | - | - | - | - | - | - | - |
+| > 1: Unregistered user post upload request and sign up |   | :large_blue_circle: R | :large_blue_circle: R |   | :red_circle: C |   | :large_blue_circle: R | :large_blue_circle: R |   |  
+| > 2: Sharing a post |   | :large_blue_circle: R | :red_circle: C |   |   |   | :large_blue_circle: R |   |   |  
+| > 3: Commenting on posts | :red_circle: C | :large_blue_circle: R |   |   |   |   | :large_blue_circle: R |   |   |  
+| > 4: Liking posts and comments |   | :large_blue_circle: R |   |   |   |   | :red_circle: C |   |   |  
+| > 5: Search |   | :red_circle: C |   |   |   |   | :large_blue_circle: R |   |   |  
+**MOCKUPS** | - | - | - | - | - | - | - | - | - | - | 
+| > Scenario1 desktop | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R |   | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :red_circle: C |  
+| > Scenario1 mobile |   |   |   |   |   | :large_blue_circle: R |   | :large_blue_circle: R |   |  
+| > Scenario2 desktop | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R |   | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :red_circle: C |  
+| > Scenario2 mobile |   |   |   |   |   | :large_blue_circle: R |   | :large_blue_circle: R |   |  
+| > Scenario3 desktop | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R |   | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :red_circle: C |  
+| > Scenario3 mobile |   |   |   |   |   | :large_blue_circle: R |   | :large_blue_circle: R |   |  
+| > Scenario4 desktop | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R |   | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :red_circle: C |  
+| > Scenario4 mobile |   |   |   |   |   | :large_blue_circle: R |   | :large_blue_circle: R |   |  
+| > Scenario5 desktop | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R |   | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :red_circle: C |  
+| > Scenario5 mobile |   |   |   |   |   | :large_blue_circle: R |   | :large_blue_circle: R |   |  
+**MILESTONE I REPORT** | - | - | - | - | - | - | - | - | - | - |
+| > Summary of the project and overall status |   |   | :large_blue_circle: R |   |   |   |   | :red_circle: C |   |  
+| > Decisions and choices made |   |   |   |   | :large_blue_circle: R | :red_circle: C |   |   |   |  
+| > Evaluation of tools and processes |   |   | :large_blue_circle: R |   |   |   |   |   | :red_circle: C |  
+| > Challenges |   | :red_circle: C |   | :red_circle: C | :large_blue_circle: R |   |   |   |   |  
+| > Status of deliverables | :large_blue_circle: R |   |   |   |   |   |   |   |   |  
+| > RAM (Responsibility assignment matrix) |   |   |   |   | :red_circle: C |   |   |   |   |  
+| > List the deliverables |   |   | :red_circle: C |   | :large_blue_circle: R |   |   |   |   |  
 
 ## Evaluation of Tools
 
