@@ -53,6 +53,35 @@ In the first relation, `Lebron James` is the subject, while `a player of` is the
 
 By capturing these relations in an SQL-like query langauge which is SPARQL, we can query a semantic database for information.
 
+#### Querying with SPARQL
+
+SPARQL has 4 types of queries:
+
+```sparql
+ASK
+```
+Checks whether there is at least one match of the pattern.
+
+```sparql
+SELECT
+```
+Returns either all or some of the matches of the pattern in a table.
+
+```sparql
+CONSTRUCT
+```
+
+Creates an RDF graph, used by specifying triplets.
+
+```sparql
+DESCRIBE
+```
+
+Constructs an RDF graph that includes the matches of the pattern.
+
+
+
+
 
 
 
