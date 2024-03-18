@@ -27,7 +27,7 @@ Hi, I am Zeynep Buse Aydın (preferring Buse), a -kind of- senior Computer Engin
 ---
 
 ## Contact
-- Email: [zeynpaydinn@gmail.com](zeynpaydinn@gmail.com) or [zeynep.aydin2@std.bogazici.edu.tr](zeynep.aydin2@std.bogazici.edu.tr)
+- Email: [zeynpaydinn@gmail.com](mailto:zeynpaydinn@gmail.com) or [zeynep.aydin2@std.bogazici.edu.tr](mailto:zeynep.aydin2@std.bogazici.edu.tr)
 - [Github](https://github.com/zbuseaydin)
 - [LinkedIn](https://www.linkedin.com/in/zeynep-buse-ayd%C4%B1n/)
 
