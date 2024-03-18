@@ -20,3 +20,12 @@
 - After crafting his post to perfection, John clicks the "Share" button, sending his fervent defense of the Lakers out into the online world.
 
 - As he watches his post go live on the forum, complete with the engaging image and informative links, John feels a sense of satisfaction knowing he's contributed to the ongoing dialogue about his beloved team.
+
+### Mockups
+- Registered user visits homepage:
+<img width="700" alt="Screenshot 2024-03-18 at 12 53 01" src="https://github.com/bounswe/bounswe2024group4/assets/73758627/c8ad5592-dbc1-484f-b3f5-2f296cc22086">
+
+***
+
+- Registered user creates a post:
+<img width="700" alt="Screenshot 2024-03-18 at 12 53 18" src="https://github.com/bounswe/bounswe2024group4/assets/73758627/c5218a27-744e-48d2-95d0-7a660424ac96">
