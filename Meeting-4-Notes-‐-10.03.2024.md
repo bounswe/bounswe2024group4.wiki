@@ -17,10 +17,7 @@ _**Notes by:**_ \
 - Can Kocakulak
 
 # Agenda
-- Research topics from last week will be assigned
 - New assignment will be discussed
-- Project's domain will be discussed
-
 - Wikidata queries will be examined
 - Final decision about the domain will be made
 - A plan will be created for creating the requirements page
@@ -28,7 +25,7 @@ _**Notes by:**_ \
 # Action Items
 - Requirements page will be created 
 - Requirements is divided to subtitles
-- Contents of the decided subtitles will be filled by group members
+- Contents of the decided subchapters will be filled by group members
  
 
 ## Tasks
