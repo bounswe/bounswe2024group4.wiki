@@ -19,10 +19,10 @@ We are essentially creating a forum dedicated to the NBA (National Basketball As
 ### Decisions and choices we have made
 Our first choice was to decide on a project topic. Among the ideas, the NBA stood out to us because of its compatibility for a wiki-like forum. It encompasses a lot of players and teams, and it is a league that people love to discuss. After choosing this topic, we decided on its simple features like commenting, liking, and posting, etc. Following the customer meeting, we took our notes and decided to add a follow feature. Users will be able to follow each other and see their followers' posts. Additionally, following customer meeting, we decided to add a more advanced search feature. Users will be able to filter their searches according to date, like status, or follow status.
 ### Challenges
-*Designing and deciding on what flow the user will encounter while entering the app
-*Deciding on what attributes the user will have and in which ways these attributes are going to be used (eg. Following users, seeing related posts)
-*Determining which data to show to the user and finding the way to show it from the backend side
-*Designing the notification process of users about new posts, comments, likes, or follows in real-time via an efficient backend process
+* Designing and deciding on what flow the user will encounter while entering the app
+* Deciding on what attributes the user will have and in which ways these attributes are going to be used (eg. Following users, seeing related posts)
+* Determining which data to show to the user and finding the way to show it from the backend side
+* Designing the notification process of users about new posts, comments, likes, or follows in real-time via an efficient backend process
 
 ## Project Plan
 
