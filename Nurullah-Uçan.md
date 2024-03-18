@@ -59,8 +59,7 @@ I am a third-year computer engineering student at Bogazici University. Throughou
 |-------------|------|-------|-----------------|
 | Attend the Weekly Meeting | Meeting | 1 hour | [Meeting 2 Notes 03.03.2024](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-2-Notes-%E2%80%90-03.03.2024) |
 | - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
+
 
 
 </details>
@@ -87,7 +86,7 @@ I am a third-year computer engineering student at Bogazici University. Throughou
 | Attend the Customer Meeting  | Meeting  | 45 minutes | 1 hour  | 17.03.2024 |
 | Document the Non-Functional Requirements | Documentation  | 1.5 hours | 2 hours |[Accessibility & Availability, Performance & Reliability, Privacy, Security](https://github.com/bounswe/bounswe2024group4/wiki/Requirements) |
 | - | - | - | - |- |
-| - | - | - | - |- |
+
 
 
 </details>
