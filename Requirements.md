@@ -97,6 +97,13 @@
 
 </details>
 
+<details><summary>1.2.6 User Page </summary>
+
+- 1.2.6.1 Each user shall have a profile page.
+- 1.2.6.2 This page will showcase the user photo, their bio, follower count and their previous posts.
+
+</details>
+
 ## 2. Non-functional requirements
 
 <details><summary>2.1 Accessibility & Availability </summary>
