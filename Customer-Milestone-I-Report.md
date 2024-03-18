@@ -51,6 +51,73 @@ Roadmap can be accessed [here](https://github.com/orgs/bounswe/projects/47/views
 | Bilge Kaan Güneyli | * Researched git and created the related [page](https://github.com/bounswe/bounswe2024group4/wiki/Git-Research) on Wiki. [[#6]](https://github.com/bounswe/bounswe2024group4/issues/6) <br> * Created the search constraints part on [requirements](https://github.com/bounswe/bounswe2024group4/wiki/Requirements). [[#51]](https://github.com/bounswe/bounswe2024group4/issues/51) <br> * Performed a research about Wikidata and documented on the relevant [page](https://github.com/bounswe/bounswe2024group4/wiki/Wikidata) [[#38]](https://github.com/bounswe/bounswe2024group4/issues/38) <br> * Created the [5th scenario]() which is about searching. [[#58]](https://github.com/bounswe/bounswe2024group4/issues/58) <br> * Researched similar webpages on the same domain and documented the [research](https://github.com/bounswe/bounswe2024group4/wiki/Similar-Projects). [[#45]](https://github.com/bounswe/bounswe2024group4/issues/45) |
 |    Murat Can Kocakulak    | * I studied git and checked other group repositories for useful staff. <br> * I worked on the non-functional requirements part with [Nurullah Uçan](https://github.com/bounswe/bounswe2024group4/wiki/Nurullah-U%C3%A7an) <br> * I worked on the challenges part with [Bilge Kaan Güneyli](https://github.com/bounswe/bounswe2024group4/wiki/Bilge-Kaan-G%C3%BCneyli).  |
 
+
+## Responsibility Assignment Matrix (RAM)
+| Responsibility | Berat Yılmaz | Bilge Kaan Güneyli | Fatih Demir | Murat Can Kocakulak | Zeynep Buse Aydın | Nurullah Uçan | Ceyhun Sonyürek | Ahmet Batuhan Canlı | Ümmü Sena Özpınar | Talha Ordukaya |
+| -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| **Infrastructure Setup** | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create personal introduction page template | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create personal introduction page | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create custom sidebar for wiki | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create communication plan | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Update README.md | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Update wiki home page | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create issue template | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| **Research** | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Study git | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Explore repositories | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Research mobile application development | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Research web application development | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Research API use and development | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Research Wikidata and Wikidata API | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Research linked data and SPARQL semantic queries | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Analyze NBA related softwares | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| **Documentation** | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Document git research | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Document favorite repository | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Document mobile application research | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Document web application research | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Document API research | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Document Wikidata and Wikidata API research | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Document linked data and SPARQL research | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| **Requirements** | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create the requirements page draft | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Member activities | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Guest activities | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Team page | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Player page | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Authentication of users | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Search constraints | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Non-Functional requirements | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Posts (under the System Requirements) | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| User profile page | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Main page | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| **Scenarios** | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| 1.Unregistered user post upload request and sign up | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| 2.Sharing a post | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| 3.Commenting on posts | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| 4.Liking posts and comments | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| 5.Search | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| **Mockups** | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Scenario1 desktop | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Scenario1 mobile | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Scenario2 desktop | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Scenario2 mobile | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Scenario3 desktop | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Scenario3 mobile | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Scenario4 desktop | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Scenario4 mobile | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Scenario5 desktop | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Scenario5 mobile | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Milestone I Report | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Summary of the project and overall status | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Decisions and choices made | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Evaluation of tools and processes | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Challenges | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Status of deliverables | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| RAM (Responsibility assignment matrix) | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| List the deliverables | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+
 ## Evaluation of Tools
 
 ### Github
