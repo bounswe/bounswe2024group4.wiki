@@ -108,7 +108,7 @@
 
 <details><summary>2.1 Accessibility & Availability </summary>
 
-- 2.1.1 The platform shall be available in English and designed to support localization for additional languages in the future.
+- 2.1.1 The platform shall be available in English.
 - 2.1.2 The platform shall support UTF-8 character encoding to accommodate a wide range of characters and symbols.
 - 2.1.3 The web interface and the Android application shall offer identical functionality and user experience parity.
 
