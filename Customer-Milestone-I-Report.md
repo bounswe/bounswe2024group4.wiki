@@ -28,9 +28,9 @@ Roadmap can be accessed [here](https://github.com/orgs/bounswe/projects/47/views
 
 | Team member | Task        |
 |-------------|-------------|
-| Alice        | Alice Task 1      |
-|        |  Alice Task 2 |
-| Bob        | Bob Task 1     |
+| Fatih Demir  | Researched web development with [buse](https://github.com/bounswe/bounswe2024group4/wiki/Zeynep-Buse-Ayd%C4%B1n) . The resulting documentation can be seen at  [web_development_research](https://github.com/bounswe/bounswe2024group4/wiki/Web-Application-Development).  |
+| Fatih Demir  | Wrote the requirements for main and team page, which can be seen under [reqirements](https://github.com/bounswe/bounswe2024group4/wiki/Requirement) |
+| Fatih Demir  | Wrote the scenario for sharing a post, which can be found at [scenario 2](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-2:-Sharing-a-post) |
 |        | Bob Task 2     |
 |        | Bob Task 3     |
 |   -     |    |
