@@ -1,7 +1,7 @@
 ##  Executive Summary
 
 ### Summary of project and overall status
-We are basically making a forum about NBA(National Basketball Association) which is the top level basketball league in USA and it is the most popular basketball league around the world.In the forum, users will be able to create a post and comment and like to other user's posts.There will be players' and teams' pages which have taken data from wikidata and posts will have links to these pages.Users also will be able to follow each other,and search posts.We planned the project and thinked about it's features.Lastly,we completed requirements,scenerios and mockups for our project.  
+We are essentially creating a forum dedicated to the NBA (National Basketball Association), which stands as the premier basketball league in the USA and is the most popular basketball league worldwide. Within the forum, users will have the ability to create posts, comment on others' posts, and like them. There will be dedicated pages for players and teams, sourced from Wikidata, with posts containing links to these pages. Additionally, users will have the option to follow each other and search for posts. We have planned out the project and brainstormed its features. Finally, we have completed the requirements, scenarios, and mockups for our project.  
 
 ### List the status of deliverables
 
@@ -17,7 +17,7 @@ We are basically making a forum about NBA(National Basketball Association) which
 | Milestone Report 1                                               | Delivered on time    | Monday, March 18, 2024 |
 
 ### Decisions and choices we have made
-
+Our first choice was to decide on a project topic. Among the ideas, the NBA stood out to us because of its compatibility for a wiki-like forum. It encompasses a lot of players and teams, and it is a league that people love to discuss. After choosing this topic, we decided on its simple features like commenting, liking, and posting, etc. Following the customer meeting, we took our notes and decided to add a follow feature. Users will be able to follow each other and see their followers' posts. Additionally, following customer meeting, we decided to add a more advanced search feature. Users will be able to filter their searches according to date, like status, or follow status.
 ### Challenges
 
 ## Project Plan
