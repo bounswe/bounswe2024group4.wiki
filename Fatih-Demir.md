@@ -51,17 +51,39 @@ Hi, I'm Fatih, currently a 3rd year student in Bogazici University Computer Engi
 | Description | Type | Duration | Additional Info |
 |-------------|------|-------|-----------------|
 | - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-
 </details>
 
 
+<details>
+  <summary>Week 3</summary>
 
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Attend the weekly meeting | Communication | 30 minutes | - |
+
+
+</details>
+<details>
+  <summary>Week 4</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Attend the weekly meeting | Communication | 60 minutes | - |
+| Generate issue template | Deliverable | 40 minutes | - |
+| Research web development | Research | 45 minutes | - |
+
+
+</details>
+
+<details>
+  <summary>Week 5</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Attend the weekly meeting | Communication | 60 minutes | - |
+| Write the requirements for main and team page | Deliverable | 60 minutes | - |
+| Create a scenario for sharing a post | Deliverable | 60 minutes | - |
+| List the deliverables in the milestone report | Deliverable | 60 minutes | - |
+
+
+</details>
