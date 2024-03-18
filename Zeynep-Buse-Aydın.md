@@ -70,7 +70,7 @@ Hi, I am Zeynep Buse Aydın (preferring Buse), a -kind of- senior Computer Engin
 | Description | Type | Duration | Additional Info |
 |-------------|------|-------|-----------------|
 | Attend weekly meeting | Meeting | 1 hour | - |
-| Create template for meeting notes | Documentation | 15 min | - |
+| Create template for meeting notes | Documentation | 15 min | [Meeting Notes template](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-Notes-Template) |
 | Research and document Web application development | Research and documentation | 1.5 hours | [issue #41](https://github.com/bounswe/bounswe2024group4/issues/41) |
 </details>
 
