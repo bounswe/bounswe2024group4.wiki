@@ -96,3 +96,21 @@ I am a third-year computer engineering student at Bogazici University. Throughou
 | - | - | - | - |
 
 </details>
+
+<details>
+  <summary>Week 5</summary>
+
+| Description | Type | Estimation |Duration | Additional Info |
+|-------------|------|-------|-----------------|- |
+| - | - | - | - |- |
+| - | - | - | - |- |
+| - | - | - | - |- |
+| - | - | - | - |- |
+| - | - | - | - |- |
+| - | - | - | - |- |
+| - | - | - | - |- |
+| - | - | - | - |- |
+| - | - | - | - |- |
+| - | - | - | - |- |
+
+</details>
