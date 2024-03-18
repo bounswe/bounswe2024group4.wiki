@@ -5,6 +5,16 @@ We are basically making a forum about NBA(National Basketball Association) which
 
 ### List the status of deliverables
 
+| Deliverable | Status     | Due Date   |
+| Project repository: up to date wiki pages, issue tracking         | Delivered on time    | Monday, March 18, 2024 |
+| Requirements and Customer questions                               | Delivered on time    | Monday, March 18, 2024 |
+| Scenarios and Mockups                                            | Delivered on time    | Monday, March 18, 2024 |
+| RAM (Responsibility Assignment Matrix)                           | Delivered on time    | Monday, March 18, 2024 |
+| Research                                                         | Delivered on time    | Monday, March 18, 2024 |
+| Project Plan                                                     | Delivered on time    | Monday, March 18, 2024 |
+| Communication Plan                                               | Delivered on time    | Monday, March 18, 2024 |
+| Milestone Report 1                                               | Delivered on time    | Monday, March 18, 2024 |
+
 ### Decisions and choices we have made
 
 ### Challenges
