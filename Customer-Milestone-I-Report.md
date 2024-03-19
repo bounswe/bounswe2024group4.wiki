@@ -11,11 +11,11 @@ We are essentially creating a forum dedicated to the NBA (National Basketball As
 | Requirements                               | Delivered on time    | Monday, March 18, 2024 | [requirements](https://github.com/bounswe/bounswe2024group4/wiki/Requirements) |
 | Customer questions         | Delivered on time    | Monday, March 18, 2024 | [customer questions](https://github.com/bounswe/bounswe2024group4/wiki/Customer-Questions) |
 | Scenarios and Mockups                                            | Delivered on time    | Monday, March 18, 2024 | * [scenario 1](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-1:-Unregistered-User-Post-Upload-Request-and-Sign-Up) <br> * [scenario 2](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-2:-Sharing-a-post) <br> * [scenario 3](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-3:-Registered-User-Commenting-on-a-Post) <br> * [scenario 4](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-4:-Liking-Posts-and-Comments) <br> * [scenario 5](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-5:-Searching) |
-| RAM (Responsibility Assignment Matrix)                           | Delivered on time    | Monday, March 18, 2024 |
-| Research                                                         | Delivered on time    | Monday, March 18, 2024 |
-| Project Plan                                                     | Delivered on time    | Monday, March 18, 2024 |
-| Communication Plan                                               | Delivered on time    | Monday, March 18, 2024 |
-| Milestone Report 1                                               | Delivered on time    | Monday, March 18, 2024 |
+| RAM (Responsibility Assignment Matrix)                           | Delivered on time    | Monday, March 18, 2024 | [ram](https://github.com/bounswe/bounswe2024group4/wiki/Customer-Milestone-I-Report#responsibility-assignment-matrix-ram) |
+| Research                                                         | Delivered on time    | Monday, March 18, 2024 | [research](https://github.com/bounswe/bounswe2024group4/wiki#-research) |
+| Project Plan                                                     | Delivered on time    | Monday, March 18, 2024 | [project plan](https://github.com/bounswe/bounswe2024group4/wiki/Customer-Milestone-I-Report#project-plan) |
+| Communication Plan                                               | Delivered on time    | Monday, March 18, 2024 | [communication plan](https://github.com/bounswe/bounswe2024group4/wiki/Communication-Plan) |
+| Milestone Report 1                                               | Delivered on time    | Monday, March 18, 2024 | [milestone 1](https://github.com/bounswe/bounswe2024group4/wiki/Customer-Milestone-I-Report) |
 
 ### Decisions and Choices We Have Made
 #### **Meeting Decisions**
