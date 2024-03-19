@@ -5,10 +5,11 @@ We are essentially creating a forum dedicated to the NBA (National Basketball As
 
 ### List the status of deliverables
 
-| Deliverable | Status     | Due Date   |
-|-------------|-------------|-------------------|
-| Project repository: wiki pages, issue tracking         | Up to date           | - |
-| Requirements and Customer questions                               | Delivered on time    | Monday, March 18, 2024 |
+| Deliverable | Status     | Due Date   | Related Link |
+|-------------|-------------|-------------------|------------|
+| Project repository: wiki pages, issue tracking         | Up to date           | - | [repo](https://github.com/bounswe/bounswe2024group4)  |
+| Requirements                               | Delivered on time    | Monday, March 18, 2024 | [requirements](https://github.com/bounswe/bounswe2024group4/wiki/Requirements) |
+| Customer questions         | Delivered on time    | Monday, March 18, 2024 | [customer questions](https://github.com/bounswe/bounswe2024group4/wiki/Customer-Questions) |
 | Scenarios and Mockups                                            | Delivered on time    | Monday, March 18, 2024 |
 | RAM (Responsibility Assignment Matrix)                           | Delivered on time    | Monday, March 18, 2024 |
 | Research                                                         | Delivered on time    | Monday, March 18, 2024 |
