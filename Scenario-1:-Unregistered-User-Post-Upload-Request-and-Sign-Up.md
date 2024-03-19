@@ -25,3 +25,13 @@
 - Unregistered user clicks "Sign up now" button:
 
 <img width="700" alt="Screenshot 2024-03-18 at 12 52 50" src="https://github.com/bounswe/bounswe2024group4/assets/73758627/b24fc7e4-51b4-4092-854f-50cd237683e9">
+
+***
+
+1) Unregistered user taps "Create a Post" button
+2) Create account pop up is shown and user taps "Create Account" button.
+3) User goes to the sign up screen, quickly fills out the registration form.
+4) User verifies his email address with the verification email sent to him
+
+<img width="1005" alt="Screenshot 2024-03-19 at 20 47 45" src="https://github.com/bounswe/bounswe2024group4/assets/102034862/7297f6f7-71f7-4647-ad99-37ff2cc0bcee">
+
