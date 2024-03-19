@@ -40,6 +40,7 @@
 * [Web Application Development](https://github.com/bounswe/bounswe2024group4/wiki/Web-Application-Development)
 * [Wikidata](https://github.com/bounswe/bounswe2024group4/wiki/Wikidata)
 * [API Use and Development](https://github.com/bounswe/bounswe2024group4/wiki/Application-Programming-Interface-(API)-use-and-development)
+* [Linked Data and SPARQL](https://github.com/bounswe/bounswe2024group4/wiki/Linked-Data-and-SPARQL)
 
 ## 📁 Templates
 * [Group Member Introduction Template](https://github.com/bounswe/bounswe2024group4/wiki/Group-Member-Introduction-Template)
