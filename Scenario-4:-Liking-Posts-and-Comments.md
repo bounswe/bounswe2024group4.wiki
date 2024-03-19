@@ -38,3 +38,12 @@
 
 ***
 - User clicks on "Comments" button. View of post with comments can be seen under Scenario 3's Mockups.
+
+***
+
+1) User searches posts of his friends.
+2) User taps like button below the post.
+3) User opens the comments section of the post and likes the comment he wants.
+4) User sees his like in the comments.
+
+<img width="1104" alt="Screenshot 2024-03-19 at 20 49 47" src="https://github.com/bounswe/bounswe2024group4/assets/102034862/98838ee4-5fec-4156-a452-f1962ee46329">
