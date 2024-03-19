@@ -103,7 +103,7 @@ empty cell -> None
 | > 4: Liking posts and comments |   | :large_blue_circle: R |   |   |   |   | :red_circle: C |   |   |  
 | > 5: Search |   | :red_circle: C |   |   |   |   | :large_blue_circle: R |   |   |  
 **MOCKUPS** | - | - | - | - | - | - | - | - | - | - | 
-| > Scenario1 desktop | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R |   | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :red_circle: C |  
+| > Scenario1 desktop | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R  | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :red_circle: C |  
 | > Scenario1 mobile |   |   |   |   |   | :large_blue_circle: R |   | :large_blue_circle: R |   |  
 | > Scenario2 desktop | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R |   | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :red_circle: C |  
 | > Scenario2 mobile |   |   |   |   |   | :large_blue_circle: R |   | :large_blue_circle: R |   |  
