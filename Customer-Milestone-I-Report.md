@@ -105,13 +105,13 @@ empty cell -> None
 **MOCKUPS** | - | - | - | - | - | - | - | - | - | - | 
 | > Scenario1 desktop | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R  | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :red_circle: C |  
 | > Scenario1 mobile |   |   |   |   |   | :large_blue_circle: R |   | :large_blue_circle: R |   |  
-| > Scenario2 desktop | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R |   | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :red_circle: C |  
+| > Scenario2 desktop | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R  | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :red_circle: C |  
 | > Scenario2 mobile |   |   |   |   |   | :large_blue_circle: R |   | :large_blue_circle: R |   |  
-| > Scenario3 desktop | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R |   | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :red_circle: C |  
+| > Scenario3 desktop | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R  | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :red_circle: C |  
 | > Scenario3 mobile |   |   |   |   |   | :large_blue_circle: R |   | :large_blue_circle: R |   |  
-| > Scenario4 desktop | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R |   | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :red_circle: C |  
+| > Scenario4 desktop | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R  | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :red_circle: C |  
 | > Scenario4 mobile |   |   |   |   |   | :large_blue_circle: R |   | :large_blue_circle: R |   |  
-| > Scenario5 desktop | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R |   | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :red_circle: C |  
+| > Scenario5 desktop | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R  | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :red_circle: C |  
 | > Scenario5 mobile |   |   |   |   |   | :large_blue_circle: R |   | :large_blue_circle: R |   |  
 **MILESTONE I REPORT** | - | - | - | - | - | - | - | - | - | - |
 | > Summary of the project and overall status |   |   | :large_blue_circle: R |   |   |   |   | :red_circle: C |   |  
