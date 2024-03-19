@@ -33,3 +33,12 @@
 ***
 - User navigates to Lebron James' info page:
 <img width="700" alt="Screenshot 2024-03-18 at 12 54 30" src="https://github.com/bounswe/bounswe2024group4/assets/73758627/31137b67-7b61-4c1a-8a90-acdde613de3a">
+
+***
+
+1) User scrolls through the main screen of the app and taps to search button.
+2) Search bar is shown. User search for the keyword he want and see related keywords, posts and pages.
+3) User taps team page section. Team page screen is shown.
+4) User taps posts section. Posts are shown.
+
+<img width="1106" alt="Screenshot 2024-03-19 at 20 49 56" src="https://github.com/bounswe/bounswe2024group4/assets/102034862/fc21cf20-15cf-4f34-83cd-cf2e95efa0c2">
