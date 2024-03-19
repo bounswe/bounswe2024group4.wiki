@@ -91,6 +91,7 @@ Estimated Tasks:
 | Bilge Kaan Güneyli | * Researched git and created the related [page](https://github.com/bounswe/bounswe2024group4/wiki/Git-Research) on Wiki. [[#6]](https://github.com/bounswe/bounswe2024group4/issues/6) <br> * Created the search constraints part on [requirements](https://github.com/bounswe/bounswe2024group4/wiki/Requirements). [[#51]](https://github.com/bounswe/bounswe2024group4/issues/51) <br> * Performed a research about Wikidata and documented on the relevant [page](https://github.com/bounswe/bounswe2024group4/wiki/Wikidata) [[#38]](https://github.com/bounswe/bounswe2024group4/issues/38) <br> * Created the [5th scenario]() which is about searching. [[#58]](https://github.com/bounswe/bounswe2024group4/issues/58) <br> * Researched similar webpages on the same domain and documented the [research](https://github.com/bounswe/bounswe2024group4/wiki/Similar-Projects). [[#45]](https://github.com/bounswe/bounswe2024group4/issues/45) <br> * Created the milestones and the project plan [[#68]](https://github.com/bounswe/bounswe2024group4/issues/68) |
 |    Murat Can Kocakulak    | * I studied git and checked other group repositories for useful staff. <br> * I worked on the non-functional requirements part with [Nurullah Uçan](https://github.com/bounswe/bounswe2024group4/wiki/Nurullah-U%C3%A7an) <br> * I worked on the challenges part with [Bilge Kaan Güneyli](https://github.com/bounswe/bounswe2024group4/wiki/Bilge-Kaan-G%C3%BCneyli).  |
 |    Ceyhun Sonyürek    | * Attended weekly meetings and took [notes](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-5-Notes-%E2%80%90-14.03.2024) in one of them. <br> * Researched and documented Linked Data on the relevant [page](https://github.com/bounswe/bounswe2024group4/wiki/Linked-Data-and-SPARQL#linked-data). [#39](https://github.com/bounswe/bounswe2024group4/issues/39) <br> * Wrote the [requirements](https://github.com/bounswe/bounswe2024group4/wiki/Requirements) for player page. [#50](https://github.com/bounswe/bounswe2024group4/issues/50) <br> * Wrote the [Scenario 4](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-4:-Liking-Posts-and-Comments) for liking posts and comments. [#57](https://github.com/bounswe/bounswe2024group4/issues/57)  |
+|    Talha Ordukaya    | * Explored good repositories to find my favorite and researched git. <br> * Researched cross-platform development for mobile application development and documented [it](https://github.com/bounswe/bounswe2024group4/wiki/Mobile-Application-Development) with [Nurullah Uçan](https://github.com/bounswe/bounswe2024group4/wiki/Nurullah-Uçan). <br> * Wrote the [requirements](https://github.com/bounswe/bounswe2024group4/wiki/Requirements) for account page. [#50](https://github.com/bounswe/bounswe2024group4/issues/50) <br> * Created mockups for mobile versions of all scenarios. |
 
 
 ## Responsibility Assignment Matrix (RAM)
@@ -101,16 +102,16 @@ empty cell -> None
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 **INFRASTRUCTURE SETUP**| - | - | - | - | - | - | - | - | - | - |
 | > Create personal introduction page template |  |   |   |   |   |   |   |   | :red_circle: C |  
-| > Create personal introduction page | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C |   |  
+| > Create personal introduction page | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C |   | :red_circle: C 
 | > Create custom sidebar for wiki | :red_circle: C |   |   |   |   |   |   |   |   |  
 | > Create communication plan |   |   |   |   | :red_circle: C |   |   |   |   |  
 | > Update README.md |   |   | :red_circle: C |   |   |   |   |   |   |  
 | > Update wiki home page | :red_circle: C |   |   |   |   |   |   |   |   |  
 | > Create issue template |   |   | :red_circle: C |   |   |   |   |   |   |  
 **RESEARCH** | - | - | - | - | - | - | - | - | - | - |
-| > Study git | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C |  
-| > Explore repositories | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C |  
-| > Research mobile application development |   |   |   |   |   | :red_circle: C |   |   |   |  
+| > Study git | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C 
+| > Explore repositories | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C 
+| > Research mobile application development |   |   |   |   |   | :red_circle: C |   |   |   | :red_circle: C 
 | > Research web application development |   |   | :red_circle: C |   | :red_circle: C |   |   |   |   |  
 | > Research API use and development |   |   |   |   |   |   |   | :red_circle: C |   |  
 | > Research Wikidata and Wikidata API |   | :red_circle: C |   |   |   |   |   |   |   |  
@@ -118,8 +119,8 @@ empty cell -> None
 | > Analyze NBA related softwares |   | :red_circle: C | :large_blue_circle: R |   |   |   |   |   |   |  
 **DOCUMENTATION** | - | - | - | - | - | - | - | - | - | - |  
 | > Document git research |   | :red_circle: C |   |   |   |   |   | :large_blue_circle: R |   |  
-| > Document favorite repository | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C |  
-| > Document mobile application research |   |   |   |   |   | :red_circle: C |   |   |   |  
+| > Document favorite repository | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C | :red_circle: C 
+| > Document mobile application research |   |   |   |   |   | :red_circle: C |   |   |   | :red_circle: C 
 | > Document web application research |   |   | :red_circle: C |   | :red_circle: C |   |   |   |   |  
 | > Document API research |   |   |   |   |   |   |   | :red_circle: C |   |  
 | > Document Wikidata and Wikidata API research |   | :red_circle: C | :large_blue_circle: R |   |   |   |   |   |   |  
@@ -131,6 +132,7 @@ empty cell -> None
 | > Team page |:large_blue_circle: R |:large_blue_circle: R | :red_circle: C |   | :large_blue_circle: R |   | :large_blue_circle: R |   |   | 
 | > Player page |:large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R |   | :large_blue_circle: R |   | :red_circle: C |   | |
 | > Authentication of users | :large_blue_circle: R |   |   |   | :red_circle: C |   |   |   |   |  
+| > Account page |   |   |   |   |   |   |   |   |   | :red_circle: C 
 | > Search constraints | :large_blue_circle: R | :red_circle: C |   |   | :large_blue_circle: R | :large_blue_circle: R |   |   |   |  
 | > Non-Functional requirements |   | :large_blue_circle: R |   | :red_circle: C | :large_blue_circle: R | :red_circle: C |   |   |   |  
 | > Posts (under the System Requirements) | :red_circle: C | :large_blue_circle: R |   |   |   |   |   |   |   |  
@@ -143,16 +145,16 @@ empty cell -> None
 | > 4: Liking posts and comments |   | :large_blue_circle: R |   |   |   |   | :red_circle: C |   |   |  
 | > 5: Search |   | :red_circle: C |   |   |   |   | :large_blue_circle: R |   |   |  
 **MOCKUPS** | - | - | - | - | - | - | - | - | - | - | 
-| > Scenario1 desktop | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R  | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :red_circle: C |  
-| > Scenario1 mobile |   |   |   |   |   | :large_blue_circle: R |   | :large_blue_circle: R |   |  
-| > Scenario2 desktop | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R  | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :red_circle: C |  
-| > Scenario2 mobile |   |   |   |   |   | :large_blue_circle: R |   | :large_blue_circle: R |   |  
-| > Scenario3 desktop | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R  | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :red_circle: C |  
-| > Scenario3 mobile |   |   |   |   |   | :large_blue_circle: R |   | :large_blue_circle: R |   |  
-| > Scenario4 desktop | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R  | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :red_circle: C |  
-| > Scenario4 mobile |   |   |   |   |   | :large_blue_circle: R |   | :large_blue_circle: R |   |  
-| > Scenario5 desktop | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R  | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :red_circle: C |  
-| > Scenario5 mobile |   |   |   |   |   | :large_blue_circle: R |   | :large_blue_circle: R |   |  
+| > Scenario1 desktop | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R  | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :red_circle: C | :large_blue_circle: R 
+| > Scenario1 mobile |   |   |   |   |   | :large_blue_circle: R |   | :large_blue_circle: R |   | :red_circle: C 
+| > Scenario2 desktop | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R  | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :red_circle: C | :large_blue_circle: R 
+| > Scenario2 mobile |   |   |   |   |   | :large_blue_circle: R |   | :large_blue_circle: R |   | :red_circle: C 
+| > Scenario3 desktop | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R  | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :red_circle: C | :large_blue_circle: R 
+| > Scenario3 mobile |   |   |   |   |   | :large_blue_circle: R |   | :large_blue_circle: R |   | :red_circle: C 
+| > Scenario4 desktop | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R  | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :red_circle: C | :large_blue_circle: R 
+| > Scenario4 mobile |   |   |   |   |   | :large_blue_circle: R |   | :large_blue_circle: R |   | :red_circle: C 
+| > Scenario5 desktop | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R  | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :large_blue_circle: R | :red_circle: C | :large_blue_circle: R 
+| > Scenario5 mobile |   |   |   |   |   | :large_blue_circle: R |   | :large_blue_circle: R |   | :red_circle: C 
 **MILESTONE I REPORT** | - | - | - | - | - | - | - | - | - | - |
 | > Summary of the project and overall status |   |   | :large_blue_circle: R |   |   |   |   | :red_circle: C |   |  
 | > Decisions and choices made |   |   |   |   | :large_blue_circle: R | :red_circle: C |   |   |   |  
