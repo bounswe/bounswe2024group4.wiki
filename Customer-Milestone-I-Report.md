@@ -39,6 +39,25 @@ On our wiki page, we prioritize the 'About Project' section to inform the users.
 
 Roadmap can be accessed [here](https://github.com/orgs/bounswe/projects/47/views/4).
 
+Milestones and Estimations
+1. 
+Due Date:
+Tasks:
+2.
+Estimated Due Date:
+Estimated Tasks:
+3.
+
+Estimated Due Date:
+Estimated Tasks:
+
+4.
+
+Estimated Due Date:
+Estimated Tasks:
+
+5.
+
 ## Member work
 
 | Team member | Task        |
