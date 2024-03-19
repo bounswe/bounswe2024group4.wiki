@@ -78,6 +78,7 @@ DESCRIBE
 Constructs an RDF graph that includes the matches of the pattern.
 
 
+
 ## Linked Data
 
 Firstly, in addition to above-mentioned terms, following simple definitions may help understanding the context better.
@@ -92,7 +93,7 @@ A URI, or Uniform Resource Identifier, is like a web address. It helps computers
 ### What is Linked Data
 Linked Data is a method of structuring and interconnecting data on the web in a way that facilitates seamless integration and understanding. Unlike traditional databases where data is often siloed and disconnected, Linked Data enables us to create a web of interconnected information, where each piece of data is linked to related data points through standardized relationships.
 
-At the heart of Linked Data are four fundamental principles as coined by Tim Berners-Lee:
+At the heart of Linked Data, there are four fundamental principles as coined by Tim Berners-Lee:
 
 #### 1. Use URIs to Identify Things
 Every entity or resource in Linked Data is assigned a unique Uniform Resource Identifier (URI). URIs serve as globally unique identifiers, allowing us to unambiguously refer to specific resources on the web.
@@ -105,6 +106,7 @@ Resource Description Framework (RDF) is the standard data model used in Linked D
 
 #### 4. Include Links to Other URIs
 The true power of Linked Data lies in its ability to create connections between different datasets. By including links to other URIs within RDF triples, we can establish meaningful relationships between resources, enriching the overall web of data.
+
 
 ### Benefits and Applications of Linked Data
 Linked Data brings many benefits and uses in the digital world. It helps different systems work together smoothly by providing a common way to represent and share data, making it easier to combine large and varied datasets from different places. This makes it simpler to find and reuse information across various projects, saving time and effort. Linked Data also powers knowledge graphs, which organize information in a way that computers can understand, helping with smarter searches and predictions. Additionally, it makes it easier to merge different sets of data, even if they come from different places or use different languages, allowing for better collaboration and communication between systems and organizations.
