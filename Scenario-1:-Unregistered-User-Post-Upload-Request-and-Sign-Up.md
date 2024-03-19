@@ -28,7 +28,7 @@
 
 ***
 
-1) Unregistered user taps "Create a Post" button
+1) Unregistered user taps create a post button
 2) Create account pop up is shown and user taps "Create Account" button.
 3) User goes to the sign up screen, quickly fills out the registration form.
 4) User verifies his email address with the verification email sent to him
