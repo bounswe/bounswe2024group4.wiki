@@ -29,3 +29,12 @@
 
 - Registered user creates a post:
 <img width="700" alt="Screenshot 2024-03-18 at 12 53 18" src="https://github.com/bounswe/bounswe2024group4/assets/73758627/c5218a27-744e-48d2-95d0-7a660424ac96">
+
+***
+
+1) User scrolls through the app's main screen.
+2) User taps to create a post button and create a post screen is shown.
+3) User fills the inputs that he wants and taps to share button.
+4) His post is shown in main screen.
+
+<img width="1005" alt="Screenshot 2024-03-19 at 20 47 54" src="https://github.com/bounswe/bounswe2024group4/assets/102034862/1a0155d5-7521-447f-a5a4-9da62e0d9663">
