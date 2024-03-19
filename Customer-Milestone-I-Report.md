@@ -39,44 +39,44 @@ On our wiki page, we prioritize the 'About Project' section to inform the users.
 
 Roadmap can be accessed [here](https://github.com/orgs/bounswe/projects/47/views/4).
 
-Milestones and Estimations
+#### **Milestones and Estimations**
 1. Customer Milestone I: Requirements
 Due Date: 19.03.2024
 Tasks:
-- Research about relevant topics should be made
-- Requirements should be documented
-- Scenarios and mockups should be created
-- Elicitation questions should be decided and asked to the customer
+  - Research about relevant topics should be made
+  - Requirements should be documented
+  - Scenarios and mockups should be created
+  - Elicitation questions should be decided and asked to the customer
 
 2. Design
 Estimated Due Date: 19.04.2024
 Estimated Tasks:
-- Design choices should be made and they should be comprehensive
-- Mockups can be rewieved and new mockups can be created
-- Data structures should be decided
-- Pseudocodes can be created
-- Appropriate libraries should be investigated
+  - Design choices should be made and they should be comprehensive
+  - Mockups can be reviewed and new mockups can be created
+  - Data structures should be decided
+  - Pseudocodes can be created
+  - Appropriate libraries should be investigated
 
 3. Implementation
 Estimated Due Date: 17.05.2024
 Estimated Tasks:
-- An implementation roadmap may be created which is created considering the dependencies of code parts on each part
-- This roadmap should be divided fairly among team members
-- If something is decided to be unimplementable or inefficient design should be updated accordingly
+  - An implementation roadmap may be created which is created considering the dependencies of code parts on each part
+  - This roadmap should be divided fairly among team members
+  - If something is decided to be unimplementable or inefficient design should be updated accordingly
 
 4. Verification
 Estimated Due Date: 27.05.2024
 Estimated Tasks: 
-- Code should be rewieved in order to make sure that good practices are used and there are no simple mistakes
-- Program should be tested in a compelling manner
-- Requirements should be overwieved to make sure that everything is implemented
+  - Code should be reviewed in order to make sure that good practices are used and there are no simple mistakes
+  - Program should be tested in a compelling manner
+  - Requirements should be overviewed to make sure that everything is implemented
 
 5. Maintenance
 Estimated Due Date: none
 Estimated Tasks:
-- User feedbacks should be investigated
-- Any bugs should be fixed
-- If needed/decided new features should be added 
+  - User feedbacks should be investigated
+  - Any bugs should be fixed
+  - If needed/decided new features should be added 
 
 ## Member work
 
