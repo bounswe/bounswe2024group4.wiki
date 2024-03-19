@@ -77,7 +77,7 @@ Hi, I am Ceyhun, a third year Computer Engineering student at Bogazici Universit
 |-------------|------|-------|-----------------|
 | Attending weekly meeting | Communication | 1 hour | - |
 | Writing requirements for Player page | Deliverable | 30 minutes | - |
-| Creating the scenario for liking posts and comments | Deliverable | 1 hour | - |
+| Creating a scenario for liking posts and comments | Deliverable | 1 hour | - |
 | Researching and documenting Linked Data | Research and Documenting | 1 hour | - |
 
 </details>
