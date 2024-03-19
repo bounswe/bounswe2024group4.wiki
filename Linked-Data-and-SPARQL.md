@@ -1,5 +1,3 @@
-## Linked Data
-
 ## SPARQL
 
 ### What is SPARQL?
@@ -78,6 +76,41 @@ DESCRIBE
 ```
 
 Constructs an RDF graph that includes the matches of the pattern.
+
+
+## Linked Data
+
+Firstly, in addition to above-mentioned terms, following simple definitions may help understanding the context better.
+
+#### What is HTTP
+HTTP, or Hypertext Transfer Protocol, is like a language computers use to talk to each other on the internet. It's what makes web pages load when you type in a website address. When you click a link or type a URL into your browser, it sends an HTTP request to a server asking for the webpage, and the server responds by sending back the webpage you asked for. So, HTTP is basically the way web browsers and servers communicate to show you web pages.
+
+#### What is URI
+A URI, or Uniform Resource Identifier, is like a web address. It helps computers find things on the internet, such as web pages, files, or images. It's a unique string of characters that tells your browser where to go when you click a link or type in a URL.
+
+
+### What is Linked Data
+Linked Data is a method of structuring and interconnecting data on the web in a way that facilitates seamless integration and understanding. Unlike traditional databases where data is often siloed and disconnected, Linked Data enables us to create a web of interconnected information, where each piece of data is linked to related data points through standardized relationships.
+
+At the heart of Linked Data are four fundamental principles as coined by Tim Berners-Lee:
+
+#### 1. Use URIs to Identify Things
+Every entity or resource in Linked Data is assigned a unique Uniform Resource Identifier (URI). URIs serve as globally unique identifiers, allowing us to unambiguously refer to specific resources on the web.
+
+#### 2. Use HTTP URIs
+HTTP URIs are particularly powerful because they enable direct access to resources via the web. By using HTTP URIs, we can leverage the existing infrastructure of the World Wide Web to retrieve data and navigate between interconnected resources.
+
+#### 3. Provide Useful Information Using RDF
+Resource Description Framework (RDF) is the standard data model used in Linked Data. RDF enables us to express relationships between resources using simple subject-predicate-object statements, known as triples. These triples form the building blocks of Linked Data graphs.
+
+#### 4. Include Links to Other URIs
+The true power of Linked Data lies in its ability to create connections between different datasets. By including links to other URIs within RDF triples, we can establish meaningful relationships between resources, enriching the overall web of data.
+
+### Benefits and Applications of Linked Data
+Linked Data brings many benefits and uses in the digital world. It helps different systems work together smoothly by providing a common way to represent and share data, making it easier to combine large and varied datasets from different places. This makes it simpler to find and reuse information across various projects, saving time and effort. Linked Data also powers knowledge graphs, which organize information in a way that computers can understand, helping with smarter searches and predictions. Additionally, it makes it easier to merge different sets of data, even if they come from different places or use different languages, allowing for better collaboration and communication between systems and organizations.
+
+
+
 
 
 
