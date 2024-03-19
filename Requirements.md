@@ -1,11 +1,11 @@
 ## Glossary
 
 - **Guest**: Guest is a user who use the software without signing up
-- **Main Page**:
+- **Main Page**: Page where the feed of posts are located.
 - **Member**: Member is a user who has previously signed up
 - **Platform**: A software or hardware-based system designed to serve a specific purpose, enabling users to perform certain functions.
 - **Player**: A player in NBA league that has his own page in which relevant information about the player can be found.
-- **Post**:
+- **Post**: Content created and shared by a member.
 - **Team**: A team in NBA league that has its own page in which relevant information about the team can be found.
 - **User**: Individual that interacts with the software to perform tasks, access information, or utilize its features.
 ---
