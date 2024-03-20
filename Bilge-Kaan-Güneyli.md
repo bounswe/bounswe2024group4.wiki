@@ -88,3 +88,12 @@ Hi, I'm Kaan, a third year computer engineering student. My main interest is on 
 | Perform the research for similar pages in the domain and document | Research and Documentation | 45 mins | - |
 
 </details>
+
+<details>
+  <summary>Week 6</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Create and document the estimated project plan | Deliverable | 30 mins | - |
+
+</details>
