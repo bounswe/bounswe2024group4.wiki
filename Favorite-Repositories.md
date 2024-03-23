@@ -1,14 +1,5 @@
 # List of the favorite repositories of our group members
 
-// TODO: Remove the template after all members finish their task
-## [clickable-repo-name](https://github.com/fictional-organization/fictional-repo)
-
-This repo does this and I like this repo because something.
-
--my-name-here
-
----
-
 ## [openzeppelin-contracts](https://github.com/OpenZeppelin/openzeppelin-contracts)
 
 `Openzeppelin Contracts` is the most popular Solidity library for smart contract development. It contains the de-facto standard implementations of token specifications such as `ERC20`, `ERC721` and `ERC4626`, also the necessary building blocks of smart contracts in production, such as access control, protocol governance, mathematics and certain security mechanisms. 
