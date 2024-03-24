@@ -29,9 +29,9 @@
 
 <details><summary>1.1.1.2 Account </summary>
 
-- 1.1.1.2.1 Members should be able to view and edit their account information, including username, email address, profile picture (optional), bio (optional).
-- 1.1.1.2.2 Members should be able to set their notification preferences, such as email notifications for comments, likes, and mentions, frequency of receiving notifications (e.g., daily, weekly), choosing notification types (e.g., email, in-app).
-- 1.1.1.2.3 Members should be able to control their privacy settings, such as who can see their posts and profile information (e.g., public, friends only), whether their profile appears in search results, Ability to block other users.
+- 1.1.1.2.1 Members shall be able to view and edit their account information, including username, email address, profile picture (optional), bio (optional).
+- 1.1.1.2.2 Members shall be able to set their notification preferences, such as email notifications for comments, likes, and mentions, frequency of receiving notifications (e.g., daily, weekly), choosing notification types (e.g., email, in-app).
+- 1.1.1.2.3 Members shall be able to control their privacy settings, such as who can see their posts and profile information (e.g., public, friends only), whether their profile appears in search results, Ability to block other users.
 
 </details>
 
