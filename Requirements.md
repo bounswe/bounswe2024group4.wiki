@@ -59,28 +59,28 @@
 
 <details><summary>1.2.1 Main page </summary>
 
-- 1.2.1.1 The main page should display the posts of users about the teams and the players.
-- 1.2.1.2 The main page should refresh automatically to show the latest posts.
-- 1.2.1.3 The main page should feature a scroll option for viewing older posts.
-- 1.2.1.4 The main page should maintain acceptable refresh and loading times for posts, images, videos, and external links.
-- 1.2.1.5 The main page should include two separate feeds:
+- 1.2.1.1 The main page shall display the posts of users about the teams and the players.
+- 1.2.1.2 The main page shall refresh automatically to show the latest posts.
+- 1.2.1.3 The main page shall feature a scroll option for viewing older posts.
+- 1.2.1.4 The main page shall maintain acceptable refresh and loading times for posts, images, videos, and external links.
+- 1.2.1.5 The main page shall include two separate feeds:
 - 1.2.1.6 Following Feed: Displays posts from users that the current user follows, prioritizing content from followed users.
 - 1.2.1.7 Today's Hot Feed: Displays posts based on current popularity, trending topics, and engagement metrics, providing users with a snapshot of the most relevant and popular content for the day.
-- 1.2.1.8 Users should have the option to toggle between the Following Feed and Today's Hot Feed to customize their viewing experience.
-- 1.2.1.9 Today's Hot Feed should dynamically update throughout the day based on real-time engagement and popularity metrics, ensuring freshness and relevance.
+- 1.2.1.8 Users shall have the option to toggle between the Following Feed and Today's Hot Feed to customize their viewing experience.
+- 1.2.1.9 Today's Hot Feed shall dynamically update throughout the day based on real-time engagement and popularity metrics, ensuring freshness and relevance.
 
 
 </details>
 
 <details><summary>1.2.2 Team pages </summary>
 
-- 1.2.2.1 Each team's page should showcase which conference the team is playing in, head coach of the team, team's stadium and location.
+- 1.2.2.1 Each team's page shall showcase which conference the team is playing in, head coach of the team, team's stadium and location.
 
 </details>
 
 <details><summary>1.2.3 Player pages </summary>
 
-- 1.2.3.1 Each player's page should showcase which teams the player had played for, player's current team, position, jersey number, height, age and social media account.
+- 1.2.3.1 Each player's page shall showcase which teams the player had played for, player's current team, position, jersey number, height, age and social media account.
 
 </details>
 
