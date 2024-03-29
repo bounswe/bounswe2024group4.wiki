@@ -1,13 +1,23 @@
 ## Glossary
 
-- **Guest**: Guest is a user who use the software without signing up
+- **Account**: A personal digital space on a platform, typically requiring authentication with a unique username and password, where members can manage their preferences, access personalized content, and interact with the platform's features.
+- **Authentication**: The process of verifying the identity of a user or entity attempting to access a system, network, or service.
+- **Comment**: A response that users write under posts on the platform to share their thoughts or react to shared post.
+- **Filter**: Tools or options provided within the platform's searching function enabling users to refine search results based on specific criteria.
+- **Guest**: Guest is a user who use the software without signing up.
+- **Like**: A feature on the platform that users use to express appreciation or agreement with a post or content shared by others.
 - **Main Page**: Page where the feed of posts are located.
-- **Member**: Member is a user who has previously signed up
+- **Member**: Member is a user who has previously signed up.
+- **Mention**: The act of tagging or referring to another user in a post or comment on the platform.
+- **NBA**: National Basketball Association, which is premier professional basketball league in North America, featuring 30 teams.
 - **Platform**: A software or hardware-based system designed to serve a specific purpose, enabling users to perform certain functions.
-- **Player**: A player in NBA league that has his own page in which relevant information about the player can be found.
+- **Player Page**: A page on the platform dedicated to providing information about a specific athlete who competes professionally in the National Basketball Association (NBA).
 - **Post**: Content created and shared by a member.
-- **Team**: A team in NBA league that has its own page in which relevant information about the team can be found.
+- **Profile**: A member's personal page on the platform where they share information about themselves and interact with others.
+- **Search**: Functionality within a platform that enables users to find specific content, profiles, information pages or topics of interest by entering keywords or using filters.
+- **Team Page**: A page on the platform dedicated to providing information about a specific professional basketball franchise who competes professionally in the National Basketball Association (NBA).
 - **User**: Individual that interacts with the software to perform tasks, access information, or utilize its features.
+- **Username**: A unique character set chosen by a member to be identified.
 ---
 
 ## 1. Functional requirements
