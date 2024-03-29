@@ -15,7 +15,7 @@ _**Notes by:**_ \
 - Can Kocakulak
 
 # Agenda
-- Milestone shortcomings will be reviewed based on feedback received from the instructor and assistant.
+- Milestone shortcomings will be reviewed based on general feedback received from the instructor and assistant.
 - UML diagrams will be discussed.
 - The potential division into backend, frontend, and Android subgroups will be discussed.
 
