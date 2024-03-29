@@ -87,6 +87,27 @@ I am a third-year computer engineering student at Bogazici University. Throughou
 | Document the Non-Functional Requirements | Documentation  | 1.5 hours | 2 hours |[Accessibility & Availability, Performance & Reliability, Privacy, Security](https://github.com/bounswe/bounswe2024group4/wiki/Requirements) |
 | Writing part of the Decision and Choices section of the Milestone Report | Documentation | 30 minutes | 30 minutes | [Customer Milestone I Report](https://github.com/bounswe/bounswe2024group4/wiki/Customer-Milestone-I-Report)|
 
+</details>
+
+
+
+<details>
+  <summary>Week 6</summary>
+
+| Description | Type | Estimation |Duration | Additional Info |
+|-------------|------|-------|-----------------|- |
+|  |   |   |  | |
+
+
+</details>
+
+
+<details>
+  <summary>Week 7</summary>
+
+| Description | Type | Estimation |Duration | Additional Info |
+|-------------|------|-------|-----------------|- |
+| Attend the Weekly Meeting and Take Note | Meeting and Documentation  | 1.5 hours  | 1.5 hours |[Meeting 6 Notes 28.03.2024](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-6-Notes-%E2%80%90-28.03.2024) |
 
 
 </details>
