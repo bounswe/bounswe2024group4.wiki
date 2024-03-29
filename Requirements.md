@@ -1,6 +1,6 @@
 ## Glossary
 
-- **Account**: A personal digital space on the platform, typically requiring authentication with a unique username and password, where members can manage their preferences, access personalized content, and interact with the platform's features.
+- **Account**: A personal digital space on the platform, typically requiring authentication with a username and password, where members can manage their preferences, access personalized content, and interact with platform's features.
 - **Authentication**: The process of verifying the identity of a user or entity attempting to access a system, network, or service.
 - **Comment**: A response that users write under posts on the platform to share their thoughts or react to content.
 - **Filter**: Tools or options provided within the platform's searching function enabling users to refine search results based on specific criteria.
@@ -19,7 +19,7 @@
 - **Sign Up**: The process of creating a new account on the platform.
 - **Team Page**: A page on the platform dedicated to providing information about a specific professional basketball franchise who competes professionally in the National Basketball Association (NBA).
 - **User**: Individual that interacts with the software to perform tasks, access information, or utilize its features.
-- **Username**: A unique character set chosen by a member to be identified.
+- **Username**: An identifier chosen by members to represent themselves on the platform.
 ---
 
 ## 1. Functional requirements
