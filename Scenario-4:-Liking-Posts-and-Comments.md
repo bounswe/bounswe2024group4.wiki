@@ -26,21 +26,17 @@
 - Finally, Erman creates his ideal fantasy team for the program by the help of combining ideas he read and his deep knowledge of NBA.
 
 ### Mockups
-- User visits another user's personal page:
+#### Web
+1) User visits another user's personal page:
 <img width="700" alt="Screenshot 2024-03-18 at 14 22 56" src="https://github.com/bounswe/bounswe2024group4/assets/73758627/328f21af-f842-4fe7-af92-afaa5cb9e267">
 
-***
-
-
-- User clicks on that user's post:
+2) User clicks on that user's post:
 <img width="700" alt="Screenshot 2024-03-18 at 12 53 52" src="https://github.com/bounswe/bounswe2024group4/assets/73758627/a3f96a48-5873-4b56-980f-aa2832a59952">
 
+3) User clicks on "Comments" button. View of post with comments can be seen under [Scenario 3's Mockups](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-3:-Registered-User-Commenting-on-a-Post).
 
 ***
-- User clicks on "Comments" button. View of post with comments can be seen under Scenario 3's Mockups.
-
-***
-
+#### Mobile
 1) User searches posts of his friends.
 2) User taps like button below the post.
 3) User opens the comments section of the post and likes the comment he wants.
