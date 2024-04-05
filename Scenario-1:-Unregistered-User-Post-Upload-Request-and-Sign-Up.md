@@ -15,19 +15,25 @@
 - Emre goes to the sign up page, quickly fills out the registration form, providing a unique user name (goat_curry), his email address (emre_johnson@boun.edu.tr), and a password (123Nba*).
 - After verifying his email address with the verification email sent to him, Emre gains access to the NBA platform as a registered user. He feels a sense of determination and urgency as he prepares to share his passionate argument in support of Stephen Curry.
 
+### Acceptance Criteria
+* 1.1.2.1.1 Guests shall be able to view the main page.
+* 1.1.1.3.2 Members shall be able to create posts containing text, images and videos.
+* 1.1.1.1.1 Users shall be able to sign up to the platform with a valid email address and a password that contains at least 8 characters, including at least 1 number, 1 special character, 1 uppercase and 1 lowercase letter.
+* 1.1.1.1.2 Users shall choose a unique username that can only contain upper or lowercase letters, numbers and underscore while signing up. 
+
 ### Mockups
+#### Web
 - Unregistered user clicks "Create a Post" button:
 
 <img width="700" alt="Screenshot 2024-03-18 at 12 52 37" src="https://github.com/bounswe/bounswe2024group4/assets/73758627/43564686-debb-441c-9801-b5265de971bb">
 
-***
 
 - Unregistered user clicks "Sign up now" button:
 
 <img width="700" alt="Screenshot 2024-03-18 at 12 52 50" src="https://github.com/bounswe/bounswe2024group4/assets/73758627/b24fc7e4-51b4-4092-854f-50cd237683e9">
 
 ***
-
+#### Mobile
 1) Unregistered user taps create a post button
 2) Create account pop up is shown and user taps "Create Account" button.
 3) User goes to the sign up screen, quickly fills out the registration form.
