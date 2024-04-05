@@ -23,13 +23,10 @@
 
 ### Mockups
 #### Web
-- Unregistered user clicks "Create a Post" button:
-
+1) Unregistered user clicks "Create a Post" button:
 <img width="700" alt="Screenshot 2024-03-18 at 12 52 37" src="https://github.com/bounswe/bounswe2024group4/assets/73758627/43564686-debb-441c-9801-b5265de971bb">
 
-
-- Unregistered user clicks "Sign up now" button:
-
+2) Unregistered user clicks "Sign up now" button:
 <img width="700" alt="Screenshot 2024-03-18 at 12 52 50" src="https://github.com/bounswe/bounswe2024group4/assets/73758627/b24fc7e4-51b4-4092-854f-50cd237683e9">
 
 ***
