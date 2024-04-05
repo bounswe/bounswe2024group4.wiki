@@ -22,20 +22,18 @@
 **Note:** Despite this scenario is created using an unregistered user, searching works the same for registered or unregistered users. So, if the user had registered before starting to search, they would have had the exact same experience.
 
 ### Mockups
-- User searches for "Los Angeles Lakers":
+#### Web
+1) User searches for "Los Angeles Lakers":
 <img width="700" alt="Screenshot 2024-03-18 at 12 54 01" src="https://github.com/bounswe/bounswe2024group4/assets/73758627/59d9dcca-aa93-41b5-ad45-be4df1d5db6a">
 
-***
-
-- User navigates to Los Angeles Lakers info page:
+2) User navigates to Los Angeles Lakers info page:
 <img width="700" alt="Screenshot 2024-03-18 at 12 54 18" src="https://github.com/bounswe/bounswe2024group4/assets/73758627/aa089451-d692-41a5-a64f-81f3ae0d6edf">
 
-***
-- User navigates to Lebron James' info page:
+3) User navigates to Lebron James' info page:
 <img width="700" alt="Screenshot 2024-03-18 at 12 54 30" src="https://github.com/bounswe/bounswe2024group4/assets/73758627/31137b67-7b61-4c1a-8a90-acdde613de3a">
 
 ***
-
+#### Mobile
 1) User scrolls through the main screen of the app and taps to search button.
 2) Search bar is shown. User search for the keyword he want and see related keywords, posts and pages.
 3) User taps team page section. Team page screen is shown.
