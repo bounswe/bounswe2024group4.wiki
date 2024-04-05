@@ -23,11 +23,12 @@
 - He taps the send icon so that the comment is registered and displayed to other users.
 
 ### Mockups
+#### Web
 - Registered user comments on a post:
 <img width="700" alt="Screenshot 2024-03-18 at 14 19 21" src="https://github.com/bounswe/bounswe2024group4/assets/73758627/35d5b5d3-c41c-4bf3-ab61-4735d299f4d4">
 
 ***
-
+#### Mobile
 1) User reads people's posts and taps to comment button in the post he is interested in.
 2) User reads comments, sees the number of likes and taps tap to type button.
 3) User writes his comment and taps to send button.
