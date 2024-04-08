@@ -7,7 +7,7 @@
 - **Background:** John has been a die-hard Los Angeles Lakers fan since childhood. Growing up in LA, he was immersed in the basketball culture and developed an unwavering allegiance to the purple and gold. Despite his demanding job in marketing, John always finds time to catch Lakers games and engage with fellow fans online. He's known among his friends and colleagues for his passionate support of the team and his encyclopedic knowledge of Lakers history.
 
 ### Scenario
-- Scenario John is scrolling through his favorite NBA forum one evening when he comes across a thread discussing the recent performance of the Los Angeles Lakers. To his dismay, he finds several disparaging comments about the team's performance and some questioning the leadership of their star players. Feeling a surge of loyalty and determination, John decides to take action. He knows he needs to defend his beloved Lakers and set the record straight.
+- John is scrolling through his favorite NBA forum one evening when he comes across a thread discussing the recent performance of the Los Angeles Lakers. To his dismay, he finds several disparaging comments about the team's performance and some questioning the leadership of their star players. Feeling a surge of loyalty and determination, John decides to take action. He knows he needs to defend his beloved Lakers and set the record straight.
 
 - With a sense of urgency, he navigates to the platform, eager to share his passionate defense of the Los Angeles Lakers.
 
@@ -20,6 +20,13 @@
 - After crafting his post to perfection, John clicks the "Share" button, sending his fervent defense of the Lakers out into the online world.
 
 - As he watches his post go live on the forum, complete with the engaging image and informative links, John feels a sense of satisfaction knowing he's contributed to the ongoing dialogue about his beloved team.
+
+### Acceptance Criteria
+* 1.1.2.1.1 Guests shall be able to view the main page.
+* 1.1.1.3.2 Members shall be able to create posts containing text, images and videos.
+* 1.2.1.1 The main page shall display the posts of users about the teams and the players.
+* 1.2.5.1 Posts shall support having text, images, and videos and contain user-curated content.
+* 1.2.5.2 Posts shall have redirections to information pages about teams and players.
 
 ### Mockups
 #### Web
