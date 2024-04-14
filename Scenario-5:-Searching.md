@@ -21,6 +21,11 @@
 
 **Note:** Despite this scenario is created using an unregistered user, searching works the same for registered or unregistered users. So, if the user had registered before starting to search, they would have had the exact same experience.
 
+### Acceptance Criteria
+1.2.4.1 Users shall be able to semantically search for queries regardless of them being a guest or member.
+1.2.4.2 Search shall return several results for each query.
+1.2.4.3 Search should return the possible similar results if cannot achieve to find a successful result.
+
 ### Mockups
 #### Web
 1) User searches for "Los Angeles Lakers":
