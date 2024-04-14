@@ -39,7 +39,7 @@ sequenceDiagram
 # Account
 ## View Own Profile
 ```mermaid
-sequenceDiagram
+    sequenceDiagram
     actor U as User
     
     U->>+Profile: getProfile(userID)
@@ -51,7 +51,82 @@ sequenceDiagram
     Database-->> Profile: profilePicture
     Profile->>Database: getBio(userID)
     Database-->> Profile: bio
-    Profile-->>U: profileInformation
-    
+    Profile-->>U: displayProfile(profileInformation)
 ```
 ## Edit Profile
+```mermaid
+    sequenceDiagram
+    actor U as User
+    
+    U->>+Profile: changeUsername(userID, newUsername)
+    alt username is valid
+       Profile->>Database: setUsername(userID, newUsername)
+       alt success
+          Database-->>Profile: <OK>
+          Profile-->>U: <OK, successMessage>
+       else
+          Database-->>Profile: <ERR_CODE>
+          Profile-->>U: <ERR_CODE, errorMessage>
+       end
+    else
+       Profile-->>U: <ERR_CODE, invalidMessage>
+    end
+
+    U->>+Profile: changeEmailAddress(userID, newEmailAddress)
+    alt email address is valid
+       Profile->>Database: setEmailAddress(userID, newEmailAddress)
+       alt success
+          Database-->>Profile: <OK>
+          Profile-->>U: <OK, successMessage>
+       else
+          Database-->>Profile: <ERR_CODE>
+          Profile-->>U: <ERR_CODE, errorMessage>
+       end
+    else
+       Profile-->>U: <ERR_CODE, invalidMessage>
+    end
+
+    U->>+Profile: changeProfilePicture(userID, newProfilePicture)
+    alt profile picture is valid
+       Profile->>Database: setProfilePicture(userID, newProfilePicture)
+       alt success
+          Database-->>Profile: <OK>
+          Profile-->>U: <OK, successMessage>
+       else
+          Database-->>Profile: <ERR_CODE>
+          Profile-->>U: <ERR_CODE, errorMessage>
+       end
+    else
+       Profile-->>U: <ERR_CODE, invalidMessage>
+    end
+
+    U->>+Profile: changeBio(userID, newBio)
+    alt bio is valid
+       Profile->>Database: setBio(userID, newBio)
+       alt success
+          Database-->>Profile: <OK>
+          Profile-->>U: <OK, successMessage>
+       else
+          Database-->>Profile: <ERR_CODE>
+          Profile-->>U: <ERR_CODE, errorMessage>
+       end
+    else
+       Profile-->>U: <ERR_CODE, invalidMessage>
+    end
+
+    U->>+Profile: changePassword(userID, newPassword)
+    alt password is valid
+       Profile->>Database: setPassword(userID, newPassword)
+       alt success
+          Database-->>Profile: <OK>
+          Profile-->>U: <OK, successMessage>
+       else
+          Database-->>Profile: <ERR_CODE>
+          Profile-->>U: <ERR_CODE, errorMessage>
+       end
+    else
+       Profile-->>U: <ERR_CODE, invalidMessage>
+    end
+
+    Profile-->>U: displayProfile(profileInformation)
+```
