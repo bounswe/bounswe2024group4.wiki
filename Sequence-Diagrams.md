@@ -8,20 +8,40 @@ sequenceDiagram
   participant UserInterface
   participant Database
 
-  User->>UserInterface: createPost(title: String, textContent: String, photoContent: Image, videoContent: Video)
-  UserInterface->>Database: Post(title: String, textContent: String, photoContent: Image, videoContent: Video, userID: String)
+  User->>UserInterface: createPost(title, content)
+  UserInterface->>Database: Post(userID, title, content)
 
   alt Success
     Database->>UserInterface: Success.
     UserInterface->>User: Post created successfully.
   else Failure
-    Database->>UserInterface: Error.
-    UserInterface->>User: Post creation failed.
+    Database->>UserInterface: <ERR_CODE>
+    UserInterface->>User: <ERR_CODE, errorMessage>
   end
 
 ```
 
 ## Delete a Post
+
+```mermaid
+
+sequenceDiagram
+  participant User
+  participant UserInterface
+  participant Database
+
+  User->>UserInterface: deletePost(postID)
+  UserInterface->>Database: DeletePost(postID)
+
+  alt Success
+    Database->>UserInterface: Success.
+    UserInterface->>User: Post deleted successfully.
+  else Failure
+    Database->>UserInterface: <ERR_CODE>
+    UserInterface->>User: <ERR_CODE, errorMessage>
+  end
+```
+
 ## Like a Post
 ## View a Post (with its Comments)
 
