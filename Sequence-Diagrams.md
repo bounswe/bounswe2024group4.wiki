@@ -1,5 +1,26 @@
 # Post
 ## Create a Post
+
+```mermaid
+
+sequenceDiagram
+  participant User
+  participant UserInterface
+  participant Database
+
+  User->>UserInterface: createPost(title: String, textContent: String, photoContent: Image, videoContent: Video)
+  UserInterface->>Database: Post(title: String, textContent: String, photoContent: Image, videoContent: Video, userID: String)
+
+  alt Success
+    Database->>UserInterface: Success.
+    UserInterface->>User: Post created successfully.
+  else Failure
+    Database->>UserInterface: Error.
+    UserInterface->>User: Post creation failed.
+  end
+
+```
+
 ## Delete a Post
 ## Like a Post
 ## View a Post (with its Comments)
