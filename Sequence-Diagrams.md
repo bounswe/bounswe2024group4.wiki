@@ -127,6 +127,4 @@ sequenceDiagram
     else
        Profile-->>U: <ERR_CODE, invalidMessage>
     end
-
-    Profile-->>U: displayProfile(profileInformation)
 ```
