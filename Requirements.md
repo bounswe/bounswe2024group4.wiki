@@ -100,7 +100,7 @@
 
 - 1.2.4.1 Users shall be able to semantically search for queries regardless of them being a guest or member.
 - 1.2.4.2 Search shall return several results for each query.
-- 1.2.4.3 Search should return a possible similar results if cannot achieve to find a successful result.
+- 1.2.4.3 Search should return the possible similar results if cannot achieve to find a successful result.
 - 1.2.4.4 If the current page is displaying posts in some filtered manner search should work on that domain.
 - 1.2.4.4 Users should be able to create advanced filters (date, user, only followed pages) to decide the domain of their search.
 
