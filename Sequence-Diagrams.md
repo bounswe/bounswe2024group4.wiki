@@ -63,7 +63,35 @@ sequenceDiagram
 ```
 
 ## Delete a Comment
+
+```mermaid
+sequenceDiagram
+    actor U as User
+    U->>+ContentController: deleteComment(comment_id)
+    ContentController->>+ Database: deleteComment(comment_id)
+    alt Success
+       Database-->>ContentController: <OK>
+       ContentController-->> U: displaySuccessMessage("Comment deleted successfully")     
+    else Error
+        Database-->>ContentController: <ERR_CODE>
+        ContentController-->> U: displayErrorMessage("Error occurred while deleting comment")
+    end
+```
+
 ## Like a Comment
+```mermaid
+sequenceDiagram
+    actor U as User
+    U->>+ContentController: likeComment(comment_id)
+    ContentController->>+ Database: likeComment(comment_id)
+    alt Success
+       Database-->>ContentController: <OK, updated_likes>
+       ContentController-->> U: updateLikesCount(comment_id, updated_likes)     
+    else Error
+        Database-->>ContentController: <ERR_CODE>
+        ContentController-->> U: displayErrorMessage("Error occurred while liking comment")
+    end
+```
 
 # Feed
 ## View General Feed
