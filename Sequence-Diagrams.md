@@ -38,4 +38,20 @@ sequenceDiagram
 
 # Account
 ## View Own Profile
+```mermaid
+sequenceDiagram
+    actor U as User
+    
+    U->>+Profile: getProfile(userID)
+    Profile->>Database: getUsername(userID)
+    Database-->> Profile: username
+    Profile->>Database: getEmailAddress(userID)
+    Database-->> Profile: emailAddress
+    Profile->>Database: getProfilePicture(userID)
+    Database-->> Profile: profilePicture
+    Profile->>Database: getBio(userID)
+    Database-->> Profile: bio
+    Profile-->>U: profileInformation
+    
+```
 ## Edit Profile
