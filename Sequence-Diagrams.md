@@ -29,8 +29,29 @@ sequenceDiagram
 ## View Following Feed
 
 # Search
-## Search a Query
-## Search with Filters
+## Search a Query with Filters
+
+```mermaid
+sequenceDiagram
+    actor User
+    User->>Search: search(query, filters)
+    Search->>Database: similaritySearch(query)
+    Search->>Filters: apply(filters)
+    Database->>Filters: filter(results)
+    alt Success
+        Filters-->>Search: <OK, results, tags> 
+        alt tag is team
+        Search-->>User : team page
+        else tag is player
+            Search-->>User : player page
+        else tag is entry
+            Search-->>User : entry
+        end
+    else Fail
+        Filters-->>Search: <ERR_CODE, results, tags>
+        Search-->>User : ERR_CODE
+    end
+```
 
 # User Interactions
 ## View Profiles
