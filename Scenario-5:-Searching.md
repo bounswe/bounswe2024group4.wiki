@@ -22,6 +22,8 @@
 **Note:** Despite this scenario is created using an unregistered user, searching works the same for registered or unregistered users. So, if the user had registered before starting to search, they would have had the exact same experience.
 
 ### Acceptance Criteria
+1.2.2.1 Each team's page shall showcase which conference the team is playing in, head coach of the team, team's stadium and location.
+1.2.3.1 Each player's page shall showcase which teams the player had played for, player's current team, position, jersey number, height, age and social media account.
 1.2.4.1 Users shall be able to semantically search for queries regardless of them being a guest or member.
 1.2.4.2 Search shall return several results for each query.
 1.2.4.3 Search should return the possible similar results if cannot achieve to find a successful result.
