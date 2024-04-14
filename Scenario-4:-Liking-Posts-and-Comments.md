@@ -25,6 +25,12 @@
 
 - Finally, Erman creates his ideal fantasy team for the program by the help of combining ideas he read and his deep knowledge of NBA.
 
+### Acceptance Criteria
+* 1.1.3.2.3 Members should be able to like and comment on other member posts, and should be able to like other user's comments.
+* 1.2.1.1 The main page shall display the posts of users about the teams and the players.
+* 1.2.1.3 The main page shall feature a scroll option for viewing older posts.
+* 1.2.4.1 Users shall be able to semantically search for queries regardless of them being a guest or member.
+
 ### Mockups
 #### Web
 1) User visits another user's personal page:
