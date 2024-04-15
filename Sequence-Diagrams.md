@@ -67,8 +67,8 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
     actor U as User
-    U->>+ContentController: deleteComment(comment_id)
-    ContentController->>+ Database: deleteComment(comment_id)
+    U->>+ContentController: deleteComment(post_id, comment_id)
+    ContentController->>+ Database: deleteComment(post_id, comment_id)
     alt Success
        Database-->>ContentController: <OK>
        ContentController-->> U: displaySuccessMessage("Comment deleted successfully")     
@@ -82,8 +82,8 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
     actor U as User
-    U->>+ContentController: likeComment(comment_id)
-    ContentController->>+ Database: likeComment(comment_id)
+    U->>+ContentController: likeComment(post_id, comment_id)
+    ContentController->>+ Database: likeComment(post_id, comment_id)
     alt Success
        Database-->>ContentController: <OK, updated_likes>
        ContentController-->> U: updateLikesCount(comment_id, updated_likes)     
