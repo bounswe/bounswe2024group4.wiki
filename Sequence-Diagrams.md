@@ -43,7 +43,37 @@ sequenceDiagram
 ```
 
 ## Like a Post
+
+```mermaid
+sequenceDiagram
+    actor User
+    User->>+UserInterface: likePost(post_id)
+    UserInterface->>+ Database: likePost(post_id)
+    alt Success
+       Database-->>UserInterface: <OK, post_likes>
+       UserInterface-->> User: updatePostLikes(post_id, updated_likes)     
+    else Failure
+        Database-->>UserInterface: <ERR_CODE>
+        UserInterface-->> User: displayErrorMessage(ERR_CODE, errorMessage)
+    end
+```
+
 ## View a Post (with its Comments)
+
+```mermaid
+sequenceDiagram
+    actor User
+    User->>+UserInterface: viewPost(post_id)
+    UserInterface->>+ Database: viewPost(post_id)
+    alt Success
+       Database-->>UserInterface: <OK, post, comments>
+       UserInterface-->> User: displayPost(post)
+       UserInterface-->> User: displayComments(comments)     
+    else Failure
+        Database-->>UserInterface: <ERR_CODE>
+        UserInterface-->> User: displayErrorMessage(ERR_CODE, errorMessage)
+    end
+```
 
 # Comment
 ## Create a Comment
