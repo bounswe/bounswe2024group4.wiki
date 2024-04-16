@@ -12,11 +12,11 @@ sequenceDiagram
   UserInterface->>Database: Post(userID, title, content)
 
   alt Success
-    Database->>UserInterface: Success.
-    UserInterface->>User: Post created successfully.
+    Database-->>UserInterface: Success.
+    UserInterface-->>User: Post created successfully.
   else Failure
-    Database->>UserInterface: <ERR_CODE>
-    UserInterface->>User: <ERR_CODE, errorMessage>
+    Database-->>UserInterface: <ERR_CODE>
+    UserInterface-->>User: <ERR_CODE, errorMessage>
   end
 
 ```
@@ -34,11 +34,11 @@ sequenceDiagram
   UserInterface->>Database: DeletePost(postID)
 
   alt Success
-    Database->>UserInterface: Success.
-    UserInterface->>User: Post deleted successfully.
+    Database-->>UserInterface: Success.
+    UserInterface-->>User: Post deleted successfully.
   else Failure
-    Database->>UserInterface: <ERR_CODE>
-    UserInterface->>User: <ERR_CODE, errorMessage>
+    Database-->>UserInterface: <ERR_CODE>
+    UserInterface-->>User: <ERR_CODE, errorMessage>
   end
 ```
 
@@ -81,14 +81,14 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
     actor U as User
-    U->>+ContentController: comment(post_id, message)
-    ContentController->>+ Database: saveComment(post_id, message)
+    U->>+UserInterface: comment(post_id, message)
+    UserInterface->>+ Database: saveComment(post_id, message)
     alt Success
-       Database-->>ContentController: <OK, comments>
-       ContentController-->> U: displayComments(comments)     
+       Database-->>UserInterface: <OK, comments>
+       UserInterface-->> U: displayComments(comments)     
     else Error
-        Database-->>ContentController: <ERR_CODE, comments>
-        ContentController-->> U: displayCommentsWithErr(ERR_CODE, comments)
+        Database-->>UserInterface: <ERR_CODE, comments>
+        UserInterface-->> U: displayCommentsWithErr(ERR_CODE, comments)
     end
 ```
 
@@ -97,14 +97,14 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
     actor U as User
-    U->>+ContentController: deleteComment(post_id, comment_id)
-    ContentController->>+ Database: deleteComment(post_id, comment_id)
+    U->>+UserInterface: deleteComment(post_id, comment_id)
+    UserInterface->>+ Database: deleteComment(post_id, comment_id)
     alt Success
-       Database-->>ContentController: <OK>
-       ContentController-->> U: displaySuccessMessage("Comment deleted successfully")     
+       Database-->>UserInterface: <OK>
+       UserInterface-->> U: displaySuccessMessage("Comment deleted successfully")     
     else Error
-        Database-->>ContentController: <ERR_CODE>
-        ContentController-->> U: displayErrorMessage("Error occurred while deleting comment")
+        Database-->>UserInterface: <ERR_CODE>
+        UserInterface-->> U: displayErrorMessage("Error occurred while deleting comment")
     end
 ```
 
@@ -112,14 +112,14 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
     actor U as User
-    U->>+ContentController: likeComment(post_id, comment_id)
-    ContentController->>+ Database: likeComment(post_id, comment_id)
+    U->>+UserInterface: likeComment(post_id, comment_id)
+    UserInterface->>+ Database: likeComment(post_id, comment_id)
     alt Success
-       Database-->>ContentController: <OK, updated_likes>
-       ContentController-->> U: updateLikesCount(comment_id, updated_likes)     
+       Database-->>UserInterface: <OK, updated_likes>
+       UserInterface-->> U: updateLikesCount(comment_id, updated_likes)     
     else Error
-        Database-->>ContentController: <ERR_CODE>
-        ContentController-->> U: displayErrorMessage("Error occurred while liking comment")
+        Database-->>UserInterface: <ERR_CODE>
+        UserInterface-->> U: displayErrorMessage("Error occurred while liking comment")
     end
 ```
 
