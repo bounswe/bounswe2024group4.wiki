@@ -14,6 +14,7 @@
 
 ## 🏗️ Project
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2024group4/wiki/Sequence-Diagrams)
+* [Class Diagram](https://github.com/bounswe/bounswe2024group4/wiki/Class-Diagram)
 * [Requirements](https://github.com/bounswe/bounswe2024group4/wiki/Requirements)
 * [Scenario 1 and Mockup](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-1:-Unregistered-User-Post-Upload-Request-and-Sign-Up)
 * [Scenario 2 and Mockup](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-2:-Sharing-a-post)
