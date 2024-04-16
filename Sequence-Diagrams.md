@@ -125,7 +125,34 @@ sequenceDiagram
 
 # Feed
 ## View General Feed
+```mermaid
+sequenceDiagram
+    actor User
+    User->>+FeedController: viewGeneralFeed(userID)
+    FeedController->>+Database: getGeneralFeed(userID)
+    Database-->>FeedController: generalFeed
+    alt Success
+        FeedController-->>User: displayGeneralFeed(generalFeed)
+    else Error
+        FeedController-->>User: displayErrorMessage("Error retrieving general feed")
+    end
+
+```
+
 ## View Following Feed
+```mermaid
+sequenceDiagram
+    actor User
+    User->>+FeedController: viewFollowingFeed(userID)
+    FeedController->>+Database: getFollowingFeed(userID)
+    Database-->>FeedController: followingFeed
+    alt Success
+        FeedController-->>User: displayFollowingFeed(followingFeed)
+    else Error
+        FeedController-->>User: displayErrorMessage("Error retrieving following feed")
+    end
+
+```
 
 # Search
 ## Search a Query with Filters
