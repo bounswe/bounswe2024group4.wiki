@@ -30,10 +30,10 @@ _**Notes by:**_ \
 
 
 ## Tasks
-| Task        | Assignee |
-| ----------- | ----------- |
-|  Develop class diagram      | Murat Can Kocakulak |
-|  Draft use case diagram      | Batuhan Canlı |
-|  Initialize the mobile part of the project      | Zeynep Buse Aydın - Talha Ordukaya - Nurullah Uçan |
-|  Initialize the backend part of the project      | Berat Yılmaz - Bilge Kaan Güneyli - Fatih Demir - Murat Can Kocakulak |
-|  Initialize the frontend part of the project      | Sena Özpınar - Batuhan Canlı - Ceyhun Sonyürek |
+| Task        | Assignee | Deadline |
+| ----------- | ----------- | ----------- |
+|  Develop class diagram      | Murat Can Kocakulak | 19/04/2024 23:59 |
+|  Draft use case diagram      | Batuhan Canlı | 19/04/2024 23:59 |
+|  Initialize the mobile part of the project      | Zeynep Buse Aydın - Talha Ordukaya - Nurullah Uçan | 20/04/2024 23:59 |
+|  Initialize the backend part of the project      | Berat Yılmaz - Bilge Kaan Güneyli - Fatih Demir - Murat Can Kocakulak | 20/04/2024 23:59 |
+|  Initialize the frontend part of the project      | Sena Özpınar - Batuhan Canlı - Ceyhun Sonyürek | 20/04/2024 23:59 |
