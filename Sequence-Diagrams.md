@@ -48,7 +48,7 @@ sequenceDiagram
 sequenceDiagram
     actor User
     User->>+UserInterface: likePost(post_id)
-    UserInterface->>+ Database: likePost(post_id)
+    UserInterface->>+ Database: likePost(user_id, post_id)
     alt Success
        Database-->>UserInterface: <OK, post_likes>
        UserInterface-->> User: updatePostLikes(post_id, updated_likes)     
