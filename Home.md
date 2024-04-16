@@ -20,14 +20,14 @@ We will let you know about our project when its determined, now we are setting u
 See how we plan to communicate [here](https://github.com/bounswe/bounswe2024group4/wiki/Communication-Plan).
 
 ## 📝 Meeting Notes
-* [Meeting1 Notes](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-1-Notes-%E2%80%90-18.02.2024)
-* [Meeting2 Notes](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-2-Notes-%E2%80%90-03.03.2024)
-* [Meeting3 Notes](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-3-Notes-%E2%80%90-07.03.2024)
-* [Meeting4 Notes](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-4-Notes-%E2%80%90-10.03.2024)
-* [Meeting5 Notes](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-5-Notes-%E2%80%90-14.03.2024)
-* [Meeting6 Notes](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-6-Notes-%E2%80%90-28.03.2024)
-* [Meeting7 Notes](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-7-Notes-%E2%80%90-01.04.2024)
-* [Meeting8 Notes](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-8-Notes-%E2%80%90-16.04.2024)
+* [Meeting1 Notes - 18.02.2024](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-1-Notes-%E2%80%90-18.02.2024)
+* [Meeting2 Notes - 03.03.2024](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-2-Notes-%E2%80%90-03.03.2024)
+* [Meeting3 Notes - 07.03.2024](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-3-Notes-%E2%80%90-07.03.2024)
+* [Meeting4 Notes - 10.03.2024](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-4-Notes-%E2%80%90-10.03.2024)
+* [Meeting5 Notes - 14.03.2024](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-5-Notes-%E2%80%90-14.03.2024)
+* [Meeting6 Notes - 28.03.2024](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-6-Notes-%E2%80%90-28.03.2024)
+* [Meeting7 Notes - 01.04.2024](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-7-Notes-%E2%80%90-01.04.2024)
+* [Meeting8 Notes - 16.04.2024](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-8-Notes-%E2%80%90-16.04.2024)
 
 ## 🧪 Research
 * [Git Research](https://github.com/bounswe/bounswe2024group4/wiki/Git-Research)
