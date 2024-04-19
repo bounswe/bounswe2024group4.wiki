@@ -1,13 +1,13 @@
 # Overall System Use Case Diagram
 ```mermaid
 flowchart TD
-    A[User] --> B(Create Post)
-    A[User] --> h(Comment on Post)
-    A[User] --> i(Like Post)
-    A[User] --> j(Follow User)
-    A[User] --> k(Search Post)
-    A[User] --> m(View Post)
-    A[User] --> l(View Player/Team Page)
+    A[Member] --> B(Create Post)
+    A[Member] --> h(Comment on Post)
+    A[Member] --> i(Like Post)
+    A[Member] --> j(Follow User)
+    A[Member] --> k(Search Post)
+    A[Member] --> m(View Post)
+    A[Member] --> l(View Player/Team Page)
 
     G[Guest] --> m
     G[Guest] --> k
