@@ -4,6 +4,7 @@ flowchart TD
     A[Member] --> B(Create Post)
     A[Member] --> h(Comment on Post)
     A[Member] --> i(Like Post)
+    A[Member] --> likecom(Like Comment)
     A[Member] --> j(Follow User)
     A[Member] --> k(Search Post)
     A[Member] --> m(View Post)
@@ -17,5 +18,6 @@ flowchart TD
     h -.->|extend| Edit_Comment[Edit Comment]
     h -.->|extend| del_Comment[Delete Comment]
     i -.->|extend|Unlike
+    likecom  -.->|extend|Unlike
 ```
     
