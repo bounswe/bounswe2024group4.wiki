@@ -24,4 +24,25 @@ flowchart TD
     block-.->|extend|Unblock
     likecom  -.->|extend|Unlike
 ```
+
+# Membership System Use Case Diagram
+```mermaid
+flowchart TD
+    A[member] -->B[Login]
+    A[member] -->c[Logout]
+    A[member] -->changepas[Change Password]
+    A[member] -->changemail[Change Email]
+    A[member] -->changeusname[Change Username]
+    A[member] -->setprivacy[Set Privacy of Profile]
+    A[member] -->viewprofile[View Profile]
+    A[member] -->setnotification[Set Notification Pref.]
+    viewprofile-.->|extend| editprof[Edit Profile]
+    guest[guest] --> g[Register]
+    g-.->|include| check1[Check email]
+    g-.->|include| check2[Check password]
+    g-.->|include| check3[Check username]
+
+    B-.->|include| check[Check password and username/email]
+```
+
     
