@@ -6,9 +6,11 @@ flowchart TD
     A[Member] --> i(Like Post)
     A[Member] --> likecom(Like Comment)
     A[Member] --> j(Follow Member)
+    A[Member] --> block(Block Member)
     A[Member] --> k(Search Post)
     A[Member] --> m(View Post)
     A[Member] --> l(View Player/Team Page)
+    
 
     G[Guest] --> m
     G[Guest] --> k
@@ -19,6 +21,7 @@ flowchart TD
     h -.->|extend| del_Comment[Delete Comment]
     i -.->|extend|Unlike
     j -.->|extend|Unfollow
+    block-.->|extend|Unblock
     likecom  -.->|extend|Unlike
 ```
     
