@@ -4,12 +4,12 @@
 ```mermaid
 
 sequenceDiagram
-  participant User
+  actor User
   participant UserInterface
   participant Database
 
   User->>UserInterface: createPost(title, content)
-  UserInterface->>Database: Post(userID, title, content)
+  UserInterface->>Database: post(userID, title, content)
 
   alt Success
     Database-->>UserInterface: Success.
@@ -26,12 +26,12 @@ sequenceDiagram
 ```mermaid
 
 sequenceDiagram
-  participant User
+  actor User
   participant UserInterface
   participant Database
 
   User->>UserInterface: deletePost(postID)
-  UserInterface->>Database: DeletePost(postID)
+  UserInterface->>Database: deletePost(postID)
 
   alt Success
     Database-->>UserInterface: Success.
@@ -181,7 +181,47 @@ sequenceDiagram
 
 # User Interactions
 ## View Profiles
+
+```mermaid
+sequenceDiagram
+    actor U as User
+    U->>+UserInterface: getOtherProfile(userID)
+    UserInterface->>Database: getUsername(userID)
+    Database-->> UserInterface: username
+    UserInterface->>Database: getProfilePicture(userID)
+    Database-->> UserInterface: profilePicture
+    UserInterface->>Database: getBio(userID)
+    Database-->> UserInterface: bio
+    UserInterface->>Database: getFollowerCount(userID)
+    Database-->> UserInterface: followerCount
+    UserInterface-->>U: displayOtherProfile(profileInformation)
+    alt allowed to view
+        UserInterface->>Database: getPosts(userID)
+        Database-->> UserInterface: <OK, posts>
+        UserInterface-->>U: displayPosts(posts)
+    else not allowed
+        Database-->> UserInterface: <ERR_CODE>
+        UserInterface-->>U: <ERR_CODE, disallowanceMessage>
+    end
+```
+
 ## Follow Other Users
+
+```mermaid
+sequenceDiagram
+    actor User
+    User->>+UserInterface: followUser(user_id)
+    UserInterface->>+ Database: followUser(user_id)
+    alt Success
+       Database-->>UserInterface: <OK, follower_count>
+       Database->>+FeedController: addFeed(posts)
+       UserInterface-->> User: updateFollowers(user_id, updated_follower_count)
+       FeedController-->> User: updateFollowingFeed(followingFeed)
+    else Failure
+        Database-->>UserInterface: <ERR_CODE>
+        UserInterface-->> User: displayErrorMessage(ERR_CODE, errorMessage)
+    end
+```
 
 # Account
 ## View Own Profile
