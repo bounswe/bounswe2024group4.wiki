@@ -9,7 +9,7 @@ classDiagram
     class UserProfile {
         +string profilePicture
         +string bio
-        +list Favorite Posts 
+        +list BookMarks
 
     }
     class Post {
