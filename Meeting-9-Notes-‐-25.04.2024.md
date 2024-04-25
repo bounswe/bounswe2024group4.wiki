@@ -26,7 +26,7 @@ _**Notes by:**_ \
 | Task        | Assignee    | Deadline    |
 | ----------- | ----------- | ----------- |
 |   Create sequence diagram for bookmarking | |30.04.2024 |
-|       Create squence diagram for Wikidata API requirement      |    30.04.2024         |
+|       Create squence diagram for Wikidata API requirement      | |    30.04.2024         |
 |   Add bookmarking to the use case diagrams         |             |    30.04.2024         |
 |   Create sequence diagram for bookmarking          |             |   30.04.2024          |
 | Adding bookmarking to class diagram           |             |   30.04.2024          |
