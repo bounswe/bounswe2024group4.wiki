@@ -9,8 +9,6 @@ classDiagram
     class UserProfile {
         +string profilePicture
         +string bio
-        +list BookMarks
-
     }
     class Post {
         +int ID
@@ -44,6 +42,10 @@ classDiagram
         +int age
         +string socialMediaAccount
     }
+    class Bookmark {
+        +int ID
+        +datetime bookmarkedOn
+    }
     class PostFeed {
         -- Aggregates posts
     }
@@ -52,12 +54,12 @@ classDiagram
     User "1" --> "*" Post : creates
     User "1" --> "*" Comment : writes
     User "1" --> "*" Like : gives
+    User "1" --> "*" Bookmark : bookmarks
+    Bookmark "1" --> "1" Post : refers_to
     Post "1" --> "*" Comment : includes
     Post "1" --> "*" Like : receives
     Comment "1" --> "*" Like : receives
     TeamPage "1" --> "*" PlayerPage : includes
     PlayerPage "*" --> "1" TeamPage : plays_for
-
-
 
 ```
