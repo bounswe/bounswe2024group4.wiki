@@ -25,7 +25,6 @@ _**Notes by:**_ \
 ## Tasks
 | Task        | Assignee    | Deadline    |
 | ----------- | ----------- | ----------- |
-|   Adding requirement to wikidata          |             |             |
 |   Create sequence diagram for bookmarking
 |       Create squence diagram for Wikidata API requirement      |             |
 |   Add bookmarking to the use case diagrams         |             |             |
