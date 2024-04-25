@@ -29,4 +29,4 @@ _**Notes by:**_ \
 |       Create squence diagram for Wikidata API requirement      |             |
 |   Add bookmarking to the use case diagrams         |             |             |
 |   Create sequence diagram for bookmarking          |             |             |
-|   Adding requirement to wikidata          |             |             |
+| Adding bookmarking to class diagram           |             |             |
