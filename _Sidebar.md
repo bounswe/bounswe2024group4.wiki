@@ -30,6 +30,7 @@
 ## 📝 Meeting Notes
 
 * [Backend Team Meeting1 Notes - 20.04.2024](https://github.com/bounswe/bounswe2024group4/wiki/Backend-Team-Meeting-7-Notes-%E2%80%90-20.04.2024)
+* [Meeting9 Notes - 25.04.2024](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-9-Notes-%E2%80%90-25.04.2024)
 * [Meeting8 Notes - 16.04.2024](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-8-Notes-%E2%80%90-16.04.2024)
 * [Meeting7 Notes - 01.04.2024](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-7-Notes-%E2%80%90-01.04.2024)
 * [Meeting6 Notes - 28.03.2024](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-6-Notes-%E2%80%90-28.03.2024)
