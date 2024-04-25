@@ -15,12 +15,19 @@ _**Notes by:**_ \
 - Talha Ordukaya
 
 # Agenda
-* 
+* Overviewing Milestone 2 
+* Allocation of tasks for milestone 2
 
 # Action Items
-* 
+* Reviewing feedbacks on our works 
+* Class diagram rechecked
 
 ## Tasks
 | Task        | Assignee    | Deadline    |
 | ----------- | ----------- | ----------- |
-|             |             |             |
+|   Adding requirement to wikidata          |             |             |
+|   Create sequence diagram for bookmarking
+|       Create squence diagram for Wikidata API requirement      |             |
+|   Add bookmarking to the use case diagrams         |             |             |
+|   Create sequence diagram for bookmarking          |             |             |
+|   Adding requirement to wikidata          |             |             |
