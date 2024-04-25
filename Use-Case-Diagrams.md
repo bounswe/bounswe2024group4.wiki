@@ -35,7 +35,6 @@ flowchart TD
     A[member] -->changeusname[Change Username]
     A[member] -->setprivacy[Set Privacy of Profile]
     A[member] -->viewprofile[View Profile]
-    A[member] -->setnotification[Set Notification Pref.]
     viewprofile-.->|extend| editprof[Edit Profile]
     guest[guest] --> g[Register]
     g-.->|include| check1[Check email]
