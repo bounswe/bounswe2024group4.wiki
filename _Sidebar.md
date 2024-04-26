@@ -29,6 +29,7 @@
 
 ## 📝 Meeting Notes
 
+* [Frontend Team Meeting1 Notes ‐ 26.04.2024](https://github.com/bounswe/bounswe2024group4/wiki/Frontend-Team-Meeting1-Notes-%E2%80%90-26.04.2024)
 * [Mobile Team Meeting1 Notes - 25.04.2024](https://github.com/bounswe/bounswe2024group4/wiki/Mobile-Team-Meeting-%E2%80%90-25.04.2024)
 * [Meeting9 Notes - 25.04.2024](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-9-Notes-%E2%80%90-25.04.2024)
 * [Backend Team Meeting1 Notes - 20.04.2024](https://github.com/bounswe/bounswe2024group4/wiki/Backend-Team-Meeting-7-Notes-%E2%80%90-20.04.2024)
