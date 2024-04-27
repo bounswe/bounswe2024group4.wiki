@@ -42,7 +42,10 @@
 <details><summary>1.1.1.2 Account </summary>
 
 - 1.1.1.2.1 Members shall be able to view and edit their account information, including username, email address, profile picture (optional), bio (optional).
-- 1.1.1.2.2 Members shall be able to control their privacy settings, such as who can see their posts and profile information (e.g., public, friends only), whether their profile appears in search results, Ability to block other users.
+- 1.1.1.2.2 Members shall be able to control their privacy settings, such as who can see their posts and profile information (e.g., public, friends only)
+- 1.1.1.2.3 Members shall be able to control whether their profile appears in search results
+- 1.1.1.2.4 Members should be able to block other users
+- 1.1.1.2.5 Members should be able to unblock the blocked users
 
 </details>
 
