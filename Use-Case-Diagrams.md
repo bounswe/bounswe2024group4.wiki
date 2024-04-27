@@ -40,7 +40,6 @@ flowchart TD
     A[member] -->viewprofile[View Profile]
     viewprofile-.->|extend| editprof[Edit Profile]
     guest[guest] --> g[Register]
-    g-.->|include| check1[Check email]
     g-.->|include| check2[Check password]
     g-.->|include| check3[Check username]
 
