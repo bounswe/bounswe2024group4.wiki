@@ -58,6 +58,38 @@ sequenceDiagram
     end
 ```
 
+## Bookmark a Post
+
+```mermaid
+sequenceDiagram
+    actor User
+    User->>+UserInterface: BookmarkPost(post_id)
+    UserInterface->>+ Database: bookmarkPost(user_id, post_id)
+    alt Success
+       Database-->>UserInterface: <OK, post_bookmarked>
+       UserInterface-->> User: Post bookmarked successfully.  
+    else Failure
+        Database-->>UserInterface: <ERR_CODE>
+        UserInterface-->> User: displayErrorMessage(ERR_CODE, errorMessage)
+    end
+```
+
+## Remove Bookmark from a Post
+
+```mermaid
+sequenceDiagram
+    actor User
+    User->>+UserInterface: RemoveBookmarkPost(post_id)
+    UserInterface->>+ Database: removeBookmarkPost(user_id, post_id)
+    alt Success
+       Database-->>UserInterface: <OK, post_bookmark_deleted>
+       UserInterface-->> User: Post unbookmarked successfully.  
+    else Failure
+        Database-->>UserInterface: <ERR_CODE>
+        UserInterface-->> User: displayErrorMessage(ERR_CODE, errorMessage)
+    end
+```
+
 ## View a Post (with its Comments)
 
 ```mermaid
