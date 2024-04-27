@@ -53,6 +53,8 @@
 - 1.1.3.2.3 Members should be able to like and comment on other member posts, and should be able to like other user's comments.
 - 1.1.3.2.4 Member should be able to delete their posts and comments.
 - 1.1.3.2.5 Members should be able to follow other members.
+- 1.1.3.2.6 Members should be able to bookmark both their own posts and those made by other members.
+- 1.1.3.2.7 Members should have the option to remove bookmarks from both their own posts, as well as those made by other members.
 
 </details>
 
