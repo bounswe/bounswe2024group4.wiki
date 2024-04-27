@@ -88,12 +88,14 @@
 <details><summary>1.2.2 Team pages </summary>
 
 - 1.2.2.1 Each team's page shall showcase which conference the team is playing in, head coach of the team, team's stadium and location.
+- 1.2.2.2 The information that is mentioned on 1.2.2.1 about each team shall be fetched from Wikidata API.
 
 </details>
 
 <details><summary>1.2.3 Player pages </summary>
 
 - 1.2.3.1 Each player's page shall showcase which teams the player had played for, player's current team, position, jersey number, height, age and social media account.
+- 1.2.3.2 The information that is mentioned on 1.2.3.1 about each player shall be fetched from Wikidata API.
 
 </details>
 
