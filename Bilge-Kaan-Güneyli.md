@@ -131,7 +131,7 @@ Hi, I'm Kaan, a third year computer engineering student. My main interest is on 
 | Description | Type | Duration | Additional Info |
 |-------------|------|-------|-----------------|
 | Attend Weekly Meeting | Communication | 40 mins | - |
-| Attend Team Meeting | Communication | 1 hour | - |
+| Attend Backend Team Meeting | Communication | 1 hour | - |
 
 </details>
 
@@ -142,7 +142,8 @@ Hi, I'm Kaan, a third year computer engineering student. My main interest is on 
 |-------------|------|-------|-----------------|
 | Update the estimated project plan and create Roadmap graphic | Research and Implementation | 1 hour | - |
 | Study Django and implement first draft for the create post API | Implementation | 1 day | - |
-| Implement the search API endpoint for teams and players | Implementation | 3 days | - |
+| Implement the search API endpoint for teams and players | Implementation | 2 days | - |
+| Implement the API endpoint for team pages and player pages | Implementation | 1 day | - |
 | Attend Weekly Meeting | Communication | 40 mins | - |
 
 
