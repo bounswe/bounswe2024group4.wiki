@@ -130,6 +130,15 @@ Hi, I'm Kaan, a third year computer engineering student. My main interest is on 
 
 | Description | Type | Duration | Additional Info |
 |-------------|------|-------|-----------------|
+|  | |  | - |
+
+</details>
+
+<details>
+  <summary>Week 11</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
 | Update the estimated project plan and create Roadmap graphic | Deliverable | 1 hour | - |
 
 </details>
