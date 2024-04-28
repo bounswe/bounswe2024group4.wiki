@@ -94,6 +94,42 @@ Hi, I'm Kaan, a third year computer engineering student. My main interest is on 
 
 | Description | Type | Duration | Additional Info |
 |-------------|------|-------|-----------------|
-| Create and document the estimated project plan | Deliverable | 30 mins | - |
+|  | | | - |
+
+</details>
+
+<details>
+  <summary>Week 7</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| | |  | - |
+
+</details>
+
+<details>
+  <summary>Week 8</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+|  | |  | - |
+
+</details>
+
+<details>
+  <summary>Week 9</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Create sequence diagram for searching |  | 1.45 hours | - |
+
+</details>
+
+<details>
+  <summary>Week 10</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Update the estimated project plan and create Roadmap graphic | Deliverable | 1 hour | - |
 
 </details>
