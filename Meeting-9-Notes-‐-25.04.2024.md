@@ -13,6 +13,7 @@ _**Notes by:**_ \
 - Ahmet Batuhan Canlı
 - Nurullah Uçan
 - Talha Ordukaya
+- Murat Can Kocakulak
 
 # Agenda
 * Overviewing Milestone 2 
