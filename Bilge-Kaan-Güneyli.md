@@ -94,7 +94,7 @@ Hi, I'm Kaan, a third year computer engineering student. My main interest is on 
 
 | Description | Type | Duration | Additional Info |
 |-------------|------|-------|-----------------|
-|  | | | - |
+| Create the project plan and document it | Deliverable | 30 mins | - |
 
 </details>
 
@@ -103,7 +103,7 @@ Hi, I'm Kaan, a third year computer engineering student. My main interest is on 
 
 | Description | Type | Duration | Additional Info |
 |-------------|------|-------|-----------------|
-| | |  | - |
+| Attend Weekly Meeting | Communication | 1 hour | - |
 
 </details>
 
@@ -112,8 +112,7 @@ Hi, I'm Kaan, a third year computer engineering student. My main interest is on 
 
 | Description | Type | Duration | Additional Info |
 |-------------|------|-------|-----------------|
-|  | |  | - |
-
+| Attend Weekly Meeting | Communication | 1.30 hours | - |
 </details>
 
 <details>
@@ -121,7 +120,8 @@ Hi, I'm Kaan, a third year computer engineering student. My main interest is on 
 
 | Description | Type | Duration | Additional Info |
 |-------------|------|-------|-----------------|
-| Create sequence diagram for searching |  | 1.45 hours | - |
+| Add the acceptance criteria to Scenario 5 | Deliverable | 30 mins | - |
+| Create sequence diagram for searching | Deliverable | 1.45 hours | - |
 
 </details>
 
@@ -130,7 +130,8 @@ Hi, I'm Kaan, a third year computer engineering student. My main interest is on 
 
 | Description | Type | Duration | Additional Info |
 |-------------|------|-------|-----------------|
-|  | |  | - |
+| Attend Weekly Meeting | Communication | 40 mins | - |
+| Attend Team Meeting | Communication | 1 hour | - |
 
 </details>
 
@@ -139,6 +140,10 @@ Hi, I'm Kaan, a third year computer engineering student. My main interest is on 
 
 | Description | Type | Duration | Additional Info |
 |-------------|------|-------|-----------------|
-| Update the estimated project plan and create Roadmap graphic | Deliverable | 1 hour | - |
+| Update the estimated project plan and create Roadmap graphic | Research and Implementation | 1 hour | - |
+| Study Django and implement first draft for the create post API | Implementation | 1 day | - |
+| Implement the search API endpoint for teams and players | Implementation | 3 days | - |
+| Attend Weekly Meeting | Communication | 40 mins | - |
+
 
 </details>
