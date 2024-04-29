@@ -62,3 +62,74 @@ Hello, I am Murat Can Kocakulak, senior computer engineering student in Bogazici
 
 </details>
 
+<details>
+  <summary>Week 3</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Weekly meeting attendance | Communication | 1 hour | - |
+| - | - | - | - |
+</details>
+
+<details>
+  <summary>Week 4</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Weekly meeting attendance | Communication | 1 hour | - |
+| - | - | - | - |
+</details>
+
+<details>
+  <summary>Week 5</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Weekly meeting attendance | Communication | 1 hour | - |
+| - | - | - | - |
+</details>
+
+<details>
+  <summary>Week 6</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Weekly meeting attendance | Communication | 1 hour | - |
+| - | - | - | - |
+</details>
+
+<details>
+  <summary>Week 7</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Weekly meeting attendance | Communication | 1 hour | - |
+| - | - | - | - |
+</details>
+
+<details>
+  <summary>Week 8</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Weekly meeting attendance | Communication | 1 hour | - |
+| - | - | - | - |
+</details>
+
+<details>
+  <summary>Week 9</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Weekly meeting attendance | Communication | 1 hour | - |
+| - | - | - | - |
+</details>
+
+<details>
+  <summary>Week 10</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Weekly meeting attendance | Communication | 1 hour | - |
+| Construct class diagram for the project | Design | 1 hour | [Class Diagram](https://github.com/bounswe/bounswe2024group4/wiki/Class-Diagram) |
+</details>
