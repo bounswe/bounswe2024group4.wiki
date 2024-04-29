@@ -126,7 +126,7 @@ Hello, I am Murat Can Kocakulak, senior computer engineering student in Bogazici
 </details>
 
 <details>
-  <summary>Week 10</summary>
+  <summary>Week 9</summary>
 
 | Description | Type | Duration | Additional Info |
 |-------------|------|-------|-----------------|
@@ -135,7 +135,7 @@ Hello, I am Murat Can Kocakulak, senior computer engineering student in Bogazici
 </details>
 
 <details>
-  <summary>Week 11</summary>
+  <summary>Week 10</summary>
 
 | Description | Type | Duration | Additional Info |
 |-------------|------|-------|-----------------|
@@ -143,3 +143,15 @@ Hello, I am Murat Can Kocakulak, senior computer engineering student in Bogazici
 | Check the backend part of the code and run it locally | Implementation | 1 hour |  |
 | Create login setup for the backend part | Implementation | 0.5 hour |  |
 </details>
+
+<details>
+  <summary>Week 11</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Weekly meeting attendance | Communication | 1 hour | - |
+| Create the README page for the backend | Implementation | 1 hour | [README](https://github.com/bounswe/bounswe2024group4/blob/main/backend/README.md) |
+| Create RAM for the Milestone 2 | Report | 1 hour | [RAM](https://github.com/bounswe/bounswe2024group4/wiki/Milestone2-%E2%80%90-RAM) |
+</details>
+
+<details>
