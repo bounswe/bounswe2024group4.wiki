@@ -49,16 +49,8 @@ Hello, I am Murat Can Kocakulak, senior computer engineering student in Bogazici
 
 | Description | Type | Duration | Additional Info |
 |-------------|------|-------|-----------------|
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
-| - | - | - | - |
+| Weekly meeting attendance | Communication | 1 hour | - |
+
 
 </details>
 
