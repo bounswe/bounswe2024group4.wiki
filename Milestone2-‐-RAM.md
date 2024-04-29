@@ -7,8 +7,8 @@ empty cell -> None
 **Design**| - | - | - | - | - | - | - | - | - | - |
 Create sequence diagram for bookmarking| - | - | - | - | - | - | - | - | - | - |
 | Update project plan | -- | C | -- | -- | -- | -- | -- | -- | -- |
-| Create the class diagram of the project | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Create the use case diagram of the project | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create the class diagram of the project | -- | R | -- | -- | -- | -- | -- | -- | -- |
+| Create the use case diagram of the project | -- | R | -- | -- | -- | -- | -- | -- | -- |
 |Create squence diagrams related to user activites  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create sequence diagrams related to searching | -- | C | -- | -- | -- | -- | -- | -- | -- |
 | Create squence diagrams related to comments | -- | -- | -- | -- | -- | -- | -- | -- | -- |
