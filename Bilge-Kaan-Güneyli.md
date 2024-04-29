@@ -146,5 +146,15 @@ Hi, I'm Kaan, a third year computer engineering student. My main interest is on 
 | Implement the API endpoint for team pages and player pages | Implementation | 1 day | - |
 | Attend Weekly Meeting | Communication | 40 mins | - |
 
+</details>
+
+<details>
+  <summary>Week 12</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Add the venue location information to the teams page | Implementation | 15 mins | - |
+| Research Wikidata API and document | Research and Documentation | 45 mins | - |
+|  |  |  | - |
 
 </details>
