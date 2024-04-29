@@ -4,7 +4,7 @@ _**Where?**_ \
 _**When?**_ \
 &nbsp;&nbsp;&nbsp; 25.04.2024 21.00 \
 _**Notes by:**_ \
-&nbsp;&nbsp;&nbsp; Murat Can Kocakulak
+&nbsp;&nbsp;&nbsp; Can Kocakulak
 ## Attendees
 - Ceyhun Soyürek
 - Fatih Demir
@@ -13,7 +13,7 @@ _**Notes by:**_ \
 - Ahmet Batuhan Canlı
 - Nurullah Uçan
 - Talha Ordukaya
-- Murat Can Kocakulak
+- Can Kocakulak
 
 # Agenda
 * Overviewing Milestone 2 
@@ -29,4 +29,4 @@ _**Notes by:**_ \
 |   Create sequence diagram for bookmarking | Fatih Demir |30.04.2024 |
 |       Create squence diagram for Wikidata API requirement      | Ceyhun Soyürek |    30.04.2024         |
 |   Add bookmarking to the use case diagrams         |     Batuhan Canlı        |    30.04.2024         |
-| Adding bookmarking to class diagram           |     Murat Can Kocakulak        |   30.04.2024          |
+| Adding bookmarking to class diagram           |      Can Kocakulak        |   30.04.2024          |
