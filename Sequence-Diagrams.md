@@ -190,24 +190,31 @@ sequenceDiagram
 ## Search a Query with Filters
 
 ```mermaid
+
 sequenceDiagram
     actor User
     User->>Search: search(query, filters)
+    Search->>Wikidata API: search(query)
     Search->>Database: similaritySearch(query)
-    Search->>Filters: apply(filters)
-    Database->>Filters: filter(results)
+    Search->>Filter: apply(filters)
+    Database->>Filter: filter(results)
     alt Success
-        Filters-->>Search: <OK, results, tags> 
-        alt tag is team
-        Search-->>User : team page
-        else tag is player
-            Search-->>User : player page
-        else tag is entry
-            Search-->>User : entry
-        end
+        Filter-->>Search: <OK, results> 
+        Search-->>User : entry
     else Fail
-        Filters-->>Search: <ERR_CODE, results, tags>
+        Filter-->>Search: <ERR_CODE, results>
         Search-->>User : ERR_CODE
+    end
+    alt Success
+        Wikidata API-->>Search: <OK, results>
+        alt results.tag is team
+            Search-->>User : team page
+        else results.tag is player
+            Search-->>User : player page
+        end
+    else
+        Wikidata API-->>Search: <ERR_CODE, results>
+        Search-->>User: ERR_CODE
     end
 ```
 
