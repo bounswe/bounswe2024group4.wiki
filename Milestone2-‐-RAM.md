@@ -5,7 +5,7 @@ empty cell -> None
 | | Berat Yılmaz | Bilge Kaan Güneyli | Fatih Demir | Murat Can Kocakulak | Zeynep Buse Aydın | Nurullah Uçan | Ceyhun Sonyürek | Ahmet Batuhan Canlı | Talha Ordukaya |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 **Design**| - | - | - | - | - | - | - | - | - | - |
-Create sequence diagram for bookmarking| - | - | - | - | - | - | - | - | - | - |
+Create sequence diagram for bookmarking| - | - | C | - | - | - | - | - | - | - |
 | Update project plan | -- | C | -- | -- | -- | -- | -- | -- | -- |
 | Create the class diagram of the project | -- | R | -- | -- | -- | -- | -- | -- | -- |
 | Create the use case diagram of the project | -- | R | -- | -- | -- | -- | -- | -- | -- |
@@ -13,7 +13,7 @@ Create sequence diagram for bookmarking| - | - | - | - | - | - | - | - | - | - |
 | Create sequence diagrams related to searching | -- | C | -- | -- | -- | -- | -- | -- | -- |
 | Create squence diagrams related to comments | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create sequence diagrams related to feed  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Create squence diagrams related to posts | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create squence diagrams related to posts | -- | -- | C | -- | -- | -- | -- | -- | -- |
 | Create sequence diagrams related to account | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **Mobile Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create and initialize the mobile project | -- | -- | -- | -- | -- | -- | -- | -- | -- |
@@ -42,14 +42,14 @@ Create sequence diagram for bookmarking| - | - | - | - | - | - | - | - | - | - |
 |Move password validation from backend to frontend  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |Setup React router for frontend | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **Backend Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Initialize | -- | R | -- | -- | -- | -- | -- | -- | -- |
-|Host database on digialocean  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Setup sign-up part | -- | R | -- | -- | -- | -- | -- | -- | -- |
-|Setup login part | -- | R | -- | -- | -- | -- | -- | -- | -- |
-| Dockerize| -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Implement retrieving information from Wikidata for search part  | -- | C | -- | -- | -- | -- | -- | -- | -- |
-|Set up creating post's backend  | -- | C | -- | -- | -- | -- | -- | -- | -- |
-|Implement API endpoint for team/player pages  | -- | C | -- | -- | -- | -- | -- | -- | -- |
+|Initialize | -- | R | C | -- | -- | -- | -- | -- | -- |
+|Host database on digialocean  | -- | -- | C | -- | -- | -- | -- | -- | -- |
+|Setup sign-up part | -- | R | C | -- | -- | -- | -- | -- | -- |
+|Setup login part | -- | R | R | -- | -- | -- | -- | -- | -- |
+| Dockerize| -- | -- | C | -- | -- | -- | -- | -- | -- |
+|Implement retrieving information from Wikidata for search part  | -- | C | R | -- | -- | -- | -- | -- | -- |
+|Set up creating post's backend  | -- | C | R | -- | -- | -- | -- | -- | -- |
+|Implement API endpoint for team/player pages  | -- | C | R | -- | -- | -- | -- | -- | -- |
 |**Report**   | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |Create RAM for Milestone 2  | -- | R | -- | -- | -- | -- | -- | -- | -- |
 |Executive Summary| -- | -- | -- | -- | -- | -- | -- | -- | -- |
