@@ -70,6 +70,7 @@ Hello, I am Murat Can Kocakulak, senior computer engineering student in Bogazici
 |-------------|------|-------|-----------------|
 | Weekly meeting attendance | Communication | 1 hour | - |
 | Fill the Non-functional requirements part in the requirements page	| Deliverable | 0.5 hour | - |
+| Challenges part of the milestone1	| Deliverable | 0.5 hour | - |
 </details>
 
 <details>
