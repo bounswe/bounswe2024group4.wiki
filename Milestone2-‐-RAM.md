@@ -10,7 +10,7 @@ Create sequence diagram for bookmarking| - | - | - | - | - | - | - | - | - | - |
 | Create the class diagram of the project | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create the use case diagram of the project | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |Create squence diagrams related to user activites  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Create sequence diagrams related to searching | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create sequence diagrams related to searching | -- | C | -- | -- | -- | -- | -- | -- | -- |
 | Create squence diagrams related to comments | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |Create sequence diagrams related to feed  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create squence diagrams related to posts | -- | -- | -- | -- | -- | -- | -- | -- | -- |
@@ -29,26 +29,26 @@ Create sequence diagram for bookmarking| - | - | - | - | - | - | - | - | - | - |
 |Initialize| -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | User authentication | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Dockerize | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Design the sign up and login pages | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Design the sign up and login pages | -- | R | -- | -- | -- | -- | -- | -- | -- |
 |Design team page  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |Design player page| -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Connect with backend for login and sign up  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+|Connect with backend for login and sign up  | -- | R | -- | -- | -- | -- | -- | -- | -- |
 | Create demo feed for demo | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |Create profile page | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |Enhance navbar  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |Move password validation from backend to frontend  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |Setup React router for frontend | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **Backend Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Initialize | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+|Initialize | -- | R | -- | -- | -- | -- | -- | -- | -- |
 |Host database on digialocean  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Setup sign-up part | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Setup login part | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+|Setup sign-up part | -- | R | -- | -- | -- | -- | -- | -- | -- |
+|Setup login part | -- | R | -- | -- | -- | -- | -- | -- | -- |
 | Dockerize| -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Implement retrieving information from Wikidata for search part  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Set up creating post's backend  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Implement API endpoint for player pages  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+|Implement retrieving information from Wikidata for search part  | -- | C | -- | -- | -- | -- | -- | -- | -- |
+|Set up creating post's backend  | -- | C | -- | -- | -- | -- | -- | -- | -- |
+|Implement API endpoint for team/player pages  | -- | C | -- | -- | -- | -- | -- | -- | -- |
 |**Report**   | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Create RAM for Milestone 2  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+|Create RAM for Milestone 2  | -- | R | -- | -- | -- | -- | -- | -- | -- |
 |Executive Summary| -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Lessons learned | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Challenges | -- | -- | -- | -- | -- | -- | -- | -- | -- |
