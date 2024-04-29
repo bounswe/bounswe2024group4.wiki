@@ -156,5 +156,6 @@ Hi, I'm Kaan, a third year computer engineering student. My main interest is on 
 | Add the venue location information to the teams page | Implementation | 15 mins | - |
 | Research Wikidata API and document | Research and Documentation | 45 mins | - |
 | Run tests on code | Testing | 1.30 hours  | - |
+| Update the requirements and sequence diagrams about search so that they cover the Wikidata API usage | 30 mins | - | 
 
 </details>
