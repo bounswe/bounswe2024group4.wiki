@@ -39,3 +39,32 @@ To use git you have to use your shell since git works through commands. Below ar
 Branching is a feature of git which enables people to work on a project without messing up the work of others thanks to its tree-like structure. A simple way to explain this is when you create a new branch it is like you create a copy of the same project and whatever you do on this copy does not affect the original project. After you finish your work and test it, you can replace your work with the previous copy.
 
 In git, main branch is called the `master` branch conventionally and they can be managed with the commands explained above. 
+
+# What is Wikidata API?
+
+Wikidata API is an API provided by Wikidata for users in order to make them able to use information from Wikidata databases in their own programs.
+
+# How to Access Wikidata API
+
+It can be reached using the Wikidata API which may be reached with these libraries:
+- `wikidata' and 'wikidataintegrator` for Python
+- `wikidata-sdk` for Javascript
+- `Wikidata-sdk-java` for Java
+Also, the API can be reached with HTTP requests using these libraries:
+- `requests` for Python
+- `axios` for Javascript
+- `OkHttp` for Java
+
+# How to Use Wikidata API in Code?
+
+In Python language, Wikidata API can be used as such:
+
+```python
+# retrive all information about the item Q1234 in Wikidata 
+
+url = 'https://www.wikidata.org/w/api.php'. # Url to Wikidata API
+id = Q1234
+response = requests.get(url, params = {'action': 'wbgetentities', 'format': 'json', 'ids': id, 'language': 'en'}). # Send request to get info of Q1234
+data = response.json()  # Read the JSON response
+print(data)
+```
