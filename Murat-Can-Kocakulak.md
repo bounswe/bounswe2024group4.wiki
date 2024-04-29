@@ -145,4 +145,3 @@ Hello, I am Murat Can Kocakulak, senior computer engineering student in Bogazici
 | Create RAM for the Milestone 2 | Report | 1 hour | [RAM](https://github.com/bounswe/bounswe2024group4/wiki/Milestone2-%E2%80%90-RAM) |
 </details>
 
-<details>
