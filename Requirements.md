@@ -50,17 +50,24 @@
 - 1.1.1.2.5 Members should be able to unblock the blocked users
 
 </details>
+<details><summary>1.1.1.3 User activities </summary>
 
-<details><summary>1.1.1.3 Member activities </summary>
+- 1.1.1.3.1 Users shall be able to view the main page.
+- 1.1.1.3.2 Users shall be able to view the user posts, the team and player pages.
+- 1.1.1.3.3 Users shall be able to access the user posts.
 
-- 1.1.1.3.1 Members shall be able to do all the activities listed in the 1.1.2.1 Guest activities section.
-- 1.1.1.3.2 Members shall be able to create posts containing text, images and videos.
-- 1.1.1.3.3 Members shall be able to like and comment on other member posts, and should be able to like other member's comments.
-- 1.1.1.3.4 Member shall be able to delete their posts and comments.
-- 1.1.1.3.5 Members should be able to follow other members.
-- 1.1.1.3.6 Members should be able to unfollow the following members
-- 1.1.1.3.7 Members should be able to bookmark both their own posts and those made by other members.
-- 1.1.1.3.8 Members should have the option to remove bookmarks from both their own posts, as well as those made by other members.
+</details>
+
+<details><summary>1.1.1.4 Member activities </summary>
+
+- 1.1.1.4.1 Members shall be able to do all the activities listed in the 1.1.2.1 Guest activities section.
+- 1.1.1.4.2 Members shall be able to create posts containing text, images and videos.
+- 1.1.1.4.3 Members shall be able to like and comment on other member posts, and should be able to like other member's comments.
+- 1.1.1.4.4 Member shall be able to delete their posts and comments.
+- 1.1.1.4.5 Members should be able to follow other members.
+- 1.1.1.4.6 Members should be able to unfollow the following members
+- 1.1.1.4.7 Members should be able to bookmark both their own posts and those made by other members.
+- 1.1.1.4.8 Members should have the option to remove bookmarks from both their own posts, as well as those made by other members.
 
 </details>
 
@@ -68,9 +75,7 @@
 
 <details><summary>1.1.2.1 Guest activities </summary>
 
-- 1.1.2.1.1 Guests shall be able to view the main page.
-- 1.1.2.1.2 Guests shall be able to view the user posts, the team and player pages.
-- 1.1.2.1.3 Guests shall be able to access the user posts.
+- 1.1.2.1.1 Guests shall be able to common user activities listed in 1.1.1.3
 
 </details>
 
