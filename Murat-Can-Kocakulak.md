@@ -122,15 +122,6 @@ Hello, I am Murat Can Kocakulak, senior computer engineering student in Bogazici
 | Description | Type | Duration | Additional Info |
 |-------------|------|-------|-----------------|
 | Weekly meeting attendance | Communication | 1 hour | - |
-| - | - | - | - |
-</details>
-
-<details>
-  <summary>Week 9</summary>
-
-| Description | Type | Duration | Additional Info |
-|-------------|------|-------|-----------------|
-| Weekly meeting attendance | Communication | 1 hour | - |
 | Construct class diagram for the project | Design | 1 hour | [Class Diagram](https://github.com/bounswe/bounswe2024group4/wiki/Class-Diagram) |
 </details>
 
