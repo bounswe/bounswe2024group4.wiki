@@ -16,10 +16,12 @@ Create sequence diagram for bookmarking| - | - | - | - | - | - | - | - | - | - |
 | Create squence diagrams related to posts | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create sequence diagrams related to account | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **Mobile Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Initialize | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create and initialize the mobile project | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | User authentication | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Dockerize | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Design the sign up and login pages | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Design and implement the design of the sign up and login pages | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Design the search page | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Implement search | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Design team page | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Design player page | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Connect with backend for login and sign up | -- | -- | -- | -- | -- | -- | -- | -- | -- |
