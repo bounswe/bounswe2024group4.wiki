@@ -9,10 +9,10 @@ Create sequence diagram for bookmarking| - | - | - | - | - | - | - | - | - | - |
 | Update project plan | -- | C | -- | -- | -- | -- | -- | -- | -- |
 | Create the class diagram of the project | -- | R | -- | -- | -- | -- | -- | -- | -- |
 | Create the use case diagram of the project | -- | R | -- | -- | -- | -- | -- | -- | -- |
-|Create squence diagrams related to user activites  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create squence diagrams related to user activites  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create sequence diagrams related to searching | -- | C | -- | -- | -- | -- | -- | -- | -- |
 | Create squence diagrams related to comments | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Create sequence diagrams related to feed  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create sequence diagrams related to feed  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create squence diagrams related to posts | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create sequence diagrams related to account | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **Mobile Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
@@ -20,11 +20,12 @@ Create sequence diagram for bookmarking| - | - | - | - | - | - | - | - | - | - |
 | User authentication | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Dockerize | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Design and implement the design of the sign up and login pages | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Design the search page | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create search page | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Implement search | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Design team page | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Design player page | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Connect with backend for login and sign up | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Implement team page | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Implement player page | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Implement login and sign up | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Implement log out | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create demo feed for demo | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create profile page | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |**Frontend Implementation**  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
