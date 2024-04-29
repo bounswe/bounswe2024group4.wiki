@@ -16,20 +16,20 @@ Create sequence diagram for bookmarking| - | - | - | - | - | - | - | - | - | - |
 | Create squence diagrams related to posts | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create sequence diagrams related to account | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **Mobile Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Initialize | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | User authentication | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Dockerize | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Initialize | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Design the sign up and login pages | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Design team page | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Design player page | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Connect with backend for login and sign up | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create demo feed for demo | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create profile page | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-
 |**Frontend Implementation**  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+|Initialize| -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | User authentication | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Dockerize | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Design the sign up and login pages | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Initialize| -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |Design team page  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |Design player page| -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |Connect with backend for login and sign up  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
