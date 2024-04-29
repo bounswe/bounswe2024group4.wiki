@@ -146,8 +146,8 @@
 
 <details><summary>2.2 Performance & Reliability </summary>
 
-- 2.2.1 The platform shall support at least [specific number] user accounts without performance degradation.
-- 2.2.2 The system shall respond to user requests within at most [specific time, e.g., 3] seconds under normal operating conditions.
+- 2.2.1 The platform shall support at least 150.000 user accounts without performance degradation.
+- 2.2.2 The system shall respond to user requests within at most 4 seconds under normal operating conditions.
 - 2.2.3 The platform shall perform a backup of the database every 24 hours, with the ability to restore data from any point within the last [specific number, e.g., 30] days.
 
 </details>
@@ -163,7 +163,7 @@
 <details><summary>2.4 Security </summary>
 
 - 2.4.1 The platform shall exclusively use the HTTPS protocol for all data transmissions.
-- 2.4.2 The platform shall comply with modern Secure Sockets Layer (SSL) requirements, including [specify requirements, e.g., TLS 1.2 or higher].
+- 2.4.2 The platform shall comply with modern Secure Sockets Layer (SSL) requirements, including obtaining SSL certificates from Let's Encrypt.
 - 2.4.3 All sensitive user data, including passwords and personal information, shall be encrypted at rest and in transit using [specify encryption standards, e.g., AES-256].
 
 </details>
