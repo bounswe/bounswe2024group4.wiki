@@ -16,29 +16,35 @@ Create sequence diagram for bookmarking| - | - | - | - | - | - | - | - | - | - |
 | Create squence diagrams related to posts | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create sequence diagrams related to account | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **Mobile Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Design the sign up and login pages for mobile | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Connect the mobile with backend for login and sign up | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Dockerize mobile | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|**Frontend Implementation**  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| User authentication | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Dockerize | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Initialize | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Design team page | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Design player page | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Connect with backend for login and sign up | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create demo feed for demo | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Dockerize Frontend | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Enhance navbar | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Move password validation from backend to frontend| -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Connect the frontend to API of Backend for Login / Signup  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Setup React router for frontend| -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Initialize te frontend part of the project  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Design the sign up and login pages for mobile | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Implement a team page in frontend  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Implement team and player pages | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Create a profile page in frontend  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create profile page | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+
+|**Frontend Implementation**  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| User authentication | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Dockerize | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Design the sign up and login pages | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+|Initialize| -- | -- | -- | -- | -- | -- | -- | -- | -- |
+|Design team page  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+|Design player page| -- | -- | -- | -- | -- | -- | -- | -- | -- |
+|Connect with backend for login and sign up  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create demo feed for demo | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+|Create profile page | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create demo feed for demo | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+|Enhance navbar  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+|Move password validation from backend to frontend  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+|Setup React router for frontend | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **Backend Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Handle authentication users | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+|Initialize | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |Host database on digialocean  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Initialize the backend part of the project  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Setup sign-up part for backend| -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Setup login part for backend  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Dockerize Backend | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Dockerize the database  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+|Setup sign-up part | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+|Setup login part | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Dockerize| -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |Implement retrieving information from Wikidata for search part  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |Set up creating post's backend  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |Implement API endpoint for player pages  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
