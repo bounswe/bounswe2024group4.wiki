@@ -35,7 +35,6 @@ Create sequence diagram for bookmarking| - | - | - | - | - | - | - | - | - | - |
 |Connect with backend for login and sign up  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create demo feed for demo | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |Create profile page | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Create demo feed for demo | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |Enhance navbar  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |Move password validation from backend to frontend  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |Setup React router for frontend | -- | -- | -- | -- | -- | -- | -- | -- | -- |
