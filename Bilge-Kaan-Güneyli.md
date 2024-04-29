@@ -158,5 +158,6 @@ Hi, I'm Kaan, a third year computer engineering student. My main interest is on 
 | Run tests on code | Testing | 1.30 hours  | - |
 | Update the requirements and sequence diagrams about search so that they cover the Wikidata API usage | Deliverable | 30 mins | - |
 | Update the project plan | Deliverable | 35 mins | - |  
+| Fixing bugs in the project | Debugging | 2 hours | - |
 
 </details>
