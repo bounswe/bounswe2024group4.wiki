@@ -4,6 +4,7 @@
 - **Authentication**: The process of verifying the identity of a user or entity attempting to access a system, network, or service.
 - **Comment**: A response that users write under posts on the platform to share their thoughts or react to content.
 - **Filter**: Tools or options provided within the platform's searching function enabling users to refine search results based on specific criteria.
+- **Following Feed**: Displays posts from users that the current user follows, prioritizing content from followed users.
 - **Guest**: Guest is a user who use the software without signing up.
 - **Like**: A feature on the platform that users use to express appreciation or agreement with a post or content shared by others.
 - **Main Page**: Page where the feed of posts are located.
@@ -18,6 +19,7 @@
 - **Search**: Functionality within a platform that enables users to find specific content, profiles, information pages or topics of interest by entering keywords or using filters.
 - **Sign Up**: The process of creating a new account on the platform.
 - **Team Page**: A page on the platform dedicated to providing information about a specific professional basketball franchise who competes professionally in the National Basketball Association (NBA).
+- **Today's Hot Feed**: Displays posts based on current popularity, trending topics, and engagement metrics, providing users with a snapshot of the most relevant and popular content for the day.
 - **User**: Individual that interacts with the software to perform tasks, access information, or utilize its features.
 - **Username**: An identifier chosen by members to represent themselves on the platform.
 ---
@@ -79,12 +81,9 @@
 - 1.2.1.1 The main page shall display the posts of users about the teams and the players.
 - 1.2.1.2 The main page shall refresh automatically to show the latest posts.
 - 1.2.1.3 The main page shall feature a scroll option for viewing older posts.
-- 1.2.1.4 The main page shall maintain acceptable refresh and loading times for posts, images, videos, and external links.
-- 1.2.1.5 The main page shall include two separate feeds:
-- 1.2.1.6 Following Feed: Displays posts from users that the current user follows, prioritizing content from followed users.
-- 1.2.1.7 Today's Hot Feed: Displays posts based on current popularity, trending topics, and engagement metrics, providing users with a snapshot of the most relevant and popular content for the day.
-- 1.2.1.8 Users shall have the option to toggle between the Following Feed and Today's Hot Feed to customize their viewing experience.
-- 1.2.1.9 Today's Hot Feed shall dynamically update throughout the day based on real-time engagement and popularity metrics, ensuring freshness and relevance.
+- 1.2.1.4 The main page shall include two separate feeds: Following Feed and Today's Hot Feed.
+- 1.2.1.5 Users shall have the option to toggle between the Following Feed and Today's Hot Feed to customize their viewing experience.
+- 1.2.1.6 Today's Hot Feed shall dynamically update throughout the day based on real-time engagement and popularity metrics, ensuring freshness and relevance.
 
 
 </details>
@@ -123,10 +122,10 @@
 
 </details>
 
-<details><summary>1.2.6 User Page </summary>
+<details><summary>1.2.6 Profile Page </summary>
 
 - 1.2.6.1 Each user shall have a profile page.
-- 1.2.6.2 This page will showcase the user photo, their bio, follower count and their previous posts.
+- 1.2.6.2 Each user shall be able to view other people's profile pages as well as his/her own including their profile information: that user's profile photo, biography, number of followers and previous posts.
 
 </details>
 
