@@ -68,3 +68,15 @@ response = requests.get(url, params = {'action': 'wbgetentities', 'format': 'jso
 data = response.json()  # Read the JSON response
 print(data)
 ```
+
+Also, we can send SPARQL queries using the API such below:
+
+```python
+# get the results of the query which will replace YOUR_QUERY
+
+query = YOUR_QUERY  # Put your query here as a string
+url = "https://query.wikidata.org/sparql"  # Url to Wikidata API's query service
+response = requests.get(url, params={'format': 'json', 'query': query})  # Send request to API with the query
+data = response.json()
+print(data)
+```
