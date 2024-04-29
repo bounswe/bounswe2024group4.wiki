@@ -107,9 +107,11 @@
 
 - 1.2.4.1 Users shall be able to semantically search for queries regardless of them being a guest or member.
 - 1.2.4.2 Search shall return several results for each query.
-- 1.2.4.3 Search should return the possible similar results if cannot achieve to find a successful result.
-- 1.2.4.4 If the current page is displaying posts in some filtered manner search should work on that domain.
-- 1.2.4.4 Users should be able to create advanced filters (date, user, only followed pages) to decide the domain of their search.
+- 1.2.4.3 Search shall return link to team and player pages if the query matches team or player's name.
+- 1.2.4.4 Search shall use Wikidata API to find the names of NBA players and teams
+- 1.2.4.5 Search should return the possible similar results if cannot achieve to find a successful result.
+- 1.2.4.6 If the current page is displaying posts in some filtered manner search should work on that domain.
+- 1.2.4.7 Users should be able to create advanced filters (date, user, only followed pages) to decide the domain of their search.
 
 </details>
 
