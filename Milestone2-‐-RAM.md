@@ -9,9 +9,9 @@ Create sequence diagram for bookmarking| - | - | C | - | - | - | - | - | - | - |
 | Update project plan | -- | C | -- | -- | -- | -- | -- | -- | -- |
 | Create the class diagram of the project | -- | R | -- | -- | -- | -- | -- | -- | -- |
 | Create the use case diagram of the project | -- | R | -- | -- | -- | -- | -- | -- | -- |
-| Create squence diagrams related to user activites  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create sequence diagrams related to user activites  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create sequence diagrams related to searching | -- | C | -- | -- | -- | -- | -- | -- | -- |
-| Create squence diagrams related to comments | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create sequence diagrams related to comments | C | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create sequence diagrams related to feed  | -- | -- | -- | -- | -- | -- | -- | -- | C |
 | Create squence diagrams related to posts | -- | -- | C | -- | -- | -- | -- | -- | -- |
 | Create sequence diagrams related to account | -- | -- | -- | -- | -- | -- | -- | -- | -- |
@@ -30,21 +30,20 @@ Create sequence diagram for bookmarking| - | - | C | - | - | - | - | - | - | - |
 | Create demo feed for demo | -- | -- | -- | -- | -- | -- | -- | -- | R |
 | Create profile page | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |**Frontend Implementation**  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Initialize| -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| User authentication | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Dockerize | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Design the sign up and login pages | -- | R | -- | -- | -- | -- | -- | -- | -- |
-|Design team page  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Design player page| -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Connect with backend for login and sign up  | -- | R | -- | -- | -- | -- | -- | -- | -- |
-| Create demo feed for demo | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Create profile page | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Enhance navbar  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Move password validation from backend to frontend  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Setup React router for frontend | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+|Initialize| C | -- | -- | -- | -- | -- | -- | -- | -- |
+| User authentication | C | -- | -- | -- | -- | -- | -- | -- | -- |
+| Dockerize | R | -- | -- | -- | -- | -- | -- | -- | -- |
+| Design the sign up and login pages | C | R | -- | -- | -- | -- | -- | -- | -- |
+|Design team page  | R | -- | -- | -- | -- | -- | -- | -- | -- |
+|Design player page| R | -- | -- | -- | -- | -- | -- | -- | -- |
+|Connect with backend for login and sign up  | C | R | -- | -- | -- | -- | -- | -- | -- |
+| Create demo feed for demo | R | -- | -- | -- | -- | -- | -- | -- | -- |
+|Enhance navbar  | R | -- | -- | -- | -- | -- | -- | -- | -- |
+|Move password validation from backend to frontend  | C | -- | -- | -- | -- | -- | -- | -- | -- |
+|Setup React router for frontend | C | -- | -- | -- | -- | -- | -- | -- | -- |
 | **Backend Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |Initialize | -- | R | C | -- | -- | -- | -- | -- | -- |
-|Host database on digialocean  | -- | -- | C | -- | -- | -- | -- | -- | -- |
+|Host database on digitalocean  | -- | -- | C | -- | -- | -- | -- | -- | -- |
 |Setup sign-up part | -- | R | C | -- | -- | -- | -- | -- | -- |
 |Setup login part | -- | R | R | -- | -- | -- | -- | -- | -- |
 | Dockerize| -- | -- | C | -- | -- | -- | -- | -- | -- |
