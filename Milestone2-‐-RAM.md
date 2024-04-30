@@ -7,15 +7,15 @@ empty cell -> None
 **Design**| - | - | - | - | - | - | - | - | - | - |
 Create sequence diagram for bookmarking| - | - | :red_circle: C | - | - | - | - | - | - | - |
 | Update project plan | -- | C | -- | -- | -- | -- | -- | -- | -- |
-| Create the class diagram of the project | -- | :large_blue_circle: R | -- | C | :large_blue_circle: R | -- | -- | :large_blue_circle: R | -- |
+| Create the class diagram of the project | -- | :large_blue_circle: R | :large_blue_circle: R | C | :large_blue_circle: R | -- | -- | :large_blue_circle: R | -- |
 | Create the use case diagram of the project | -- | :large_blue_circle: R | -- | -- | :large_blue_circle: R | -- | -- | :red_circle: C | -- |
-| Create sequence diagrams related to user activites  | -- | -- | -- | -- | -- | -- | :red_circle: C | -- | -- |
+| Create sequence diagrams related to user activites  | -- | -- | :large_blue_circle: R | -- | -- | -- | :red_circle: C | -- | -- |
 | Create sequence diagrams related to searching | -- | C | -- | -- | -- | -- | -- | -- | -- |
 | Create sequence diagrams related to comments | :red_circle: C | -- | -- | -- | -- |:red_circle: C| -- | -- | -- |
-| Create sequence diagrams related to feed  | -- | -- | -- | -- | -- | -- | -- | -- | C |
+| Create sequence diagrams related to feed  | -- | -- | :large_blue_circle: R | -- | -- | -- | -- | -- | C |
 | Create sequence diagrams related to posts | -- | -- | :red_circle: C | -- | -- | -- | :red_circle: C | -- | -- |
-| Create sequence diagrams related to account | -- | -- | -- | -- | :red_circle: C | -- | -- | -- | -- |
-| Create sequence diagrams related to wikidata api | -- | -- | -- | -- | -- | -- | :red_circle: C | -- | -- |
+| Create sequence diagrams related to account | -- | -- | :large_blue_circle: R | -- | :red_circle: C | -- | -- | -- | -- |
+| Create sequence diagrams related to wikidata api | -- | -- | :large_blue_circle: R | -- | -- | -- | :red_circle: C | -- | -- |
 | **Mobile Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create and initialize the mobile project | -- | -- | -- | -- | :red_circle: C | -- | -- | -- | R |
 | User authentication | -- | -- | -- | -- | :red_circle: C | -- | -- | -- | R |
@@ -33,7 +33,7 @@ Create sequence diagram for bookmarking| - | - | :red_circle: C | - | - | - | - 
 |**Frontend Implementation**  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |Initialize| :red_circle: C | -- | -- | -- | -- | -- | -- | :large_blue_circle: R | -- |
 | User authentication | :red_circle: C | -- | -- | -- | -- | -- | -- | :large_blue_circle: R | -- |
-| Dockerize | :large_blue_circle: R | -- | -- | -- | -- | -- | -- | :red_circle: C | -- |
+| Dockerize | :large_blue_circle: R | -- | :large_blue_circle: R | -- | -- | -- | -- | :red_circle: C | -- |
 | Design the sign up and login pages |:red_circle: C | R | -- | -- | -- | -- | -- | :large_blue_circle: R | -- |
 |Design team page  | :large_blue_circle: R | -- | -- | -- | -- | -- | :red_circle: C | -- | :large_blue_circle: R |
 |Design player page| :large_blue_circle: R | -- | -- | -- | -- | -- | :red_circle: C | -- | :large_blue_circle: R |
@@ -47,10 +47,10 @@ Create sequence diagram for bookmarking| - | - | :red_circle: C | - | - | - | - 
 |Initialize | -- | R | :red_circle: C | R | -- | -- | -- | -- | -- |
 |Host database on digitalocean  | -- | -- | :red_circle: C | -- | -- | -- | -- | -- | -- |
 |Setup sign-up part | -- | R | :red_circle: C | R | :large_blue_circle: R | -- | -- | -- | -- |
-|Setup login part | -- | R | R | C | :large_blue_circle: R | -- | -- | -- | -- |
+|Setup login part | -- | R | :large_blue_circle: R | C | :large_blue_circle: R | -- | -- | -- | -- |
 |Setup logout part | -- | -- | -- | -- | :red_circle: C | -- | -- | -- | -- |
 | Dockerize| -- | -- | :red_circle: C | -- | -- | -- | -- | -- | -- |
-|Implement retrieving information from Wikidata for search part  | -- | C | R | -- | -- | -- | -- | -- | -- |
+|Implement retrieving information from Wikidata for search part  | -- | C | :large_blue_circle: R | -- | -- | -- | -- | -- | -- |
 |Set up creating post's backend  | -- | C | R | -- | -- | -- | -- | -- | -- |
 |Implement API endpoint for team/player pages  | -- | C | R | R | -- | -- | -- | -- | -- |
 |Create README for Backend | -- | R | R | C | -- | -- | -- | -- | -- |
