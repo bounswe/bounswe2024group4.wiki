@@ -31,7 +31,7 @@ Create sequence diagram for bookmarking| - | - | :red_circle: C | - | - | - | - 
 |Create README for Mobile | -- | -- | -- | -- | :red_circle: C | -- | -- | -- | -- |
 |**Frontend Implementation**  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |Initialize| :red_circle: C | -- | -- | -- | -- | -- | -- | :large_blue_circle: R | -- |
-| User authentication | :red_circle: C | -- | -- | -- | -- | -- | -- | -- | -- |
+| User authentication | :red_circle: C | -- | -- | -- | -- | -- | -- | :large_blue_circle: R | -- |
 | Dockerize | :large_blue_circle: R | -- | -- | -- | -- | -- | -- | :red_circle: C | -- |
 | Design the sign up and login pages |:red_circle: C | R | -- | -- | -- | -- | -- | :large_blue_circle: R | -- |
 |Design team page  | :large_blue_circle: R | -- | -- | -- | -- | -- | -- | -- | :large_blue_circle: R |
