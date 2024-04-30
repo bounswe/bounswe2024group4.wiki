@@ -51,9 +51,9 @@ Create sequence diagram for bookmarking| - | - | :red_circle: C | - | - | - | - 
 |Setup logout part | -- | -- | -- | -- | :red_circle: C | -- | -- | -- | -- |
 | Dockerize| -- | -- | :red_circle: C | -- | -- | -- | -- | -- | -- |
 |Implement retrieving information from Wikidata for search part  | -- | C | :large_blue_circle: R | -- | -- | -- | -- | -- | -- |
-|Set up creating post's backend  | -- | C | R | -- | -- | -- | -- | -- | -- |
-|Implement API endpoint for team/player pages  | -- | C | R | R | -- | -- | -- | -- | -- |
-|Create README for Backend | -- | R | R | C | -- | -- | -- | -- | -- |
+|Set up creating post's backend  | -- | C | :large_blue_circle: R | -- | -- | -- | -- | -- | -- |
+|Implement API endpoint for team/player pages  | -- | C | :large_blue_circle: R | R | -- | -- | -- | -- | -- |
+|Create README for Backend | -- | R | :large_blue_circle: R | C | -- | -- | -- | -- | -- |
 |**Report**   | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |Create RAM for Milestone 2  | -- | R | -- | C | -- | -- | -- | -- | R |
 |Executive Summary| -- | -- | -- | -- | -- | -- | -- | -- | -- |
