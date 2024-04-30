@@ -51,7 +51,7 @@ Create sequence diagram for bookmarking| - | - | C | - | - | - | - | - | - | - |
 | Dockerize| -- | -- | C | -- | -- | -- | -- | -- | -- |
 |Implement retrieving information from Wikidata for search part  | -- | C | R | -- | -- | -- | -- | -- | -- |
 |Set up creating post's backend  | -- | C | R | -- | -- | -- | -- | -- | -- |
-|Implement API endpoint for team/player pages  | -- | C | R | -- | -- | -- | -- | -- | -- |
+|Implement API endpoint for team/player pages  | -- | C | R | R | -- | -- | -- | -- | -- |
 |Create README for Backend | -- | R | R | C | -- | -- | -- | -- | -- |
 |**Report**   | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |Create RAM for Milestone 2  | -- | R | -- | C | -- | -- | -- | -- | R |
