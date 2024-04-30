@@ -9,12 +9,13 @@ Create sequence diagram for bookmarking| - | - | :red_circle: C | - | - | - | - 
 | Update project plan | -- | C | -- | -- | -- | -- | -- | -- | -- |
 | Create the class diagram of the project | -- | :large_blue_circle: R | -- | C | :large_blue_circle: R | -- | -- | :large_blue_circle: R | -- |
 | Create the use case diagram of the project | -- | :large_blue_circle: R | -- | -- | :large_blue_circle: R | -- | -- | :red_circle: C | -- |
-| Create sequence diagrams related to user activites  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create sequence diagrams related to user activites  | -- | -- | -- | -- | -- | -- | :red_circle: C | -- | -- |
 | Create sequence diagrams related to searching | -- | C | -- | -- | -- | -- | -- | -- | -- |
 | Create sequence diagrams related to comments | :red_circle: C | -- | -- | -- | -- |:red_circle: C| -- | -- | -- |
 | Create sequence diagrams related to feed  | -- | -- | -- | -- | -- | -- | -- | -- | C |
-| Create squence diagrams related to posts | -- | -- | :red_circle: C | -- | -- | -- | -- | -- | -- |
+| Create sequence diagrams related to posts | -- | -- | :red_circle: C | -- | -- | -- | :red_circle: C | -- | -- |
 | Create sequence diagrams related to account | -- | -- | -- | -- | :red_circle: C | -- | -- | -- | -- |
+| Create sequence diagrams related to wikidata api | -- | -- | -- | -- | -- | -- | :red_circle: C | -- | -- |
 | **Mobile Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create and initialize the mobile project | -- | -- | -- | -- | :red_circle: C | -- | -- | -- | R |
 | User authentication | -- | -- | -- | -- | :red_circle: C | -- | -- | -- | R |
@@ -34,8 +35,8 @@ Create sequence diagram for bookmarking| - | - | :red_circle: C | - | - | - | - 
 | User authentication | :red_circle: C | -- | -- | -- | -- | -- | -- | :large_blue_circle: R | -- |
 | Dockerize | :large_blue_circle: R | -- | -- | -- | -- | -- | -- | :red_circle: C | -- |
 | Design the sign up and login pages |:red_circle: C | R | -- | -- | -- | -- | -- | :large_blue_circle: R | -- |
-|Design team page  | :large_blue_circle: R | -- | -- | -- | -- | -- | -- | -- | :large_blue_circle: R |
-|Design player page| :large_blue_circle: R | -- | -- | -- | -- | -- | -- | -- | :large_blue_circle: R |
+|Design team page  | :large_blue_circle: R | -- | -- | -- | -- | -- | :red_circle: C | -- | :large_blue_circle: R |
+|Design player page| :large_blue_circle: R | -- | -- | -- | -- | -- | :red_circle: C | -- | :large_blue_circle: R |
 |Connect with backend for login and sign up  | :red_circle: C | R | -- | -- | -- | -- | -- | :large_blue_circle: R | -- |
 | Create demo feed for demo | :large_blue_circle: R | -- | -- | -- | -- | -- | -- | :red_circle: C | -- |
 |Enhance navbar  | :large_blue_circle: R | -- | -- | -- | -- | -- | -- | :red_circle: C | -- |
