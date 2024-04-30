@@ -6,12 +6,12 @@ empty cell -> None
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 **Design**| - | - | - | - | - | - | - | - | - | - |
 Create sequence diagram for bookmarking| - | - | :red_circle: C | - | - | - | - | - | - | - |
-| Update project plan | -- | C | -- | -- | -- | -- | -- | -- | -- |
+| Update project plan | -- | C | :large_blue_circle: R | -- | -- | -- | -- | -- | -- |
 | Create the class diagram of the project | -- | :large_blue_circle: R | :large_blue_circle: R | C | :large_blue_circle: R | -- | -- | :large_blue_circle: R | -- |
 | Create the use case diagram of the project | -- | :large_blue_circle: R | -- | -- | :large_blue_circle: R | -- | -- | :red_circle: C | -- |
 | Create sequence diagrams related to user activites  | -- | -- | :large_blue_circle: R | -- | -- | -- | :red_circle: C | -- | -- |
-| Create sequence diagrams related to searching | -- | C | -- | -- | -- | -- | -- | -- | -- |
-| Create sequence diagrams related to comments | :red_circle: C | -- | -- | -- | -- |:red_circle: C| -- | -- | -- |
+| Create sequence diagrams related to searching | -- | C | :large_blue_circle: R | -- | -- | -- | -- | -- | -- |
+| Create sequence diagrams related to comments | :red_circle: C | -- | :large_blue_circle: R | -- | -- |:red_circle: C| -- | -- | -- |
 | Create sequence diagrams related to feed  | -- | -- | :large_blue_circle: R | -- | -- | -- | -- | -- | C |
 | Create sequence diagrams related to posts | -- | -- | :red_circle: C | -- | -- | -- | :red_circle: C | -- | -- |
 | Create sequence diagrams related to account | -- | -- | :large_blue_circle: R | -- | :red_circle: C | -- | -- | -- | -- |
