@@ -7,7 +7,7 @@ empty cell -> None
 **Design**| - | - | - | - | - | - | - | - | - | - |
 Create sequence diagram for bookmarking| - | - | C | - | - | - | - | - | - | - |
 | Update project plan | -- | C | -- | -- | -- | -- | -- | -- | -- |
-| Create the class diagram of the project | -- | R | -- | -- | -- | -- | -- | -- | -- |
+| Create the class diagram of the project | -- | R | -- | C | -- | -- | -- | -- | -- |
 | Create the use case diagram of the project | -- | R | -- | -- | -- | -- | -- | -- | -- |
 | Create sequence diagrams related to user activites  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create sequence diagrams related to searching | -- | C | -- | -- | -- | -- | -- | -- | -- |
@@ -29,6 +29,7 @@ Create sequence diagram for bookmarking| - | - | C | - | - | - | - | - | - | - |
 | Implement log out | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create demo feed for demo | -- | -- | -- | -- | -- | -- | -- | -- | R |
 | Create profile page | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+|Create For Frontend | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |**Frontend Implementation**  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |Initialize| C | -- | -- | -- | -- | -- | -- | -- | -- |
 | User authentication | C | -- | -- | -- | -- | -- | -- | -- | -- |
@@ -41,17 +42,19 @@ Create sequence diagram for bookmarking| - | - | C | - | - | - | - | - | - | - |
 |Enhance navbar  | R | -- | -- | -- | -- | -- | -- | -- | -- |
 |Move password validation from backend to frontend  | C | -- | -- | -- | -- | -- | -- | -- | -- |
 |Setup React router for frontend | C | -- | -- | -- | -- | -- | -- | -- | -- |
+|Create README for Frontend | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **Backend Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Initialize | -- | R | C | -- | -- | -- | -- | -- | -- |
+|Initialize | -- | R | C | R | -- | -- | -- | -- | -- |
 |Host database on digitalocean  | -- | -- | C | -- | -- | -- | -- | -- | -- |
-|Setup sign-up part | -- | R | C | -- | -- | -- | -- | -- | -- |
-|Setup login part | -- | R | R | -- | -- | -- | -- | -- | -- |
+|Setup sign-up part | -- | R | C | R | -- | -- | -- | -- | -- |
+|Setup login part | -- | R | R | C | -- | -- | -- | -- | -- |
 | Dockerize| -- | -- | C | -- | -- | -- | -- | -- | -- |
 |Implement retrieving information from Wikidata for search part  | -- | C | R | -- | -- | -- | -- | -- | -- |
 |Set up creating post's backend  | -- | C | R | -- | -- | -- | -- | -- | -- |
 |Implement API endpoint for team/player pages  | -- | C | R | -- | -- | -- | -- | -- | -- |
+|Create README for Backend | -- | R | R | C | -- | -- | -- | -- | -- |
 |**Report**   | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Create RAM for Milestone 2  | -- | R | -- | -- | -- | -- | -- | -- | R |
+|Create RAM for Milestone 2  | -- | R | -- | C | -- | -- | -- | -- | R |
 |Executive Summary| -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Lessons learned | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Challenges | -- | -- | -- | -- | -- | -- | -- | -- | -- |
