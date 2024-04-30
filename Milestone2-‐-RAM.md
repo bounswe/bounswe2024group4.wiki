@@ -5,7 +5,7 @@ empty cell -> None
 | | Berat Yılmaz | Bilge Kaan Güneyli | Fatih Demir | Murat Can Kocakulak | Zeynep Buse Aydın | Nurullah Uçan | Ceyhun Sonyürek | Ahmet Batuhan Canlı | Talha Ordukaya |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 **Design**| - | - | - | - | - | - | - | - | - | - |
-Create sequence diagram for bookmarking| - | - | C | - | - | - | - | - | - | - |
+Create sequence diagram for bookmarking| - | - | :red_circle: C | - | - | - | - | - | - | - |
 | Update project plan | -- | C | -- | -- | -- | -- | -- | -- | -- |
 | Create the class diagram of the project | -- | :large_blue_circle: R | -- | C | :large_blue_circle: R | -- | -- | -- | -- |
 | Create the use case diagram of the project | -- | :large_blue_circle: R | -- | -- | :large_blue_circle: R | -- | -- | -- | -- |
@@ -13,7 +13,7 @@ Create sequence diagram for bookmarking| - | - | C | - | - | - | - | - | - | - |
 | Create sequence diagrams related to searching | -- | C | -- | -- | -- | -- | -- | -- | -- |
 | Create sequence diagrams related to comments | :red_circle: C | -- | -- | -- | -- |:red_circle: C| -- | -- | -- |
 | Create sequence diagrams related to feed  | -- | -- | -- | -- | -- | -- | -- | -- | C |
-| Create squence diagrams related to posts | -- | -- | C | -- | -- | -- | -- | -- | -- |
+| Create squence diagrams related to posts | -- | -- | :red_circle: C | -- | -- | -- | -- | -- | -- |
 | Create sequence diagrams related to account | -- | -- | -- | -- | :red_circle: C | -- | -- | -- | -- |
 | **Mobile Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create and initialize the mobile project | -- | -- | -- | -- | :red_circle: C | -- | -- | -- | R |
@@ -43,12 +43,12 @@ Create sequence diagram for bookmarking| - | - | C | - | - | - | - | - | - | - |
 |Setup React router for frontend | :red_circle: C | -- | -- | -- | -- | -- | -- | -- | -- |
 |Create README for Frontend | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **Backend Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Initialize | -- | R | C | R | -- | -- | -- | -- | -- |
-|Host database on digitalocean  | -- | -- | C | -- | -- | -- | -- | -- | -- |
-|Setup sign-up part | -- | R | C | R | :large_blue_circle: R | -- | -- | -- | -- |
+|Initialize | -- | R | :red_circle: C | R | -- | -- | -- | -- | -- |
+|Host database on digitalocean  | -- | -- | :red_circle: C | -- | -- | -- | -- | -- | -- |
+|Setup sign-up part | -- | R | :red_circle: C | R | :large_blue_circle: R | -- | -- | -- | -- |
 |Setup login part | -- | R | R | C | :large_blue_circle: R | -- | -- | -- | -- |
 |Setup logout part | -- | -- | -- | -- | :red_circle: C | -- | -- | -- | -- |
-| Dockerize| -- | -- | C | -- | -- | -- | -- | -- | -- |
+| Dockerize| -- | -- | :red_circle: C | -- | -- | -- | -- | -- | -- |
 |Implement retrieving information from Wikidata for search part  | -- | C | R | -- | -- | -- | -- | -- | -- |
 |Set up creating post's backend  | -- | C | R | -- | -- | -- | -- | -- | -- |
 |Implement API endpoint for team/player pages  | -- | C | R | R | -- | -- | -- | -- | -- |
