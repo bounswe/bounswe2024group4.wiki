@@ -12,21 +12,22 @@ Create sequence diagram for bookmarking| - | - | C | - | - | - | - | - | - | - |
 | Create squence diagrams related to user activites  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create sequence diagrams related to searching | -- | C | -- | -- | -- | -- | -- | -- | -- |
 | Create squence diagrams related to comments | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Create sequence diagrams related to feed  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create sequence diagrams related to feed  | -- | -- | -- | -- | -- | -- | -- | -- | C |
 | Create squence diagrams related to posts | -- | -- | C | -- | -- | -- | -- | -- | -- |
 | Create sequence diagrams related to account | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **Mobile Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Create and initialize the mobile project | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| User authentication | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Dockerize | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Design and implement the design of the sign up and login pages | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Create search page | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Implement search | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Implement team page | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Implement player page | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Implement login and sign up | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create and initialize the mobile project | -- | -- | -- | -- | -- | -- | -- | -- | R |
+| User authentication | -- | -- | -- | -- | -- | -- | -- | -- | R |
+| Dockerize | -- | -- | -- | -- | -- | -- | -- | -- | C |
+| Design the sign up and login pages | -- | -- | -- | -- | -- | -- | -- | -- | C |
+| Implement the design of the sign up and login pages | -- | -- | -- | -- | -- | -- | -- | -- | C |
+| Create search page | -- | -- | -- | -- | -- | -- | -- | -- | R |
+| Implement search | -- | -- | -- | -- | -- | -- | -- | -- | R |
+| Implement team page | -- | -- | -- | -- | -- | -- | -- | -- | R |
+| Implement player page | -- | -- | -- | -- | -- | -- | -- | -- | R |
+| Implement login and sign up | -- | -- | -- | -- | -- | -- | -- | -- | R |
 | Implement log out | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Create demo feed for demo | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create demo feed for demo | -- | -- | -- | -- | -- | -- | -- | -- | R |
 | Create profile page | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |**Frontend Implementation**  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |Initialize| -- | -- | -- | -- | -- | -- | -- | -- | -- |
@@ -51,7 +52,7 @@ Create sequence diagram for bookmarking| - | - | C | - | - | - | - | - | - | - |
 |Set up creating post's backend  | -- | C | R | -- | -- | -- | -- | -- | -- |
 |Implement API endpoint for team/player pages  | -- | C | R | -- | -- | -- | -- | -- | -- |
 |**Report**   | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Create RAM for Milestone 2  | -- | R | -- | -- | -- | -- | -- | -- | -- |
+|Create RAM for Milestone 2  | -- | R | -- | -- | -- | -- | -- | -- | R |
 |Executive Summary| -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Lessons learned | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Challenges | -- | -- | -- | -- | -- | -- | -- | -- | -- |
