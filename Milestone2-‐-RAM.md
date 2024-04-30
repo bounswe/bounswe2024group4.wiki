@@ -17,16 +17,16 @@ Create sequence diagram for bookmarking| - | - | :red_circle: C | - | - | - | - 
 | Create sequence diagrams related to account | -- | -- | :large_blue_circle: R | -- | :red_circle: C | -- | -- | -- | -- |
 | Create sequence diagrams related to wikidata api | -- | -- | :large_blue_circle: R | -- | -- | -- | :red_circle: C | -- | -- |
 | **Mobile Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Create and initialize the mobile project | -- | -- | -- | -- | :red_circle: C | -- | -- | -- | R |
+| Create and initialize the mobile project | -- | -- | -- | -- | :red_circle: C |:large_blue_circle: R | -- | -- | R |
 | User authentication | -- | -- | -- | -- | :red_circle: C | -- | -- | -- | R |
 | Dockerize | -- | -- | -- | -- | :large_blue_circle: R | -- | -- | -- | C |
-| Design the sign up and login pages | -- | -- | -- | -- | :large_blue_circle: R | -- | -- | -- | C |
-| Implement the design of the sign up and login pages | -- | -- | -- | -- | :large_blue_circle: R | -- | -- | -- | C |
-| Create search page | -- | -- | -- | -- | :red_circle: C | -- | -- | -- | R |
-| Implement search | -- | -- | -- | -- | :red_circle: C | -- | -- | -- | R |
-| Implement team page | -- | -- | -- | -- | :red_circle: C | -- | -- | -- | R |
-| Implement player page | -- | -- | -- | -- | :red_circle: C | -- | -- | -- | R |
-| Implement login and sign up | -- | -- | -- | -- | :red_circle: C | -- | -- | -- | R |
+| Design the sign up and login pages | -- | -- | -- | -- | :large_blue_circle: R | :large_blue_circle: R | -- | -- | C |
+| Implement the design of the sign up and login pages | -- | -- | -- | -- | :large_blue_circle: R | :red_circle: C | -- | -- | C |
+| Create search page | -- | -- | -- | -- | :red_circle: C | :red_circle: C | -- | -- | R |
+| Implement search | -- | -- | -- | -- | :red_circle: C | :large_blue_circle: R | -- | -- | R |
+| Implement team page | -- | -- | -- | -- | :red_circle: C | :red_circle: C | -- | -- | R |
+| Implement player page | -- | -- | -- | -- | :red_circle: C | :red_circle: C | -- | -- | R |
+| Implement login and sign up | -- | -- | -- | -- | :red_circle: C | :large_blue_circle: R  | -- | -- | R |
 | Implement log out | -- | -- | -- | -- | :red_circle: C | -- | -- | -- | -- |
 | Create demo feed for demo | -- | -- | -- | -- | :red_circle: C | -- | -- | -- | R |
 |Create README for Mobile | -- | -- | -- | -- | :red_circle: C | -- | -- | -- | -- |
