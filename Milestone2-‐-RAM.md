@@ -11,7 +11,7 @@ Create sequence diagram for bookmarking| - | - | C | - | - | - | - | - | - | - |
 | Create the use case diagram of the project | -- | :large_blue_circle: R | -- | -- | :large_blue_circle: R | -- | -- | -- | -- |
 | Create sequence diagrams related to user activites  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create sequence diagrams related to searching | -- | C | -- | -- | -- | -- | -- | -- | -- |
-| Create sequence diagrams related to comments | C | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create sequence diagrams related to comments | C | -- | -- | -- | -- |:red_circle: C| -- | -- | -- |
 | Create sequence diagrams related to feed  | -- | -- | -- | -- | -- | -- | -- | -- | C |
 | Create squence diagrams related to posts | -- | -- | C | -- | -- | -- | -- | -- | -- |
 | Create sequence diagrams related to account | -- | -- | -- | -- | :red_circle: C | -- | -- | -- | -- |
