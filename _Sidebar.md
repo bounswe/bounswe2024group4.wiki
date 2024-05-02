@@ -1,5 +1,8 @@
 #  BOUNSWE2024 Group4
 
+##
+* [Home](https://github.com/bounswe/bounswe2024group4/wiki)
+
 ## 👥 Group Members
 * [Berat Yılmaz](https://github.com/bounswe/bounswe2024group4/wiki/Berat-Yılmaz)
 * [Bilge Kaan Güneyli](https://github.com/bounswe/bounswe2024group4/wiki/Bilge-Kaan-Güneyli)
@@ -17,6 +20,7 @@
 * [Requirements](https://github.com/bounswe/bounswe2024group4/wiki/Requirements)
 * [Customer Questions and Answers](https://github.com/bounswe/bounswe2024group4/wiki/Customer-Questions)
 * [Customer Milestone I Report](https://github.com/bounswe/bounswe2024group4/wiki/Customer-Milestone-I-Report)
+* [Customer Milestone 2 Report](https://github.com/bounswe/bounswe2024group4/wiki/Customer-Milestone-2-Report)
 ### Diagrams
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2024group4/wiki/Sequence-Diagrams)
 * [Class Diagram](https://github.com/bounswe/bounswe2024group4/wiki/Class-Diagram)
