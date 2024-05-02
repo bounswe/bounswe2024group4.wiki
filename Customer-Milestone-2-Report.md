@@ -31,7 +31,7 @@
 |-------------|-------------|
 | Zeynep Buse Aydın | ----- |
 | Ahmet Batuhan Canlı | ----- |       
-| Fatih Demir | ----- |  
+| Fatih Demir | * I researched Django API with [Murat Can Kocakulak](https://github.com/cankocakulak) and [Bilge Kaan Güneyli](https://github.com/kaanguneyli) and initialized the backend part of the project [#84](https://github.com/bounswe/bounswe2024group4/issues/84) <br> *  |  
 | Bilge Kaan Güneyli | ----- |  
 | Murat Can Kocakulak   | ----- |  
 | Talha Ordukaya    | ----- |  
