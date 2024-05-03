@@ -29,6 +29,12 @@ From the first milestone deadline until now, we updated requirements for project
 
 ## Contributions by Team Members
 ### Zeynep Buse Aydın
+* I created the sequence diagrams related to account (viewing own profile and editing profile). They can be found [here](https://github.com/bounswe/bounswe2024group4/wiki/Sequence-Diagrams#account). [[#75]](https://github.com/bounswe/bounswe2024group4/issues/75)
+* I researched React Native for the mobile application and initialized the [mobile part](https://github.com/bounswe/bounswe2024group4/tree/main/mobile/NBAForum) of the repo. [[#82]](https://github.com/bounswe/bounswe2024group4/issues/82) [[#89]](https://github.com/bounswe/bounswe2024group4/pull/89)
+* I implemented the overall page navigation of the application. [[#126]](https://github.com/bounswe/bounswe2024group4/pull/126), [[#146]](https://github.com/bounswe/bounswe2024group4/pull/146), [[#158]](https://github.com/bounswe/bounswe2024group4/pull/158), [[#163]](https://github.com/bounswe/bounswe2024group4/pull/163)
+* I implemented the functionality of sign up, login and log out in mobile. I connected backend with mobile and handled authentication, and implemented a log out endpoint in backend. [[#116]](https://github.com/bounswe/bounswe2024group4/issues/116), [[#118]](https://github.com/bounswe/bounswe2024group4/pull/118), [[#133]](https://github.com/bounswe/bounswe2024group4/issues/133), [[#145]](https://github.com/bounswe/bounswe2024group4/pull/145)
+* I implemented the search page including fetching the data from backend with [Nurullah Uçan](https://github.com/nucan25). [[#163]](https://github.com/bounswe/bounswe2024group4/pull/163)
+* I implemented the team and player pages with [Nurullah Uçan](https://github.com/nucan25). [[#162]](https://github.com/bounswe/bounswe2024group4/issues/162), [[#167]](https://github.com/bounswe/bounswe2024group4/pull/167)
 
 ### Ahmet Batuhan Canlı
 
