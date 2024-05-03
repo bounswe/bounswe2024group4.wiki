@@ -51,6 +51,13 @@ Zoom and Discord were used for team meeting like the previous milestone. Also, D
 #### Github
 Some people in our team were not very used to using Github in projects. In this implementation, we had to chance to learn how to maintain a project on Github in a comprehensive project. We sometimes had to learn new properties to not disrupt the code of others. We also used Github Roadmap to create our project plan, so we had to learn some specifications about it. In addition, we made use of issues to learn about where is our team in other parts of the project and what problems do our team have, we even solved a bug just thanks to a nicely documented issue and other people checking the issues page. As a result, we spent so much time on Github to keep our project on line and got very used to it.
 
+### Tailwind CSS
+We implemented our frontend CSS with Tailwind, a CSS library that handles the CSS with in-line HTML and it gives ease of use as it has standardized keywords for commonly used CSS elements. Figuring out how exactly it worked was a challenge for the frontend team, but in short team we all got accustomed to it.
+
+### DigitalOcean
+
+DigitalOcean is a cloud infrastructure provider which we used to deploy our project. It was really easy to use and we are delighted about how creating a new VM instance is much easier than our expectation.
+
 ### Challenges encountered and strategies
 
 
