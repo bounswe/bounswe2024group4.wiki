@@ -35,8 +35,17 @@ From the first milestone deadline until now, we updated requirements for project
 * I implemented the functionality of sign up, login and log out in mobile. I connected backend with mobile and handled authentication, and implemented a log out endpoint in backend. [[#116]](https://github.com/bounswe/bounswe2024group4/issues/116), [[#118]](https://github.com/bounswe/bounswe2024group4/pull/118), [[#133]](https://github.com/bounswe/bounswe2024group4/issues/133), [[#145]](https://github.com/bounswe/bounswe2024group4/pull/145)
 * I implemented the search page including fetching the data from backend with [Nurullah Uçan](https://github.com/nucan25). [[#163]](https://github.com/bounswe/bounswe2024group4/pull/163)
 * I implemented the team and player pages with [Nurullah Uçan](https://github.com/nucan25). [[#162]](https://github.com/bounswe/bounswe2024group4/issues/162), [[#167]](https://github.com/bounswe/bounswe2024group4/pull/167)
+#### Challenges I Encountered
+The design process was smooth in my opinion. However, during the initial implementation I struggled and put so much effort. Nobody in our mobile team was familiar with React Native, and it was my first time implementing a mobile application. I spent lots of time trying to figure out the basics of mobile. At the end of the day, I managed to implement the things we planned, but it took days. It was nice to have a similar part of the project (frontend) so that we were able to work common things out together like the user authentication. We -as the mobile team- also struggled with the creation of the APK.
+<br>
+I believe the next milestone will be easier because now most of us have an idea of what we are doing. But I also plan and wish to communicate more, and try to assign the tasks more equally so that everyone will have a similar amount of effort they put into the project.
+
+***
+
 
 ### Ahmet Batuhan Canlı
+
+***
 
 ### Fatih Demir
 * I researched Django API with [Murat Can Kocakulak](https://github.com/cankocakulak) and [Bilge Kaan Güneyli](https://github.com/kaanguneyli) and initialized the backend part of the project, which can be seen at the [backend part](https://github.com/bounswe/bounswe2024group4/tree/main/backend) of the repo. [[#84]](https://github.com/bounswe/bounswe2024group4/issues/84)
@@ -44,9 +53,28 @@ From the first milestone deadline until now, we updated requirements for project
 * I created the dockerfiles of [backend](https://github.com/bounswe/bounswe2024group4/blob/main/backend/Dockerfile), database and the [dockercompose](https://github.com/bounswe/bounswe2024group4/blob/main/docker-compose.yaml) file of the application. [[#123]](https://github.com/bounswe/bounswe2024group4/issues/123), [[#138]](https://github.com/bounswe/bounswe2024group4/issues/138), [[#173]](https://github.com/bounswe/bounswe2024group4/issues/173)
 * I helped [Berat Yılmaz](https://github.com/https://github.com/berat-yilmaz) in making the deployment. [[#176]](https://github.com/bounswe/bounswe2024group4/issues/176)
     
+***
+
 ### Bilge Kaan Güneyli 
+
+***
+
 ### Murat Can Kocakulak 
+
+***
+
 ### Talha Ordukaya
+
+***
+
 ### Nurullah Uçan   
+
+***
+
 ### Ceyhun Sonyürek
+
+***
+
 ### Berat Yılmaz 
+
+***
