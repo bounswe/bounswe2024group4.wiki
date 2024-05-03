@@ -18,7 +18,7 @@ Create sequence diagram for bookmarking| - | - | :red_circle: C | - | - | - | - 
 | Create sequence diagrams related to wikidata api | -- | -- | :large_blue_circle: R | -- | -- | -- | :red_circle: C | -- | -- |
 | **Mobile Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create and initialize the mobile project | -- | -- | -- | -- | :red_circle: C |:large_blue_circle: R | -- | -- | R |
-| User authentication | -- | -- | -- | -- | :red_circle: C | -- | -- | -- | R |
+| User authentication | :large_blue_circle: R | -- | -- | -- | :red_circle: C | -- | -- | -- | R |
 | Dockerize | -- | -- | -- | -- | :large_blue_circle: R | -- | -- | -- | C |
 | Design the sign up and login pages | -- | -- | -- | -- | :large_blue_circle: R | :large_blue_circle: R | -- | -- | C |
 | Implement the design of the sign up and login pages | -- | -- | -- | -- | :large_blue_circle: R | :red_circle: C | -- | -- | C |
