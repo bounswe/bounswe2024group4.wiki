@@ -61,7 +61,7 @@ I believe the next milestone will be easier because now most of us have an idea 
 ***
 
 ### Bilge Kaan Güneyli 
-#### Challenges I Encountered
+
 * I updated the [requirements](https://github.com/bounswe/bounswe2024group4/wiki/Requirements) related to searching according to updates on our project.[#79](https://github.com/bounswe/bounswe2024group4/issues/79) [#153](https://github.com/bounswe/bounswe2024group4/issues/153)
 * I created the sequence diagram for searching players/teams/entries using Wikidata API. It can be be found under the [related page](https://github.com/bounswe/bounswe2024group4/wiki/Sequence-Diagrams) [#154](https://github.com/bounswe/bounswe2024group4/issues/154)
 * I created a draft implementation of api endpoint for creating posts [#111](https://github.com/bounswe/bounswe2024group4/issues/111)
