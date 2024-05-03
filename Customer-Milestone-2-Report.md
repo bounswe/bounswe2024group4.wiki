@@ -127,7 +127,9 @@ Design part was unfamiliar for me since I had no idea what it is and how designs
 ***
 
 ### Berat Yılmaz 
-* Created sequence diagrams for comments with [Nurullah Uçan]() [#77].
-* Initialized the frontend part of the repo with `create-react-app`. [#85]
+* Created sequence diagrams for comments with [Nurullah Uçan](). [#77](https://github.com/bounswe/bounswe2024group4/issues/77)
+* Initialized the frontend part of the repo with `create-react-app`. [#85](https://github.com/bounswe/bounswe2024group4/issues/85)
+* Created the flows for sign-in, sign-up, and sign-out in the frontend, including page redirections, API calls, and page designs based on mockups. [#91](https://github.com/bounswe/bounswe2024group4/issues/91) [#108](https://github.com/bounswe/bounswe2024group4/issues/108) [#125](https://github.com/bounswe/bounswe2024group4/issues/125) [#134](https://github.com/bounswe/bounswe2024group4/issues/134) [#151](https://github.com/bounswe/bounswe2024group4/issues/151)
+
 #### Challenges I Encountered
 ***
