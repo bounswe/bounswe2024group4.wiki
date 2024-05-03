@@ -92,5 +92,7 @@ In the design part, I had small problems because I had never done project diagra
 ***
 
 ### Berat Yılmaz 
+* Created sequence diagrams for comments with [Nurullah Uçan]() [#77].
+* Initialized the frontend part of the repo with `create-react-app`. [#85]
 #### Challenges I Encountered
 ***
