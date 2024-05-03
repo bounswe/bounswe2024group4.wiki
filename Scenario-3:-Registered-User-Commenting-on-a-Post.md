@@ -24,15 +24,15 @@
 
 ### Acceptance Criteria
 
-1.1.1.4.3 Members shall be able to like and comment on other member posts, and should be able to like other member's comments.
+- 1.1.1.4.3 Members shall be able to like and comment on other member posts, and should be able to like other member's comments.
 
-1.2.1.1 The main page shall display the posts of users about the teams and the players.
+- 1.2.1.1 The main page shall display the posts of users about the teams and the players.
 
-1.2.1.2 The main page shall refresh automatically to show the latest posts.
+- 1.2.1.2 The main page shall refresh automatically to show the latest posts.
 
-1.2.1.3 The main page shall feature a scroll option for viewing older posts.
+- 1.2.1.3 The main page shall feature a scroll option for viewing older posts.
 
-1.2.5.1 Posts shall support having text, images, and videos and contain user-curated content.
+- 1.2.5.1 Posts shall support having text, images, and videos and contain user-curated content.
 
 ### Mockups
 #### Web
