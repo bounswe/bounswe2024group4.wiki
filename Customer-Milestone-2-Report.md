@@ -13,7 +13,7 @@ From the first milestone deadline until now, we updated requirements for project
 | Class Diagram | Delivered on time | 30 Apr 2024 at 22:00 | [Class Diagram](https://github.com/bounswe/bounswe2024group4/wiki/Class-Diagram) |
 | Use Case Diagrams | Delivered on time | 30 Apr 2024 at 22:00 | [Use Case Diagrams](https://github.com/bounswe/bounswe2024group4/wiki/Use-Case-Diagrams) |
 | Sequence Diagrams | Delivered on time | 30 Apr 2024 at 22:00 | [Sequence Diagrams](https://github.com/bounswe/bounswe2024group4/wiki/Sequence-Diagrams) |
-| Updated Project Plan | Delivered on time | 30 Apr 2024 at 22:00 |------------|
+| Updated Project Plan | Delivered on time | 30 Apr 2024 at 22:00 |[Github Roadmap](https://github.com/orgs/bounswe/projects/47/views/4)|
 | Responsibility Assignment Matrix | Delivered on time | 30 Apr 2024 at 22:00 | [RAM](https://github.com/bounswe/bounswe2024group4/wiki/Milestone2-%E2%80%90-RAM)|
 | MVP Implementation | Delivered on time | 30 Apr 2024 at 22:00 |------------|
 | Customer Milestone 2 Report | On progress | 3 May 2024 at 22:00 | [Milestone Report](https://github.com/bounswe/bounswe2024group4/wiki/Customer-Milestone-2-Report) |
