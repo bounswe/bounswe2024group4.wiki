@@ -58,7 +58,7 @@ Some people in our team were not very used to using Github in projects. In this 
 * **Designing Process Flows**: We spent time deciding how to visually show the steps that data takes through our system using sequence diagrams.
 * **Launching the Website**: Getting our project onto a server so people could actually use it involved several steps and was quite a process.
 * **Writing Docker Files**: We had to write Docker files to make sure our project could run both on our computers and in the cloud without problems.
-
+* **Creating the APK**: There were lots of problems which made us struggle a lot. We weren't able to test the APK on a physical device since we are not using Android phones. We used emulators but they acted different in terms of the OS. For example sometimes IOS simulator was working while Android was crashing. It isn't the best practice, but we tried and failed and tried and failed 😄 
 
 ## Contributions by Team Members
 ### Zeynep Buse Aydın
