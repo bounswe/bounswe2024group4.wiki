@@ -77,6 +77,9 @@ I believe the next milestone will be easier because now most of us have an idea 
 
 
 ### Ahmet Batuhan Canlı
+* I created [Use case diagrams](https://github.com/bounswe/bounswe2024group4/wiki/Use-Case-Diagrams) of our project and later edited them for bookmarking [[#87]](https://github.com/bounswe/bounswe2024group4/issues/87) [[#113]](https://github.com/bounswe/bounswe2024group4/issues/113)
+* I fix the user requirements of our project according to given feedback. [[#95]](https://github.com/bounswe/bounswe2024group4/issues/95)
+* I enchanced navbar functionality [[#106]](https://github.com/bounswe/bounswe2024group4/issues/106)
 #### Challenges I Encountered
 ***
 
