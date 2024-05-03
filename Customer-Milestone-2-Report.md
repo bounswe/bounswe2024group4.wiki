@@ -129,6 +129,11 @@ This was the first time I used Django and a web framework so I firs needed some 
 ***
 
 ### Talha Ordukaya
+* I created the sequence diagrams related to [feed](https://github.com/bounswe/bounswe2024group4/wiki/Sequence-Diagrams#feed). [#80](https://github.com/bounswe/bounswe2024group4/issues/80)
+* I reviewed initializing the mobile part. [#82](https://github.com/bounswe/bounswe2024group4/issues/82)
+* I designed [sign-up and login pages](https://www.figma.com/file/Fe4AFtLTvBMo3FkuAtHZgr/NBAForum?type=design&node-id=0%3A1&mode=design&t=mS0CLLrPZFQ4Eloq-1) for mobile. [#99](https://github.com/bounswe/bounswe2024group4/issues/99)
+* I implemented sign-up and login pages in the application. [#127](https://github.com/bounswe/bounswe2024group4/issues/127)
+* I dockerized the mobile part of the project. [#147](https://github.com/bounswe/bounswe2024group4/issues/147)
 #### Challenges I Encountered
 ***
 
