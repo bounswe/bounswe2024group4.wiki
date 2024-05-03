@@ -44,18 +44,18 @@ Create sequence diagram for bookmarking| - | - | :red_circle: C | - | - | - | - 
 |Setup React router for frontend | :red_circle: C | -- | -- | -- | -- | -- | :large_blue_circle: R | -- | -- |
 |Create README for Frontend | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **Backend Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Initialize | -- | :large_blue_circle: R | :red_circle: C | R | -- | -- | -- | -- | -- |
+|Initialize | -- | :large_blue_circle: R | :red_circle: C | :large_blue_circle: R | -- | -- | -- | -- | -- |
 |Host database on digitalocean  | -- | -- | :red_circle: C | -- | -- | -- | -- | -- | -- |
 |Setup sign-up part | -- | :large_blue_circle: R | :red_circle: C | R | :large_blue_circle: R | -- | -- | -- | -- |
 |Setup login part | -- | :large_blue_circle: R | :large_blue_circle: R | C | :large_blue_circle: R | -- | -- | -- | -- |
 |Setup logout part | -- | -- | -- | -- | :red_circle: C | -- | -- | -- | -- |
 | Dockerize| -- | -- | :red_circle: C | -- | -- | -- | -- | -- | -- |
-|Implement retrieving information from Wikidata for search part  | -- | C | :large_blue_circle: R | -- | -- | -- | -- | -- | -- |
-|Set up creating post's backend  | -- | C | :large_blue_circle: R | -- | -- | -- | -- | -- | -- |
-|Implement API endpoint for team/player pages  | -- | C | :large_blue_circle: R | R | -- | -- | -- | -- | -- |
-|Create README for Backend | -- | :large_blue_circle: R | :large_blue_circle: R | C | -- | -- | -- | -- | -- |
+|Implement retrieving information from Wikidata for search part  | -- | :red_circle: C | :large_blue_circle: R | -- | -- | -- | -- | -- | -- |
+|Set up creating post's backend  | -- | :red_circle: C | :large_blue_circle: R | -- | -- | -- | -- | -- | -- |
+|Implement API endpoint for team/player pages  | -- | :red_circle: C | :large_blue_circle: R | R | -- | -- | -- | -- | -- |
+|Create README for Backend | -- | :large_blue_circle: R | :large_blue_circle: R | :red_circle: C | -- | -- | -- | -- | -- |
 |**Report**   | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Create RAM for Milestone 2  | -- | :large_blue_circle: R | -- | C | -- | -- | -- | -- | R |
+|Create RAM for Milestone 2  | -- | :large_blue_circle: R | -- | :red_circle: C | -- | -- | -- | -- | :large_blue_circle: R |
 |Executive Summary| -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Lessons learned | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Challenges | -- | -- | -- | -- | -- | -- | -- | -- | -- |
