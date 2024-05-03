@@ -67,7 +67,7 @@ I believe the next milestone will be easier because now most of us have an idea 
 * I created the sequence diagram for searching players/teams/entries using Wikidata API. It can be be found under the [related page](https://github.com/bounswe/bounswe2024group4/wiki/Sequence-Diagrams) [#154](https://github.com/bounswe/bounswe2024group4/issues/154)
 * I created a draft implementation of api endpoint for creating posts [#111](https://github.com/bounswe/bounswe2024group4/issues/111)
 * I implemented the api endpoint for searching teams and players using Wikidata API [#122](https://github.com/bounswe/bounswe2024group4/issues/122)
-* I implemented the api endpoint for team and player pages using Wikidata API [#140](https://github.com/bounswe/bounswe2024group4/issues/140)[#141](https://github.com/bounswe/bounswe2024group4/issues/141)
+* I implemented the api endpoint for team and player pages using Wikidata API [#140](https://github.com/bounswe/bounswe2024group4/issues/140) [#141](https://github.com/bounswe/bounswe2024group4/issues/141)
 * I created the updated [project plan](https://github.com/orgs/bounswe/projects/47/views/4) [#117](https://github.com/bounswe/bounswe2024group4/issues/117)[#155](https://github.com/bounswe/bounswe2024group4/issues/155)
 * I ran tests some test on code and fixed the bugs that appeared [#170](https://github.com/bounswe/bounswe2024group4/issues/170)
 
