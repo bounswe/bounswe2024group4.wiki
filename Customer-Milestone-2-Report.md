@@ -134,6 +134,9 @@ This was the first time I used Django and a web framework so I firs needed some 
 * I implemented sign-up and login pages in the application. [#127](https://github.com/bounswe/bounswe2024group4/issues/127)
 * I dockerized the mobile part of the project. [#147](https://github.com/bounswe/bounswe2024group4/issues/147)
 #### Challenges I Encountered
+
+
+In the design part, it was not too much challenging for me. I really enjoy making UI elements, so I enjoyed in the design journey. The hard part was using react native to develop the app. I am familiar with mobile application development, but I did not have experience with react native. It was nice to learn a new mobile application development language but it was not too similar to what I know. So, It took time to learn. The most difficult part was dockerization. It was the first time I used docker. I heard about it but did not research it. Firstly I researched what docker is. It was a little complicated to learn. Then, I dockered the mobile part of the project. This milestone was harder than the previous one, but I learnt more things.
 ***
 
 ### Nurullah Uçan   
