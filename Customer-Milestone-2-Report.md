@@ -23,7 +23,7 @@ From the first milestone deadline until now, we updated requirements for project
 * [Github code repository](https://github.com/bounswe/bounswe2024group4/tree/Group4-Practice-App-Release-v0.1) 
 * [NBA Forum v.0.1](https://github.com/bounswe/bounswe2024group4/releases/tag/Group4-Practice-App-Release-v0.1)
 * [Webpage](http://64.226.89.39:3000) 
-* You can find the instructions about building and deploying the application under the files bounswe2024group4/ReadMe.md, bounswe2024group4/backend/ReadMe.md, bounswe2024group4/frontend/ReadMe.md, bounswe2024group4/mobile/NBAForum/ReadMe.md. You have to check the files under bounswe2024group4, backend first. Then check frontend for webpage and mobile for mobile application.
+* You can find the instructions about building and deploying the application under the files [general README](https://github.com/bounswe/bounswe2024group4?tab=readme-ov-file#bounswe2024group4), [backend README](https://github.com/bounswe/bounswe2024group4/tree/main/backend#backend-development), [frontend README](https://github.com/bounswe/bounswe2024group4/tree/main/frontend#nba-forum---frontend) and [mobile README](https://github.com/bounswe/bounswe2024group4/tree/main/mobile/NBAForum#nba-forum---mobile-application). You have to check the files under bounswe2024group4, backend first. Then check frontend for webpage and mobile for mobile application.
 * [Use Case Diagrams](https://github.com/bounswe/bounswe2024group4/wiki/Use-Case-Diagrams)
 * [Class Diagrams](https://github.com/bounswe/bounswe2024group4/wiki/Class-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2024group4/wiki/Sequence-Diagrams)
