@@ -2,19 +2,20 @@
 
 ### Summary of project and overall status
 
+Our NBA Forum project is a platform where basketball enthusiasts can connect and discuss their favorite teams and players. Users can sign up with an email and password, create unique usernames, and log in securely. They can customize their profiles, control privacy settings, follow other users and interact with posts by liking, bookmarking, commenting, and sharing. Guests who do not have an account on the platform can also display posts, team and player pages. The platform's main page displays the latest posts to view personalized feeds and has options to view popular content for the day. Team and player pages provide detailed information fetched from Wikidata API. Users can search for these team and player pages, profiles, posts or similar contents using advanced filters. Posts support text, images, and videos, with automatic redirection to relevant information pages. Each user has a profile page displaying their information and posts. The platform supports both web and Android interfaces with compatibility across browsers and devices.
+
+From the first milestone deadline until now, we updated requirements for project according to feedback, added diagrams to describe the basic structure of implementation and connections of the applications with users and implemented project partially to achieve some features. Currently, no guest services are provided but users can sign up with authentication and their registration data can be inserted into database. So, users can sign in and display a simple main page that will be developed later. In addition to registration, login and demo feed features, users can search team and player pages that contain information retrieved from Wikidata with a search bar on the navigation bar above the web page or an another search page in the mobile application. Finally we dockerized frontend, backend and mobile parts of the project and deployed the the application.
 
 ### List the status of deliverables
 
 | Deliverable | Status     | Due Date   | Related Link |
-|-------------|-------------|-------------------|------------|
-|-------------|-------------|-------------------|------------|
-|-------------|-------------|-------------------|------------|
-|-------------|-------------|-------------------|------------|
-|-------------|-------------|-------------------|------------|
-|-------------|-------------|-------------------|------------|
-|-------------|-------------|-------------------|------------|
-|-------------|-------------|-------------------|------------|
-|-------------|-------------|-------------------|------------|
+| Class Diagram | Delivered on time | 30 Apr 2024 at 22:00 | [Class Diagram](https://github.com/bounswe/bounswe2024group4/wiki/Class-Diagram) |
+| Use Case Diagrams | Delivered on time | 30 Apr 2024 at 22:00 | [Use Case Diagrams](https://github.com/bounswe/bounswe2024group4/wiki/Use-Case-Diagrams) |
+| Sequence Diagrams | Delivered on time | 30 Apr 2024 at 22:00 | [Sequence Diagrams](https://github.com/bounswe/bounswe2024group4/wiki/Sequence-Diagrams) |
+| Updated Project Plan | Delivered on time | 30 Apr 2024 at 22:00 |------------|
+| Responsibility Assignment Matrix | Delivered on time | 30 Apr 2024 at 22:00 | [RAM](https://github.com/bounswe/bounswe2024group4/wiki/Milestone2-%E2%80%90-RAM)|
+| MVP Implementation | Delivered on time | 30 Apr 2024 at 22:00 |------------|
+| Customer Milestone 2 Report | On progress | 3 May 2024 at 22:00 | [Milestone Report](https://github.com/bounswe/bounswe2024group4/wiki/Customer-Milestone-2-Report) |
 
 
 ### Lessons learned from the evaluation of tools and Processes used for team management
