@@ -15,9 +15,26 @@ From the first milestone deadline until now, we updated requirements for project
 | Sequence Diagrams | Delivered on time | 30 Apr 2024 at 22:00 | [Sequence Diagrams](https://github.com/bounswe/bounswe2024group4/wiki/Sequence-Diagrams) |
 | Updated Project Plan | Delivered on time | 30 Apr 2024 at 22:00 |[Github Roadmap](https://github.com/orgs/bounswe/projects/47/views/4)|
 | Responsibility Assignment Matrix | Delivered on time | 30 Apr 2024 at 22:00 | [RAM](https://github.com/bounswe/bounswe2024group4/wiki/Milestone2-%E2%80%90-RAM)|
-| MVP Implementation | Delivered on time | 30 Apr 2024 at 22:00 | [Release 0.1 Link](https://github.com/bounswe/bounswe2024group4/releases/tag/Group4-Practice-App-Release-v0.1) |
+| MVP Implementation | Delivered on time | 30 Apr 2024 at 22:00 | [Release 0.1](https://github.com/bounswe/bounswe2024group4/releases/tag/Group4-Practice-App-Release-v0.1) |
 | Customer Milestone 2 Report | On progress | 3 May 2024 at 22:00 | [Milestone Report](https://github.com/bounswe/bounswe2024group4/wiki/Customer-Milestone-2-Report) |
 
+### URLs
+
+*  [Github code repository](https://github.com/bounswe/bounswe2024group4/tree/Group4-Practice-App-Release-v0.1) [NBA Forum v.0.1](https://github.com/bounswe/bounswe2024group4/releases/tag/Group4-Practice-App-Release-v0.1)
+* 
+* [Use Case Diagrams](https://github.com/bounswe/bounswe2024group4/wiki/Use-Case-Diagrams)
+* [Class Diagrams](https://github.com/bounswe/bounswe2024group4/wiki/Class-Diagram)
+* [Sequence Diagrams](https://github.com/bounswe/bounswe2024group4/wiki/Sequence-Diagrams)
+* [Project Plan](https://github.com/orgs/bounswe/projects/47/views/4)
+* [RAM](https://github.com/bounswe/bounswe2024group4/wiki/Milestone2-%E2%80%90-RAM)
+* [Meeting 6 Notes](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-6-Notes-%E2%80%90-28.03.2024)
+* [Meeting 7 Notes](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-7-Notes-%E2%80%90-01.04.2024)
+* [Meeting 8 Notes](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-8-Notes-%E2%80%90-16.04.2024)
+* [Meeting 9 Notes](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-9-Notes-%E2%80%90-25.04.2024)
+* [Meeting 10 Notes](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-10-Notes-%E2%80%90-28.04.2024)
+* [Backend Meeting 1 Notes](https://github.com/bounswe/bounswe2024group4/wiki/Backend-Team-Meeting-7-Notes-%E2%80%90-20.04.2024)
+* [Frontend Meeting 1 Notes](https://github.com/bounswe/bounswe2024group4/wiki/Frontend-Team-Meeting1-Notes-%E2%80%90-26.04.2024)
+* [Mobile Meeting 1 Notes](https://github.com/bounswe/bounswe2024group4/wiki/Mobile-Team-Meeting-%E2%80%90-25.04.2024)
 
 ### Lessons learned from the evaluation of tools and Processes used for team management
 
@@ -25,8 +42,11 @@ From the first milestone deadline until now, we updated requirements for project
 In terms of backend, Django was very useful for us. Its helper properties helped us so much while implementing the signup and login functions and connections to the database. However, learning the file structure from scratch was challenging because there were too many files and the naming convention was not very intuitive. We learned that most of the time, we do not have to implement everything, especially for complicated thing there is always a library
 
 #### Zoom, Discord and Whatsapp
-In the implementation part of this milestone, we had to be strictly synced we our team members. Therefore, we had to be able to communicate to others instantly. WhatsApp groups were very useful in this manner. We created groups for each team and also added representatives from other teams to ensure the communication between teams.
+In the implementation part of this milestone, we had to be strictly synced we our team members. Therefore, we had to be able to communicate to others instantly. WhatsApp groups were very useful in this manner. We created groups for each team and also added representatives from other teams to ensure the communication between teams. WhatsApp was sufficient for most of the communication about implementation since we were not making decisions just implementing them.
 Zoom and Discord were used for team meeting like the previous milestone. Also, Discord was helpful when more than on people had to work on the same thing together.
+
+#### Github
+Some people in our team were not very used to using Github in projects. In this implementation, we had to chance to learn how to maintain a project on Github in a comprehensive project. We sometimes had to learn new properties to not disrupt the code of others. We also used Github Roadmap to create our project plan, so we had to learn some specifications about it. In addition, we made use of issues to learn about where is our team in other parts of the project and what problems do our team have, we even solved a bug just thanks to a nicely documented issue and other people checking the issues page. As a result, we spent so much time on Github to keep our project on line and got very used to it.
 
 ### Challenges encountered and strategies
 
