@@ -159,5 +159,6 @@ Hi, I'm Kaan, a third year computer engineering student. My main interest is on 
 | Update the requirements and sequence diagrams about search so that they cover the Wikidata API usage | Deliverable | 30 mins | - |
 | Update the project plan | Deliverable | 35 mins | - |  
 | Fixing bugs related to my code which were reported by fronted and mobile team | Debugging | 2 hours | - |
+| Add the URLs, personal effort and lessons learned from tools I have used to report | 45 mins | - |
 
 </details>
