@@ -6,11 +6,11 @@ empty cell -> None
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 **Design**| - | - | - | - | - | - | - | - | - | - |
 Create sequence diagram for bookmarking| - | - | :red_circle: C | - | - | - | - | - | - | - |
-| Update project plan | -- | C | :large_blue_circle: R | -- | -- | -- | -- | -- | -- |
+| Update project plan | -- | :red_circle: C | :large_blue_circle: R | -- | -- | -- | -- | -- | -- |
 | Create the class diagram of the project | -- | :large_blue_circle: R | :large_blue_circle: R | C | :large_blue_circle: R | -- | -- | :large_blue_circle: R | -- |
 | Create the use case diagram of the project | -- | :large_blue_circle: R | -- | -- | :large_blue_circle: R | -- | -- | :red_circle: C | -- |
 | Create sequence diagrams related to user activites  | -- | -- | :large_blue_circle: R | -- | -- | -- | :red_circle: C | -- | -- |
-| Create sequence diagrams related to searching | -- | C | :large_blue_circle: R | -- | -- | -- | -- | -- | -- |
+| Create sequence diagrams related to searching | -- | :red_circle: C | :large_blue_circle: R | -- | -- | -- | -- | -- | -- |
 | Create sequence diagrams related to comments | :red_circle: C | -- | :large_blue_circle: R | -- | -- |:red_circle: C| -- | -- | -- |
 | Create sequence diagrams related to feed  | -- | -- | :large_blue_circle: R | -- | -- | -- | -- | -- | C |
 | Create sequence diagrams related to posts | -- | -- | :red_circle: C | -- | -- | -- | :red_circle: C | -- | -- |
@@ -44,18 +44,18 @@ Create sequence diagram for bookmarking| - | - | :red_circle: C | - | - | - | - 
 |Setup React router for frontend | :red_circle: C | -- | -- | -- | -- | -- | :large_blue_circle: R | -- | -- |
 |Create README for Frontend | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **Backend Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Initialize | -- | R | :red_circle: C | R | -- | -- | -- | -- | -- |
+|Initialize | -- | :large_blue_circle: R | :red_circle: C | R | -- | -- | -- | -- | -- |
 |Host database on digitalocean  | -- | -- | :red_circle: C | -- | -- | -- | -- | -- | -- |
-|Setup sign-up part | -- | R | :red_circle: C | R | :large_blue_circle: R | -- | -- | -- | -- |
-|Setup login part | -- | R | :large_blue_circle: R | C | :large_blue_circle: R | -- | -- | -- | -- |
+|Setup sign-up part | -- | :large_blue_circle: R | :red_circle: C | R | :large_blue_circle: R | -- | -- | -- | -- |
+|Setup login part | -- | :large_blue_circle: R | :large_blue_circle: R | C | :large_blue_circle: R | -- | -- | -- | -- |
 |Setup logout part | -- | -- | -- | -- | :red_circle: C | -- | -- | -- | -- |
 | Dockerize| -- | -- | :red_circle: C | -- | -- | -- | -- | -- | -- |
 |Implement retrieving information from Wikidata for search part  | -- | C | :large_blue_circle: R | -- | -- | -- | -- | -- | -- |
 |Set up creating post's backend  | -- | C | :large_blue_circle: R | -- | -- | -- | -- | -- | -- |
 |Implement API endpoint for team/player pages  | -- | C | :large_blue_circle: R | R | -- | -- | -- | -- | -- |
-|Create README for Backend | -- | R | :large_blue_circle: R | C | -- | -- | -- | -- | -- |
+|Create README for Backend | -- | :large_blue_circle: R | :large_blue_circle: R | C | -- | -- | -- | -- | -- |
 |**Report**   | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Create RAM for Milestone 2  | -- | R | -- | C | -- | -- | -- | -- | R |
+|Create RAM for Milestone 2  | -- | :large_blue_circle: R | -- | C | -- | -- | -- | -- | R |
 |Executive Summary| -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Lessons learned | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Challenges | -- | -- | -- | -- | -- | -- | -- | -- | -- |
