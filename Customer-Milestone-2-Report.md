@@ -51,15 +51,13 @@ Zoom and Discord were used for team meeting like the previous milestone. Also, D
 #### Github
 Some people in our team were not very used to using Github in projects. In this implementation, we had to chance to learn how to maintain a project on Github in a comprehensive project. We sometimes had to learn new properties to not disrupt the code of others. We also used Github Roadmap to create our project plan, so we had to learn some specifications about it. In addition, we made use of issues to learn about where is our team in other parts of the project and what problems do our team have, we even solved a bug just thanks to a nicely documented issue and other people checking the issues page. As a result, we spent so much time on Github to keep our project on line and got very used to it.
 
-### Tailwind CSS
-We implemented our frontend CSS with Tailwind, a CSS library that handles the CSS with in-line HTML and it gives ease of use as it has standardized keywords for commonly used CSS elements. Figuring out how exactly it worked was a challenge for the frontend team, but in short team we all got accustomed to it.
-
-### DigitalOcean
-
-DigitalOcean is a cloud infrastructure provider which we used to deploy our project. It was really easy to use and we are delighted about how creating a new VM instance is much easier than our expectation.
-
 ### Challenges encountered and strategies
-
+* **Planning the Database**: Figuring out how to set up the database and draw diagrams showing how data is connected was tricky.
+* **Setting Up Software**: We needed to pick and install the right software so everything would work well together, especially the database.
+* **Linking Frontend and Backend**: Making sure frontend and the backend part talk to each other smoothly was important.
+* **Designing Process Flows**: We spent time deciding how to visually show the steps that data takes through our system using sequence diagrams.
+* **Launching the Website**: Getting our project onto a server so people could actually use it involved several steps and was quite a process.
+* **Writing Docker Files**: We had to write Docker files to make sure our project could run both on our computers and in the cloud without problems.
 
 
 ## Contributions by Team Members
@@ -79,10 +77,6 @@ I believe the next milestone will be easier because now most of us have an idea 
 
 
 ### Ahmet Batuhan Canlı
-* I created [Use case diagrams](https://github.com/bounswe/bounswe2024group4/wiki/Use-Case-Diagrams) of our project and later edited them for bookmarking 
-[[#87]](https://github.com/bounswe/bounswe2024group4/issues/87) [[#113]](https://github.com/bounswe/bounswe2024group4/issues/113) 
-* I fix the user requirements of our project according to given feedback. [[#95]](https://github.com/bounswe/bounswe2024group4/issues/95)
-* I enchanced navbar functionality [[#106]](https://github.com/bounswe/bounswe2024group4/issues/106) 
 #### Challenges I Encountered
 ***
 
