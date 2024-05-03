@@ -44,7 +44,7 @@ I believe the next milestone will be easier because now most of us have an idea 
 
 
 ### Ahmet Batuhan Canlı
-
+#### Challenges I Encountered
 ***
 
 ### Fatih Demir
@@ -52,29 +52,29 @@ I believe the next milestone will be easier because now most of us have an idea 
 * I set up the sign-up part of backend. [[#98]](https://github.com/bounswe/bounswe2024group4/issues/98)
 * I created the dockerfiles of [backend](https://github.com/bounswe/bounswe2024group4/blob/main/backend/Dockerfile), database and the [dockercompose](https://github.com/bounswe/bounswe2024group4/blob/main/docker-compose.yaml) file of the application. [[#123]](https://github.com/bounswe/bounswe2024group4/issues/123), [[#138]](https://github.com/bounswe/bounswe2024group4/issues/138), [[#173]](https://github.com/bounswe/bounswe2024group4/issues/173)
 * I helped [Berat Yılmaz](https://github.com/https://github.com/berat-yilmaz) in making the deployment. [[#176]](https://github.com/bounswe/bounswe2024group4/issues/176)
-    
+#### Challenges I Encountered
 ***
 
 ### Bilge Kaan Güneyli 
-
+#### Challenges I Encountered
 ***
 
 ### Murat Can Kocakulak 
-
+#### Challenges I Encountered
 ***
 
 ### Talha Ordukaya
-
+#### Challenges I Encountered
 ***
 
 ### Nurullah Uçan   
-
+#### Challenges I Encountered
 ***
 
 ### Ceyhun Sonyürek
-
+#### Challenges I Encountered
 ***
 
 ### Berat Yılmaz 
-
+#### Challenges I Encountered
 ***
