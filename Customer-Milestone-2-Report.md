@@ -53,6 +53,7 @@ I believe the next milestone will be easier because now most of us have an idea 
 ***
 
 ### Fatih Demir
+* I created the sequence diagrams related to posts (creating a post and deleting a post) and bookmarking. They can be found [here](https://github.com/bounswe/bounswe2024group4/wiki/Sequence-Diagrams)
 * I researched Django API with [Murat Can Kocakulak](https://github.com/cankocakulak) and [Bilge Kaan Güneyli](https://github.com/kaanguneyli) and initialized the backend part of the project, which can be seen at the [backend part](https://github.com/bounswe/bounswe2024group4/tree/main/backend) of the repo. [[#84]](https://github.com/bounswe/bounswe2024group4/issues/84)
 * I set up the sign-up part of backend. [[#98]](https://github.com/bounswe/bounswe2024group4/issues/98)
 * I created the dockerfiles of [backend](https://github.com/bounswe/bounswe2024group4/blob/main/backend/Dockerfile), database and the [dockercompose](https://github.com/bounswe/bounswe2024group4/blob/main/docker-compose.yaml) file of the application. [[#123]](https://github.com/bounswe/bounswe2024group4/issues/123), [[#138]](https://github.com/bounswe/bounswe2024group4/issues/138), [[#173]](https://github.com/bounswe/bounswe2024group4/issues/173)
