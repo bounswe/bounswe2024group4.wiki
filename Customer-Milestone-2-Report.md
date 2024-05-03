@@ -82,6 +82,8 @@ I believe the next milestone will be easier because now most of us have an idea 
 * I created the dockerfiles of [backend](https://github.com/bounswe/bounswe2024group4/blob/main/backend/Dockerfile), database and the [dockercompose](https://github.com/bounswe/bounswe2024group4/blob/main/docker-compose.yaml) file of the application. [[#123]](https://github.com/bounswe/bounswe2024group4/issues/123), [[#138]](https://github.com/bounswe/bounswe2024group4/issues/138), [[#173]](https://github.com/bounswe/bounswe2024group4/issues/173)
 * I helped [Berat Yılmaz](https://github.com/https://github.com/berat-yilmaz) in making the deployment. [[#176]](https://github.com/bounswe/bounswe2024group4/issues/176)
 #### Challenges I Encountered
+
+In the design part, I encountered challenges with designing the infrastructure due to my limited experience in creating project diagrams. Besides that, despite my prior web application development knowledge, establishing a structured framework posed some difficulties initially. Nonetheless, as I familiarized myself with the framework, my efficiency improved significantly.  I faced primarily stemmed from my limited experience in certain areas.
 ***
 
 ### Bilge Kaan Güneyli 
