@@ -57,6 +57,17 @@ I believe the next milestone will be easier because now most of us have an idea 
 
 ### Bilge Kaan Güneyli 
 #### Challenges I Encountered
+* I updated the [requirements](https://github.com/bounswe/bounswe2024group4/wiki/Requirements) related to searching according to updates on our project.[#79](https://github.com/bounswe/bounswe2024group4/issues/79) [#153](https://github.com/bounswe/bounswe2024group4/issues/153)
+* I created the sequence diagram for searching players/teams/entries using Wikidata API. It can be be found under the [related page](https://github.com/bounswe/bounswe2024group4/wiki/Sequence-Diagrams) [#154](https://github.com/bounswe/bounswe2024group4/issues/154)
+* I created a draft implementation of api endpoint for creating posts [#111](https://github.com/bounswe/bounswe2024group4/issues/111)
+* I implemented the api endpoint for searching teams and players using Wikidata API [#122](https://github.com/bounswe/bounswe2024group4/issues/122)
+* I implemented the api endpoint for team and player pages using Wikidata API [#140](https://github.com/bounswe/bounswe2024group4/issues/140)[#141](https://github.com/bounswe/bounswe2024group4/issues/141)
+* I created the updated [project plan](https://github.com/orgs/bounswe/projects/47/views/4) [#117](https://github.com/bounswe/bounswe2024group4/issues/117)[#155](https://github.com/bounswe/bounswe2024group4/issues/155)
+* I ran tests some test on code and fixed the bugs that appeared [#170](https://github.com/bounswe/bounswe2024group4/issues/170)
+
+#### Challenges I Encountered
+
+In the design part, I had small problems because I had never done project diagrams before, so it was not so easy to foresee how the implementation would go and create the diagram. Then, in implementation thing were slow for me at first since I had no Django experience before, therefore I had to check many resources to write a small snippet of code. However, after I got used to it things got faster. Closer to the end, we had to figure out some things about connecting our codes with frontend/mobile teams and this took longer than I expected in some cases. Overall, the struggles I had were mostly about experience.
 ***
 
 ### Murat Can Kocakulak 
