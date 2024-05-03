@@ -112,7 +112,16 @@ In the design part, I had small problems because I had never done project diagra
 ***
 
 ### Ceyhun Sonyürek
+
+* I updated the [requirements](https://github.com/bounswe/bounswe2024group4/wiki/Requirements) and my [scenario](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-4:-Liking-Posts-and-Comments) according to given feedback. [#72](https://github.com/bounswe/bounswe2024group4/issues/72), [#73](https://github.com/bounswe/bounswe2024group4/issues/73)
+* I created [sequence diagrams](https://github.com/bounswe/bounswe2024group4/wiki/Sequence-Diagrams) related to posts, user activities and Wikidata API. [#76](https://github.com/bounswe/bounswe2024group4/issues/76), [#81](https://github.com/bounswe/bounswe2024group4/issues/81), [#114](https://github.com/bounswe/bounswe2024group4/issues/114)
+* I implemented player page and team page in frontend part. [#128](https://github.com/bounswe/bounswe2024group4/issues/128), [#165](https://github.com/bounswe/bounswe2024group4/issues/165)
+* I wrote [summary of project and overall status](https://github.com/bounswe/bounswe2024group4/wiki/Customer-Milestone-2-Report#summary-of-project-and-overall-status) part in the Customer Milestone 2. [#182](https://github.com/bounswe/bounswe2024group4/issues/182)
+
 #### Challenges I Encountered
+
+Design part was unfamiliar for me since I had no idea what it is and how designs can be created. However, I came through this part quickly. Then, implementation part started and any member of the my frontend does not have any experience in frontend before. So, all of us started to learn using React, Javascript, CSS, HTML to initialize a frontend part of project and develop it effectively. We researched useful tools and learned how to use them. For me, learning something new and use them to write a project from scratch were very challenging. In addition to that, preparing all necessary things in a short period made the process much harder. I sometimes encountered some bugs and problems that slowing me down and make it more difficult to meet my tasks to deadlines. These challenges and responsibilities that come with teamwork made the process more stressful. To sum up, learning many new things and applying them in a group project at the same time is a very challenging process.
+
 ***
 
 ### Berat Yılmaz 
