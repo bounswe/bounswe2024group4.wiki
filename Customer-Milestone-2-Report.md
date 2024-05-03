@@ -21,7 +21,12 @@ From the first milestone deadline until now, we updated requirements for project
 
 ### Lessons learned from the evaluation of tools and Processes used for team management
 
+#### Django
+In terms of backend, Django was very useful for us. Its helper properties helped us so much while implementing the signup and login functions and connections to the database. However, learning the file structure from scratch was challenging because there were too many files and the naming convention was not very intuitive. 
 
+#### Zoom, Discord and Whatsapp
+In the implementation part of this milestone, we had to be strictly synced we our team members. Therefore, we had to be able to communicate to others instantly. WhatsApp groups were very useful in this manner. We created groups for each team and also added representatives from other teams to ensure the communication between teams.
+Zoom and Discord were used for team meeting like the previous milestone. Also, Discord was helpful when more than on people had to work on the same thing together.
 
 ### Challenges encountered and strategies
 
