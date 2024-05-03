@@ -130,6 +130,8 @@ Design part was unfamiliar for me since I had no idea what it is and how designs
 * Created sequence diagrams for comments with [Nurullah Uçan](). [#77](https://github.com/bounswe/bounswe2024group4/issues/77)
 * Initialized the frontend part of the repo with `create-react-app`. [#85](https://github.com/bounswe/bounswe2024group4/issues/85)
 * Created the flows for sign-in, sign-up, and sign-out in the frontend, including page redirections, API calls, and page designs based on mockups. [#91](https://github.com/bounswe/bounswe2024group4/issues/91) [#108](https://github.com/bounswe/bounswe2024group4/issues/108) [#125](https://github.com/bounswe/bounswe2024group4/issues/125) [#134](https://github.com/bounswe/bounswe2024group4/issues/134) [#151](https://github.com/bounswe/bounswe2024group4/issues/151)
+* Prepared the routing and redirections for team and player pages, and did the search bar to team/player pages redirection. [#166](https://github.com/bounswe/bounswe2024group4/issues/166)
+* Deployed the project in DigitalOcean with the help of [Fatih Demir](). [#176](https://github.com/bounswe/bounswe2024group4/issues/176)
 
 #### Challenges I Encountered
 ***
