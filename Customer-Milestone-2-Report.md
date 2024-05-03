@@ -20,7 +20,8 @@ From the first milestone deadline until now, we updated requirements for project
 
 ### URLs
 
-*  [Github code repository](https://github.com/bounswe/bounswe2024group4/tree/Group4-Practice-App-Release-v0.1) [NBA Forum v.0.1](https://github.com/bounswe/bounswe2024group4/releases/tag/Group4-Practice-App-Release-v0.1)
+* [Github code repository](https://github.com/bounswe/bounswe2024group4/tree/Group4-Practice-App-Release-v0.1) 
+* [NBA Forum v.0.1](https://github.com/bounswe/bounswe2024group4/releases/tag/Group4-Practice-App-Release-v0.1)
 * 
 * [Use Case Diagrams](https://github.com/bounswe/bounswe2024group4/wiki/Use-Case-Diagrams)
 * [Class Diagrams](https://github.com/bounswe/bounswe2024group4/wiki/Class-Diagram)
