@@ -12,23 +12,23 @@ Create sequence diagram for bookmarking| - | - | :red_circle: C | - | - | - | - 
 | Create sequence diagrams related to user activites  | -- | -- | :large_blue_circle: R | -- | -- | -- | :red_circle: C | -- | -- |
 | Create sequence diagrams related to searching | -- | :red_circle: C | :large_blue_circle: R | -- | -- | -- | -- | -- | -- |
 | Create sequence diagrams related to comments | :red_circle: C | -- | :large_blue_circle: R | -- | -- |:red_circle: C| -- | -- | -- |
-| Create sequence diagrams related to feed  | -- | -- | :large_blue_circle: R | -- | -- | -- | -- | -- | C |
+| Create sequence diagrams related to feed  | -- | -- | :large_blue_circle: R | -- | -- | -- | -- | -- | :red_circle: C |
 | Create sequence diagrams related to posts | -- | -- | :red_circle: C | -- | -- | -- | :red_circle: C | -- | -- |
 | Create sequence diagrams related to account | -- | -- | :large_blue_circle: R | -- | :red_circle: C | -- | -- | -- | -- |
 | Create sequence diagrams related to wikidata api | -- | -- | :large_blue_circle: R | -- | -- | -- | :red_circle: C | -- | -- |
 | **Mobile Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Create and initialize the mobile project | -- | -- | -- | -- | :red_circle: C |:large_blue_circle: R | -- | -- | R |
-| User authentication | :large_blue_circle: R | -- | -- | -- | :red_circle: C | -- | -- | -- | R |
-| Dockerize | -- | -- | -- | -- | :large_blue_circle: R | -- | -- | -- | C |
-| Design the sign up and login pages | -- | -- | -- | -- | :large_blue_circle: R | :large_blue_circle: R | -- | -- | C |
-| Implement the design of the sign up and login pages | -- | -- | -- | -- | :large_blue_circle: R | :red_circle: C | -- | -- | C |
-| Create search page | -- | -- | -- | -- | :red_circle: C | :red_circle: C | -- | -- | R |
-| Implement search | -- | -- | -- | -- | :red_circle: C | :large_blue_circle: R | -- | -- | R |
-| Implement team page | -- | -- | -- | -- | :red_circle: C | :red_circle: C | -- | -- | R |
-| Implement player page | -- | -- | -- | -- | :red_circle: C | :red_circle: C | -- | -- | R |
-| Implement login and sign up | -- | -- | -- | -- | :red_circle: C | :large_blue_circle: R  | -- | -- | R |
+| Create and initialize the mobile project | -- | -- | -- | -- | :red_circle: C |:large_blue_circle: R | -- | -- | :large_blue_circle: R |
+| User authentication | :large_blue_circle: R | -- | -- | -- | :red_circle: C | -- | -- | -- | :large_blue_circle: R |
+| Dockerize | -- | -- | -- | -- | :large_blue_circle: R | -- | -- | -- | :red_circle: C |
+| Design the sign up and login pages | -- | -- | -- | -- | :large_blue_circle: R | :large_blue_circle: R | -- | -- | :red_circle: C |
+| Implement the design of the sign up and login pages | -- | -- | -- | -- | :large_blue_circle: R | :red_circle: C | -- | -- | :red_circle: C |
+| Create search page | -- | -- | -- | -- | :red_circle: C | :red_circle: C | -- | -- | :large_blue_circle: R |
+| Implement search | -- | -- | -- | -- | :red_circle: C | :large_blue_circle: R | -- | -- | :large_blue_circle: R |
+| Implement team page | -- | -- | -- | -- | :red_circle: C | :red_circle: C | -- | -- | :large_blue_circle: R |
+| Implement player page | -- | -- | -- | -- | :red_circle: C | :red_circle: C | -- | -- | :large_blue_circle: R |
+| Implement login and sign up | -- | -- | -- | -- | :red_circle: C | :large_blue_circle: R  | -- | -- | :large_blue_circle: R |
 | Implement log out | -- | -- | -- | -- | :red_circle: C | -- | -- | -- | -- |
-| Create demo feed for demo | -- | -- | -- | -- | :red_circle: C | -- | -- | -- | R |
+| Create demo feed for demo | -- | -- | -- | -- | :red_circle: C | -- | -- | -- | :large_blue_circle: R |
 |Create README for Mobile | -- | -- | -- | -- | :red_circle: C | -- | -- | -- | -- |
 |**Frontend Implementation**  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |Initialize| :red_circle: C | -- | -- | -- | -- | -- | :large_blue_circle: R | :large_blue_circle: R | -- |
