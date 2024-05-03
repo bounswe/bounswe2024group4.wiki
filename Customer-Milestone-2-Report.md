@@ -84,6 +84,7 @@ I believe the next milestone will be easier because now most of us have an idea 
 * I dockerized the frontend part of our project [[#136]](https://github.com/bounswe/bounswe2024group4/issues/136)
 * I created seperated searchbar page for navbar and added functionality to it [[pr #161]](https://github.com/bounswe/bounswe2024group4/pull/161)
 #### Challenges I Encountered
+Designing use case diagrams was a smooth experience because we had learned how to create these diagrams. However, when it came to implementation, it was challenging because we had no prior frontend development experience in our team. We even lost one member from our team. We had to learn frontend development and its tools. Thanks to Berat, he sent us good sources to learn Tailwind CSS. He also taught us by showing and explaining the initialization part. Then I learned React by examining his project setup. I started by adding some functionality to the navbar, and finally, I was able to create a search feature for our frontend. Although it was challenging, it was a great experience to learn something new and collaborate as a team. It felt great to achieve our goals in the end. We also had some “fun” moments, like when I forgot to include a “/” in a URL request, resulting in a CORS error. We spent about 5 hours trying to solve the problem, and finally, Kaan realized the missing slash. It was bittersweet, but I believe moments like this are part of the learning process
 ***
 
 ### Fatih Demir
