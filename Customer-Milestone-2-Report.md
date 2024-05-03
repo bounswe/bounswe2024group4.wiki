@@ -138,7 +138,18 @@ This was the first time I used Django and a web framework so I firs needed some 
 ***
 
 ### Nurullah Uçan   
+
+* I fixed some deficiencies regarding non-functional [requirements](https://github.com/bounswe/bounswe2024group4/wiki/Requirements#2-non-functional-requirements). [[#97]](https://github.com/bounswe/bounswe2024group4/issues/97)
+*  I created the sequence diagrams related to comments(deleting a comment and liking a comment). They can be found [here](https://github.com/bounswe/bounswe2024group4/wiki/Sequence-Diagrams#comment). [[#77]](https://github.com/bounswe/bounswe2024group4/issues/77)
+* I created  the initial version of the sign-up page, incorporating user interface elements. [[#102]](https://github.com/bounswe/bounswe2024group4/pull/102)
+* I created the team and player pages, involving the design and implementation of user interface elements. [[#120]](https://github.com/bounswe/bounswe2024group4/issues/120) [[#131]](https://github.com/bounswe/bounswe2024group4/pull/131) [[#144]](https://github.com/bounswe/bounswe2024group4/pull/144)
+*  I implemented the search page including fetching the data from backend with [Zeynep Buse Aydın](https://github.com/bounswe/bounswe2024group4/wiki/Zeynep-Buse-Ayd%C4%B1n). [[#163]](https://github.com/bounswe/bounswe2024group4/pull/163)
+
 #### Challenges I Encountered
+At times, I struggled to comprehend certain aspects due to being in a project environment that was unfamiliar to me. The necessity of quickly acquiring both general and specific information about the project presented significant challenges. I can say that we encountered challenges in planning and progress due to not knowing the exact nature of the process we were facing. I especially struggled with understanding and ensuring the connectivity between the mobile application and the backend.
+
+Throughout this process, I must especially highlight the invaluable contributions of my teammate, [Zeynep Buse Aydın](https://github.com/bounswe/bounswe2024group4/wiki/Zeynep-Buse-Ayd%C4%B1n). Her dedication and insightful contributions not only supported me personally but also enhanced the team's overall performance.
+
 ***
 
 ### Ceyhun Sonyürek
