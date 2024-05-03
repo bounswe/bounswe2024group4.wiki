@@ -9,6 +9,7 @@ From the first milestone deadline until now, we updated requirements for project
 ### List the status of deliverables
 
 | Deliverable | Status     | Due Date   | Related Link |
+|-------------|-------------|-------------|------------|
 | Class Diagram | Delivered on time | 30 Apr 2024 at 22:00 | [Class Diagram](https://github.com/bounswe/bounswe2024group4/wiki/Class-Diagram) |
 | Use Case Diagrams | Delivered on time | 30 Apr 2024 at 22:00 | [Use Case Diagrams](https://github.com/bounswe/bounswe2024group4/wiki/Use-Case-Diagrams) |
 | Sequence Diagrams | Delivered on time | 30 Apr 2024 at 22:00 | [Sequence Diagrams](https://github.com/bounswe/bounswe2024group4/wiki/Sequence-Diagrams) |
