@@ -113,7 +113,7 @@ In the design part, I had small problems because I had never done project diagra
 * I have created the [class diagram](https://github.com/bounswe/bounswe2024group4/wiki/Class-Diagram) to the project depending on what type of datas and classes we are going to use on our database [#86](https://github.com/bounswe/bounswe2024group4/issues/86)
 * I have created the login part of the project
 * I have created the [RAM](https://github.com/bounswe/bounswe2024group4/wiki/Milestone2-%E2%80%90-RAM) in order to estimate the work done for each team member and give a comprehensive view [#130](https://github.com/bounswe/bounswe2024group4/issues/130)
-* I have created the ReadMe part on how to function the backend part of the project [#160](https://github.com/bounswe/bounswe2024group4/issues/160)
+* I have created the [ReadMe](https://github.com/bounswe/bounswe2024group4/blob/main/backend/README.md) part on how to function the backend part of the project [#160](https://github.com/bounswe/bounswe2024group4/issues/160)
 
 
 
