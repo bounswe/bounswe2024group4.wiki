@@ -107,7 +107,17 @@ In the design part, I had small problems because I had never done project diagra
 ***
 
 ### Murat Can Kocakulak 
+* I have created the class diagram to the project depending on what type of datas and classes we are going to use on our database
+* I have created the login part of the project
+* I have created the RAM in order to estimate the work done for each team member and give a comprehensive view
+* I have created the ReadMe part on how to function the backend part of the project
+
+
+
 #### Challenges I Encountered
+
+This was the first time I used Django and a web framework so I firs needed some time to learn the general file structure. Making the initial installations and  deciding on the way how the backend part will execute was a challenge at first because I also didn’t know what env file, docker file and database connections were. But after the project, I had the chance to become used to them.
+
 ***
 
 ### Talha Ordukaya
