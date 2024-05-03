@@ -34,10 +34,10 @@ Create sequence diagram for bookmarking| - | - | :red_circle: C | - | - | - | - 
 |Initialize| :red_circle: C | -- | -- | -- | -- | -- | :large_blue_circle: R | :large_blue_circle: R | -- |
 | User authentication | :red_circle: C | -- | -- | -- | -- | -- | -- | :large_blue_circle: R | -- |
 | Dockerize | :large_blue_circle: R | -- | :large_blue_circle: R | -- | -- | -- | -- | :red_circle: C | -- |
-| Design the sign up and login pages |:red_circle: C | R | -- | -- | -- | -- | :large_blue_circle: R | :large_blue_circle: R | -- |
+| Design the sign up and login pages |:red_circle: C | :large_blue_circle: R | -- | -- | -- | -- | :large_blue_circle: R | :large_blue_circle: R | -- |
 |Design team page  | :large_blue_circle: R | -- | -- | -- | -- | -- | :red_circle: C | -- | :large_blue_circle: R |
 |Design player page| :large_blue_circle: R | -- | -- | -- | -- | -- | :red_circle: C | -- | :large_blue_circle: R |
-|Connect with backend for login and sign up  | :red_circle: C | R | -- | -- | -- | -- | :large_blue_circle: R | :large_blue_circle: R | -- |
+|Connect with backend for login and sign up  | :red_circle: C | :large_blue_circle: R | -- | -- | -- | -- | :large_blue_circle: R | :large_blue_circle: R | -- |
 | Create demo feed for demo | :large_blue_circle: R | -- | -- | -- | -- | -- | -- | :red_circle: C | -- |
 |Enhance navbar  | :large_blue_circle: R | -- | -- | -- | -- | -- | :large_blue_circle: R | :red_circle: C | -- |
 |Move password validation from backend to frontend  | :red_circle: C | -- | -- | -- | :large_blue_circle: R | -- | -- | -- | -- |
