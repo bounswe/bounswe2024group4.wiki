@@ -31,6 +31,8 @@ _**Notes by:**_ \
 | ----------- | ----------- | ----------- |
 | Fix small errors in data display in team and player pages         |    -    |   12.05.2024         |
 | Create post creation page   |    Ahmet Batuhan Canlı    |   12.05.2024         |
-| Implement backend for post creation   |    -    |   12.05.2024         |
+| Enhance the backend for post creation with image storing   |    Bilge Kaan Güneyli   |   12.05.2024         |
 | Create profile page |   Berat Yılmaz    |   12.05.2024         |
-| Implement backend for profiles | - | 12.05.2024 |
+| Implement backend for profiles | Fatih Demir | 12.05.2024 |
+| Implement backend for comments | Can Kocakulak | 12.05.2024 |
+
