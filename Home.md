@@ -31,6 +31,7 @@ See how we plan to communicate [here](https://github.com/bounswe/bounswe2024grou
 * [Backend Team Meeting1 Notes - 20.04.2024](https://github.com/bounswe/bounswe2024group4/wiki/Backend-Team-Meeting-7-Notes-%E2%80%90-20.04.2024)
 * [Frontend Team Meeting1 Notes ‐ 26.04.2024](https://github.com/bounswe/bounswe2024group4/wiki/Frontend-Team-Meeting1-Notes-%E2%80%90-26.04.2024)
 * [Meeting10 Notes - 28.04.2024](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-10-Notes-%E2%80%90-28.04.2024)
+* [Meeting11 Notes - 08.05.2024](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-11-Notes-%E2%80%90-08.05.2024)
 
 ## 🧪 Research
 * [Git Research](https://github.com/bounswe/bounswe2024group4/wiki/Git-Research)
