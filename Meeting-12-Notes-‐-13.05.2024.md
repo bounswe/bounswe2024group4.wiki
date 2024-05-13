@@ -23,7 +23,7 @@ _**Notes by:**_ \
 # Action Items
 ### Backend 
 * profile_view_edit endpoint should get username not user_id from front and mobile.
-* post_details should return a json response including timestamp, liked or not liked, number of likes, number of comments, bookmarked or not, and username.
+* post_details should return a json response including timestamp, liked or not liked, number of likes, number of comments, bookmarked or not, profile picture and username.
 * Unit tests
 ### Frontend and Mobile
 * Hyperlinks will be added manually by the users.
