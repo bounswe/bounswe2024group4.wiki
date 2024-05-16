@@ -130,8 +130,8 @@ Hi, I'm Kaan, a third year computer engineering student. My main interest is on 
 
 | Description | Type | Duration | Additional Info |
 |-------------|------|-------|-----------------|
-| Attend Weekly Meeting | Communication | 40 mins | - |
-| Attend Backend Team Meeting | Communication | 1 hour | - |
+| Attend weekly meeting | Communication | 40 mins | - |
+| Attend backend team meeting | Communication | 1 hour | - |
 
 </details>
 
@@ -160,5 +160,31 @@ Hi, I'm Kaan, a third year computer engineering student. My main interest is on 
 | Update the project plan | Deliverable | 35 mins | - |  
 | Fixing bugs related to my code which were reported by fronted and mobile team | Debugging | 2 hours | - |
 | Add the 'URLs', 'personal effort' and 'lessons learned from tools used for backend' to report | Deliverable | 45 mins | - |
+
+</details>
+<details>
+  <summary>Week 13</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Attend Weekly Meeting | Communication | 40 mins | - |
+| Implement adding images to user posts | Implementation | 2 hours | - |
+
+</details>
+
+<details>
+  <summary>Week 14</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Attend weekly meeting | Communication | 1.30 hours | - |
+| Enhance search api to include user posts in search | Implementation | 30 mins | - |
+| Enhance posts to accept videos as media | Implementation | 20 mins | - |
+| Trying to find the fastest option for team and player pages | Implementation | 2 hours | - |
+| Enhance search to give semantic information about players | Implementation | 1 hour | - |  
+| Enhance search to return multiple teams and players | Implementation | 15 mins | - |
+| Fix the bugs I have found or reported by the team  | Implementation | 3 hours | - |
+| Create some of the swagger annotations | Documentation | 1 hour | - |
+| Small enhancements in the api's (ex. displaying profile picture on certain pages) | 2 hours | - |
 
 </details>
