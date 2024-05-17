@@ -38,6 +38,8 @@
 ### User Tests
 #### Mobile
 * [TC001 - Sign-Up](https://github.com/bounswe/bounswe2024group4/wiki/Mobile-TC001-%E2%80%90-Sign-Up)
+* [TC002 - Login](https://github.com/bounswe/bounswe2024group4/wiki/Mobile-TC001-%E2%80%90-Login)
+* [TC003 - Create-Post](https://github.com/bounswe/bounswe2024group4/wiki/Mobile-TC001-%E2%80%90-Create-Post)
 
 ## 📞 [Communication Plan](https://github.com/bounswe/bounswe2024group4/wiki/Communication-Plan)
 
