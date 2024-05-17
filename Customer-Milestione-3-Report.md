@@ -43,6 +43,11 @@
 [Like and Bookmark Backend](https://github.com/bounswe/bounswe2024group4/issues/224)
 [Follow Unfollow](https://github.com/bounswe/bounswe2024group4/issues/311)
 
+#### The three important pull requests :
+[Like and Bookmark](https://github.com/bounswe/bounswe2024group4/pull/228)
+[Profile Page Endpoints](https://github.com/bounswe/bounswe2024group4/pull/197)
+[Unit Tests](https://github.com/bounswe/bounswe2024group4/pull/246)
+
 #### Challenges I Encountered
 ***
 
