@@ -2,7 +2,7 @@
 ---
 ## About
 
-Hello, I am Murat Can Kocakulak, senior computer engineering student in Bogazici University. I am founder of a subscription based micro consulting firm named "Kant Akademi", providing customized solutions to students who are prepearing for tests, by being a bridge between them and students who have successed the exam process in the previous years.
+Hello, I am Murat Can Kocakulak, senior computer engineering student in Bogazici University. I am founder of a subscription based micro consulting firm named "Kant Akademi", providing customized solutions to students who are preparing for tests, by being a bridge between them and students who have successed the exam process in the previous years.
 
 ---
 
