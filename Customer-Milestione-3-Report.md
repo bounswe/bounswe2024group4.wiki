@@ -61,7 +61,6 @@
 
 ### Bilge Kaan Güneyli 
 
-
 [Bilge Kaan Güneyli wiki documentation](https://github.com/bounswe/bounswe2024group4/wiki/Bilge-Kaan-Güneyli)
 
 #### My Most Important Issues
@@ -79,7 +78,17 @@
 - Wikidata API: Used for some of the important features of the project. These features are extracting player and team information for search result and extracting extended information about teams and players to display in the dedicated pages. There are two ways of querying Wikidata API which are sending SPARQL queries directly or sending id/name of the page that we want to retrieve information from. We are using both these approaches according to the needs of the pages.
 
 #### API Functions I Implemented
-- 
+
+Main Contributor:
+- player: Receives Wikidata ID of a current or previous NBA player and sends a request to Wikidata API using this ID. From there, the API receives and returns the information which will be displayed on the player page (name, image, height, date of birth, instagram account, teams played for and dates, positions, awards received and dates)
+- post: Receives user post as input and inserts the necessary data (user id, username, content, image, creation time) to the database.
+- search: Receives user query text as input and searches for NBA teams, players, users of app and user posts that contain the query and returns lists of each. Also, returns small information about players (height, date of birth). Search for players and teams is made using the Wikidata API.
+- team: Receives Wikidata ID of a current or previous NBA team and sends a request to Wikidata API using this ID. From there, the API receives and returns the information which will be displayed on the player page (name, logo, conference, coach, division, venue	name, venue latitude, venue longitude).
+
+Helper:
+- post_detail
+- profile_view_edit_auth
+
 #### Challenges I Encountered
 
 ***
