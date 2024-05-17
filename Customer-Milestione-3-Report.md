@@ -150,7 +150,7 @@ Helper:
 - post_detail
 - profile_view_edit_auth
 
-#### Other Significant Work
+#### Description of Other Significant Work
 
 #### Challenges I Encountered
 Biggest challenge I encountered was making sure that search results and team/player pages were working fast. Since we were retrieving so much information we had to send too many requests and that was making the work slow. So, I tried creating big queries to lower the number of Wikidata call but that made the program way slower than before. Therefore, I returned back to the previous approach. 
