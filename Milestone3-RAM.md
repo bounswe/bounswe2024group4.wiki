@@ -8,13 +8,15 @@ empty cell -> None
 | Task1 | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Task1 | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **Mobile Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Feed Page | -- | -- | -- | -- | | | -- | -- |  |
-| Search result page | -- | -- | -- | -- | | | -- | -- |  |
-| Profile editing functionality | -- | -- | -- | -- | | | -- | -- |  |
-| Post specific page | -- | -- | -- | -- | | | -- | -- |  |
-| Bookmarks page | -- | -- | -- | -- | | | -- | -- |  |
-| Post creation implementation | -- | -- | -- | -- | | | -- | -- |  |
-| Profile Page | -- | -- | -- | -- | | | -- | -- |  |
+| Feed Page | -- | -- | -- | -- | :red_circle: C | | -- | -- |  |
+| Search Results Page | -- | -- | -- | -- | :red_circle: C | | -- | -- |  |
+| Profile Page | -- | -- | -- | -- | :red_circle: C | | -- | -- |  |
+| Editing Profile | -- | -- | -- | -- | :large_blue_circle: R | | -- | -- |  |
+| Follow/Unfollow User | -- | -- | -- | -- | :red_circle: C | | -- | -- |  |
+| Post Creation | -- | -- | -- | -- | :red_circle: C | | -- | -- |  |
+| Post Features (comment and like) | -- | -- | -- | -- | :red_circle: C | | -- | -- |  |
+| Comment Features (like) | -- | -- | -- | -- | :red_circle: C | | -- | -- |  |
+| Bookmarking  | -- | -- | -- | -- | :red_circle: C | | -- | -- |  |
 |**Frontend Implementation**  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Feed Page | -- | -- | -- | -- | | | -- | -- |  |
 | Search result page | -- | -- | -- | -- | | | -- | -- |  |
@@ -28,11 +30,11 @@ empty cell -> None
 |Adding Swagger API | -- |  |  |  | -- | -- | -- | -- | -- |
 |Implement Searching Post| -- |  |  |  | -- | -- | -- | -- | -- |
 |Implement Post Structure | -- |  |  |  | -- | -- | -- | -- | -- |
-|Implement Comments| -- |  |  |  | -- | -- | -- | -- | -- |
-|Implement Post Detail | -- |  |  |  | -- | -- | -- | -- | -- |
+|Implement Comments| -- |  |  |  | :large_blue_circle: R | -- | -- | -- | -- |
+|Implement Post Detail | -- |  |  |  | :large_blue_circle: R | -- | -- | -- | -- |
 |Implement like and bookmark| -- |  |  |  | -- | -- | -- | -- | -- |
 |Implement Follow - Unfollow properties| -- |  |  |  | -- | -- | -- | -- | -- |
-|Implement Profile edit and view| -- |  |  |  | -- | -- | -- | -- | -- |
+|Implement Profile edit and view| -- |  |  |  | :large_blue_circle: R | -- | -- | -- | -- |
 |**Report**   | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |Create RAM for Milestone 3  | -- |  | -- | | -- | -- | -- | -- | |
 |Executive Summary| -- | -- | -- | -- | -- | -- | -- | -- | -- |
