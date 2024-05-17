@@ -6,12 +6,33 @@ empty cell -> None
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 **Design**| - | - | - | - | - | - | - | - | - | - |
 | Task1 | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Task1 | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **Mobile Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Task1 | -- | -- | -- | -- | | | -- | -- |  |
+| Feed Page | -- | -- | -- | -- | | | -- | -- |  |
+| Search result page | -- | -- | -- | -- | | | -- | -- |  |
+| Profile editing functionality | -- | -- | -- | -- | | | -- | -- |  |
+| Post specific page | -- | -- | -- | -- | | | -- | -- |  |
+| Bookmarks page | -- | -- | -- | -- | | | -- | -- |  |
+| Post creation implementation | -- | -- | -- | -- | | | -- | -- |  |
+| Profile Page | -- | -- | -- | -- | | | -- | -- |  |
 |**Frontend Implementation**  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Task1|  | -- | -- | -- | -- | -- |  |  | -- |
+| Feed Page | -- | -- | -- | -- | | | -- | -- |  |
+| Search result page | -- | -- | -- | -- | | | -- | -- |  |
+| Profile editing functionality | -- | -- | -- | -- | | | -- | -- |  |
+| Post specific page | -- | -- | -- | -- | | | -- | -- |  |
+| Bookmarks page | -- | -- | -- | -- | | | -- | -- |  |
+| Post creation implementation | -- | -- | -- | -- | | | -- | -- |  |
+| Profile Page | -- | -- | -- | -- | | | -- | -- |  |
 | **Backend Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Task1 | -- |  |  |  | -- | -- | -- | -- | -- |
+|Write Unit Tests | -- |  |  |  | -- | -- | -- | -- | -- |
+|Adding Swagger API | -- |  |  |  | -- | -- | -- | -- | -- |
+|Implement Searching Post| -- |  |  |  | -- | -- | -- | -- | -- |
+|Implement Post Structure | -- |  |  |  | -- | -- | -- | -- | -- |
+|Implement Comments| -- |  |  |  | -- | -- | -- | -- | -- |
+|Implement Post Detail | -- |  |  |  | -- | -- | -- | -- | -- |
+|Implement like and bookmark| -- |  |  |  | -- | -- | -- | -- | -- |
+|Implement Follow - Unfollow properties| -- |  |  |  | -- | -- | -- | -- | -- |
+|Implement Profile edit and view| -- |  |  |  | -- | -- | -- | -- | -- |
 |**Report**   | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |Create RAM for Milestone 3  | -- |  | -- | | -- | -- | -- | -- | |
 |Executive Summary| -- | -- | -- | -- | -- | -- | -- | -- | -- |
