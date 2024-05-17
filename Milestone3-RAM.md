@@ -17,6 +17,8 @@ empty cell -> None
 | Post Features (comment and like) | -- | -- | -- | -- | :red_circle: C | | -- | -- |  |
 | Comment Features (like) | -- | -- | -- | -- | :red_circle: C | | -- | -- |  |
 | Bookmarking  | -- | -- | -- | -- | :red_circle: C | | -- | -- |  |
+| Create User Tests  | -- | -- | -- | -- | :red_circle: C | | -- | -- |  |
+| Manually Run User Test  | -- | -- | -- | -- |  | | -- | -- |  |
 |**Frontend Implementation**  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Feed Page | -- | -- | -- | -- | | | -- | -- |  |
 | Search result page | -- | -- | -- | -- | | | -- | -- |  |
