@@ -141,16 +141,17 @@
 #### API Functions I Implemented
 
 Main Contributor:
-- player: Receives Wikidata ID of a current or previous NBA player and sends a request to Wikidata API using this ID. From there, the API receives and returns the information which will be displayed on the player page (name, image, height, date of birth, instagram account, teams played for and dates, positions, awards received and dates)
-- post: Receives user post as input and inserts the necessary data (user id, username, content, image, creation time) to the database.
-- search: Receives user query text as input and searches for NBA teams, players, users of app and user posts that contain the query and returns lists of each. Also, returns small information about players (height, date of birth). Search for players and teams is made using the Wikidata API.
-- team: Receives Wikidata ID of a current or previous NBA team and sends a request to Wikidata API using this ID. From there, the API receives and returns the information which will be displayed on the player page (name, logo, conference, coach, division, venue	name, venue latitude, venue longitude).
+- [player](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L1168): Receives Wikidata ID of a current or previous NBA player and sends a request to Wikidata API using this ID. From there, the API receives and returns the information which will be displayed on the player page (name, image, height, date of birth, instagram account, teams played for and dates, positions, awards received and dates)
+- [post](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L148): Receives user post as input and inserts the necessary data (user id, username, content, image, creation time) to the database.
+- [search](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L866): Receives user query text as input and searches for NBA teams, players, users of app and user posts that contain the query and returns lists of each. Also, returns small information about players (height, date of birth). Search for players and teams is made using the Wikidata API.
+- [team](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L1009): Receives Wikidata ID of a current or previous NBA team and sends a request to Wikidata API using this ID. From there, the API receives and returns the information which will be displayed on the player page (name, logo, conference, coach, division, venue	name, venue latitude, venue longitude).
 
 Helper:
 - post_detail
 - profile_view_edit_auth
 
 #### Description of Other Significant Work
+I made a deploy test with [Berat Yılmaz](https://github.com/bounswe/bounswe2024group4/wiki/Berat-Yılmaz) to make sure that when the project is deployed we would be able to receive and display images in the program. I also helped [Berat Yılmaz](https://github.com/bounswe/bounswe2024group4/wiki/Berat-Yılmaz) for the final deployment.
 
 #### Challenges I Encountered
 Biggest challenge I encountered was making sure that search results and team/player pages were working fast. Since we were retrieving so much information we had to send too many requests and that was making the work slow. So, I tried creating big queries to lower the number of Wikidata call but that made the program way slower than before. Therefore, I returned back to the previous approach. 
