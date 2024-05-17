@@ -13,7 +13,7 @@
 | Documented API, | Delivered on time | 17 May 2024 at 22:00 | ---- |
 | Final SRS | Delivered on time | 17 May 2024 at 22:00 | ---- |
 | Final Design Diagrams | Delivered on time | 17 May 2024 at 22:00 | [Class Diagram](https://github.com/bounswe/bounswe2024group4/wiki/Class-Diagram) [Use Case Diagrams](https://github.com/bounswe/bounswe2024group4/wiki/Use-Case-Diagrams) [Sequence Diagrams](https://github.com/bounswe/bounswe2024group4/wiki/Sequence-Diagrams) |
-| Project Plan (including RAM) | Delivered on time | 17 May 2024 at 22:00 | [Github Roadmap] |
+| Project Plan (including RAM) | Delivered on time | 17 May 2024 at 22:00 | [Github Roadmap](https://github.com/orgs/bounswe/projects/47/views/4) |
 | Meeting Notes | Delivered on time | 17 May 2024 at 22:00 |------------|
 
 ### URLs
