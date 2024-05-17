@@ -174,5 +174,6 @@ Hi, I am Zeynep Buse Aydın (preferring Buse), a -kind of- senior Computer Engin
 | Display the posts on users' profile pages | Feature Request | 1 hour |  |
 | Fetch the found posts on search results | Feature Request | 20 min |  |
 | Fix bookmark displaying and button errors | Bug Fix | 2 hours |  |
+| Generate APK | Deliverable | 5 hours | |
 
 </details>
