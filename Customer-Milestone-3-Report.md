@@ -7,10 +7,10 @@
 | Deliverable | Status     | Due Date   | Related Link |
 |-------------|-------------|-------------|------------|
 | Repo | Delivered on time | 17 May 2024 at 22:00 | [Repo](https://github.com/bounswe/bounswe2024group4) |
-| Release Tag | Delivered on time | 17 May 2024 at 22:00 | [http://64.226.89.39:8000/swagger/](http://64.226.89.39:8000/swagger/) |
+| Release Tag | Delivered on time | 17 May 2024 at 22:00 |  |
 | Application Deployed using Docker | Delivered on time | 17 May 2024 at 22:00 | [http://64.226.89.39:3000](http://64.226.89.39:3000) |
 | APK file for Mobile Application | Delivered on time | 17 May 2024 at 22:00 | ----- |
-| Documented API | Delivered on time | 17 May 2024 at 22:00 | ---- |
+| Documented API | Delivered on time | 17 May 2024 at 22:00 | [http://64.226.89.39:8000/swagger/](http://64.226.89.39:8000/swagger/) |
 | Final SRS | Delivered on time | 17 May 2024 at 22:00 | ---- |
 | Final Design Diagrams | Delivered on time | 17 May 2024 at 22:00 | [Class Diagram](https://github.com/bounswe/bounswe2024group4/wiki/Class-Diagram) [Use Case Diagrams](https://github.com/bounswe/bounswe2024group4/wiki/Use-Case-Diagrams) [Sequence Diagrams](https://github.com/bounswe/bounswe2024group4/wiki/Sequence-Diagrams) |
 | Project Plan (including RAM) | Delivered on time | 17 May 2024 at 22:00 | [Github Roadmap](https://github.com/orgs/bounswe/projects/47/views/4) |
