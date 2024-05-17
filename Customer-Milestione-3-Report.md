@@ -48,6 +48,8 @@
 [Profile Page Endpoints](https://github.com/bounswe/bounswe2024group4/pull/197)
 [Unit Tests](https://github.com/bounswe/bounswe2024group4/pull/246)
 
+#### Wiki Personal Page : [Fatih Demir](https://github.com/bounswe/bounswe2024group4/wiki/Fatih-Demir)
+
 #### Challenges I Encountered
 ***
 
