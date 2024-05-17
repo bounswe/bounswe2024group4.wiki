@@ -122,13 +122,13 @@
 
 ### Bilge Kaan Güneyli 
 
-#### My Most Important Issues
+#### My Three Most Important Issues
 - Implement API endpoint for player pages [[#141]](https://github.com/bounswe/bounswe2024group4/issues/141) and Implement API endpoint for team pages [[#140]](https://github.com/bounswe/bounswe2024group4/issues/140) 
-(given as one because the work very similar)
+(given as one because the work was very similar)
 - Implement retrieving information from Wikidata for search part [[#122]](https://github.com/bounswe/bounswe2024group4/issues/141) and Implement API endpoint for team pages [[#140]](https://github.com/bounswe/bounswe2024group4/issues/122)
 - Implement adding picture to posts [[#196]](https://github.com/bounswe/bounswe2024group4/issues/196)
 
-#### My Most Important Pull Requests
+#### My Three Most Important Pull Requests
 - team/player pages api [[#143]](https://github.com/bounswe/bounswe2024group4/pull/143)
 - Searching team and player [[#135]](https://github.com/bounswe/bounswe2024group4/pull/135)
 - Adding image to profile and post [[#201]](https://github.com/bounswe/bounswe2024group4/pull/201)
