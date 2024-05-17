@@ -39,20 +39,40 @@
 
 ### Fatih Demir
 #### The three important issues :
-[Profile Pages Backend](https://github.com/bounswe/bounswe2024group4/issues/195)
-[Like and Bookmark Backend](https://github.com/bounswe/bounswe2024group4/issues/224)
-[Follow Unfollow](https://github.com/bounswe/bounswe2024group4/issues/311)
+##### [Profile Pages Backend](https://github.com/bounswe/bounswe2024group4/issues/195)
+##### [Like and Bookmark Backend](https://github.com/bounswe/bounswe2024group4/issues/224)
+##### [Follow Unfollow](https://github.com/bounswe/bounswe2024group4/issues/311)
 
 #### The three important pull requests :
-[Like and Bookmark](https://github.com/bounswe/bounswe2024group4/pull/228)
-[Profile Page Endpoints](https://github.com/bounswe/bounswe2024group4/pull/197)
-[Unit Tests](https://github.com/bounswe/bounswe2024group4/pull/246)
+##### [Like and Bookmark](https://github.com/bounswe/bounswe2024group4/pull/228)
+##### [Profile Page Endpoints](https://github.com/bounswe/bounswe2024group4/pull/197)
+##### [Unit Tests](https://github.com/bounswe/bounswe2024group4/pull/246)
 
 #### Wiki Personal Page : [Fatih Demir](https://github.com/bounswe/bounswe2024group4/wiki/Fatih-Demir)
 
-#### Descriptions the API Functions
+#### API Functions I Implemented
+##### [sign_up](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L38)
+##### [log_out](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L117)
+##### [like_or_unlike_post](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L206)
+##### [like_or_unlike_comment](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L236)
+##### [bookmark_or_unbookmark_post](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L270)
+##### [user_followings](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L384)
+##### [user_followers](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L414)
+##### [get_users_like_post](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L461)
+##### [get_bookmarked_post_ids](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L508)
+##### [profile_view_edit_auth](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L560)
+##### [profile_view_edit_others](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L641)
+##### [reset_password](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L669)
+##### [follow_user](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L727)
+##### [unfollow_user](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L770)
+##### [feed](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L807)
 
-#### [Description of Unit Tests](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#descriptions-of-unit-tests)
+#### All Unit Tests
+
+#### [All Unit Tests](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#descriptions-of-unit-tests)
+
+#### Unit Tests I Implemented
+
 
 ##### [SignUpViewTestCase](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#signupviewtestcase)
 
