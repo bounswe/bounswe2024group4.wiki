@@ -122,8 +122,6 @@
 
 ### Bilge Kaan Güneyli 
 
-[Bilge Kaan Güneyli wiki documentation](https://github.com/bounswe/bounswe2024group4/wiki/Bilge-Kaan-Güneyli)
-
 #### My Most Important Issues
 - Implement API endpoint for player pages [[#141]](https://github.com/bounswe/bounswe2024group4/issues/141) and Implement API endpoint for team pages [[#140]](https://github.com/bounswe/bounswe2024group4/issues/140) 
 (given as one because the work very similar)
@@ -134,6 +132,8 @@
 - team/player pages api [[#143]](https://github.com/bounswe/bounswe2024group4/pull/143)
 - Searching team and player [[#135]](https://github.com/bounswe/bounswe2024group4/pull/135)
 - Adding image to profile and post [[#201]](https://github.com/bounswe/bounswe2024group4/pull/201)
+
+#### Wiki Personal Page : [Bilge Kaan Güneyli](https://github.com/bounswe/bounswe2024group4/wiki/Bilge-Kaan-Güneyli)
 
 #### Used Third-Party APIs
 - Wikidata API: Used for some of the important features of the project. These features are extracting player and team information for search result and extracting extended information about teams and players to display in the dedicated pages. There are two ways of querying Wikidata API which are sending SPARQL queries directly or sending id/name of the page that we want to retrieve information from. We are using both these approaches according to the needs of the pages.
@@ -150,7 +150,11 @@ Helper:
 - post_detail
 - profile_view_edit_auth
 
+#### Other Significant Work
+
 #### Challenges I Encountered
+Biggest challenge I encountered was making sure that search results and team/player pages were working fast. Since we were retrieving so much information we had to send too many requests and that was making the work slow. So, I tried creating big queries to lower the number of Wikidata call but that made the program way slower than before. Therefore, I returned back to the previous approach. 
+Also, keeping synced with other teams was difficult because people were not available all the time so, sometimes we feel out of sync and some difficulties appeared. And sometimes when I have implemented an endpoint but frontend was not done yet (since they had to wait for me) I was not able to see whether my code was working or not.
 
 ***
 
