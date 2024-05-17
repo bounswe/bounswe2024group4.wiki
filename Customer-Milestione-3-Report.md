@@ -66,7 +66,7 @@
 
 #### My Most Important Pull Requests
 - [team/player pages api][[#143]](https://github.com/bounswe/bounswe2024group4/pull/143)
-- [Searching team and player][[#135]][https://github.com/bounswe/bounswe2024group4/pull/135]
+- [Searching team and player](https://github.com/bounswe/bounswe2024group4/pull/135)[[#135]]
 - [Adding image to profile and post][[#201]](https://github.com/bounswe/bounswe2024group4/pull/201)
 
 #### Used Third-Party APIs
