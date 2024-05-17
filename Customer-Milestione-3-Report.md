@@ -65,9 +65,9 @@
 - Implement adding picture to posts [[#196]](https://github.com/bounswe/bounswe2024group4/issues/196)
 
 #### My Most Important Pull Requests
-- [team/player pages api][[#143]](https://github.com/bounswe/bounswe2024group4/pull/143)
-- [Searching team and player](https://github.com/bounswe/bounswe2024group4/pull/135)[[#135]]
-- [Adding image to profile and post][[#201]](https://github.com/bounswe/bounswe2024group4/pull/201)
+- team/player pages api [[#143]](https://github.com/bounswe/bounswe2024group4/pull/143)
+- Searching team and player [[#135]](https://github.com/bounswe/bounswe2024group4/pull/135)
+- Adding image to profile and post [[#201]](https://github.com/bounswe/bounswe2024group4/pull/201)
 
 #### Used Third-Party APIs
 - Wikidata API: Used for some of the important features of the project. These features are extracting player and team information for search result and extracting extended information about teams and players to display in the dedicated pages. There are two ways of querying Wikidata API which are sending SPARQL queries directly or sending id/name of the page that we want to retrieve information from. We are using both these approaches according to the needs of the pages.
