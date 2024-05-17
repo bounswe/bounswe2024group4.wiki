@@ -21,8 +21,9 @@
 * [Milestone 2 - RAM](https://github.com/bounswe/bounswe2024group4/wiki/Milestone2-%E2%80%90-RAM)
 * [Requirements](https://github.com/bounswe/bounswe2024group4/wiki/Requirements)
 * [Customer Questions and Answers](https://github.com/bounswe/bounswe2024group4/wiki/Customer-Questions)
-* [Customer Milestone I Report](https://github.com/bounswe/bounswe2024group4/wiki/Customer-Milestone-I-Report)
+* [Customer Milestone 1 Report](https://github.com/bounswe/bounswe2024group4/wiki/Customer-Milestone-I-Report)
 * [Customer Milestone 2 Report](https://github.com/bounswe/bounswe2024group4/wiki/Customer-Milestone-2-Report)
+* [Customer Milestone 3 Report](https://github.com/bounswe/bounswe2024group4/wiki/Customer-Milestone-3-Report)
 ### Diagrams
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2024group4/wiki/Sequence-Diagrams)
 * [Class Diagram](https://github.com/bounswe/bounswe2024group4/wiki/Class-Diagram)
