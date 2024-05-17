@@ -41,7 +41,7 @@
 #### The three important issues :
 [Profile Pages Backend](https://github.com/bounswe/bounswe2024group4/issues/195)
 [Like and Bookmark Backend](https://github.com/bounswe/bounswe2024group4/issues/224)
-[Unit Tests](https://github.com/bounswe/bounswe2024group4/issues/236)
+[Follow Unfollow](https://github.com/bounswe/bounswe2024group4/issues/311)
 
 #### Challenges I Encountered
 ***
