@@ -4,6 +4,8 @@
 
 Our project is an NBA Forum that users can create post related to the NBA and interact with others using properties like following, commenting on posts and liking post. Users can also store some posts that they might to want to check out later using the bookmark feature. Also, users can find information about NBA teams and players using the dedicated pages of teams and players. These informations are retrieved using Wikidata.
 
+From the first milestone deadline until now, we updated requirements for project according to feedback, added diagrams to describe the structure of implementation and connections of the applications with users and implemented project to most of the requirements.
+
 ### Status of Requirements
 
 You can find our initial requirements [here](https://github.com/bounswe/bounswe2024group4/wiki/Requirements), below list is made using this page.
