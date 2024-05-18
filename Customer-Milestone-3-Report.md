@@ -115,13 +115,6 @@ The basic functionality of the application -mobile part- is explained with the s
 ### Lessons learned from the evaluation of tools and Processes used for team management
 
 ### Challenges encountered and strategies
-* **Planning the Database**: Figuring out how to set up the database and draw diagrams showing how data is connected was tricky.
-* **Setting Up Software**: We needed to pick and install the right software so everything would work well together, especially the database.
-* **Linking Frontend and Backend**: Making sure frontend and the backend part talk to each other smoothly was important.
-* **Designing Process Flows**: We spent time deciding how to visually show the steps that data takes through our system using sequence diagrams.
-* **Launching the Website**: Getting our project onto a server so people could actually use it involved several steps and was quite a process.
-* **Writing Docker Files**: We had to write Docker files to make sure our project could run both on our computers and in the cloud without problems.
-* **Creating the APK**: There were lots of problems which made us struggle a lot. We weren't able to test the APK on a physical device since we are not using Android phones. We used emulators but they acted different in terms of the OS. For example sometimes IOS simulator was working while Android was crashing. It isn't the best practice, but we tried and failed and tried and failed 😄 
 * **Configuring Swagger**: Establishing Swagger is crucial for linking the frontend and backend components. We encountered some challenges in this linkage, which we resolved through effective communication among team members and configuring Swagger subsequently.
 
 ## Contributions by Team Members
