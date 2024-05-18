@@ -54,16 +54,16 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 ## Contributions by Team Members
 ### Zeynep Buse Aydın
 
-### My most important 3 issues
+#### My most important 3 issues
 * I implemented the feed page including posts of the followed users. [issue#202](https://github.com/bounswe/bounswe2024group4/issues/202)
 * I implemented liking and commenting on posts. [issue#216](https://github.com/bounswe/bounswe2024group4/issues/216)
 * I implemented displaying the posts of the users on their profile pages. [issue#250](https://github.com/bounswe/bounswe2024group4/issues/250)
-### My most important 3 PRs
+#### My most important 3 PRs
 * I implemented the post page component in mobile.  [PR#257](https://github.com/bounswe/bounswe2024group4/pull/257)
 * I implemented the feed page in mobile. [PR#220](https://github.com/bounswe/bounswe2024group4/pull/220)
 * I implemented comment component. [PR#290](https://github.com/bounswe/bounswe2024group4/pull/290)
-### Wiki Personal Page: [Zeynep Buse Aydın](https://github.com/bounswe/bounswe2024group4/wiki/Zeynep-Buse-Ayd%C4%B1n).
-### API Functions I implemented
+#### Wiki Personal Page: [Zeynep Buse Aydın](https://github.com/bounswe/bounswe2024group4/wiki/Zeynep-Buse-Ayd%C4%B1n).
+#### API Functions I implemented
 * [log_out](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L117)
 I implemented the log_out endpoint that receives a get request, logs out the current user and returns a 200 HTTP Success response.
     * **Sample Call**
