@@ -558,9 +558,9 @@ At times, I devoted considerable time to implementing specific functionalities, 
 
 ## Honor Code Statements
 
-### <Enter Your Name>
+### ENTER YOUR NAME
 
-Related to the submission of all the project deliverables for the project of the CMPE 352 course, during the 2024 Spring semester, reported in this report, I, <Enter Your Name>, declare that:
+Related to the submission of all the project deliverables for the project of the CMPE 352 course, during the 2024 Spring semester, reported in this report, I, ENTER YOUR NAME, declare that:
 
 - I am a student in the Computer Engineering program at Boğaziçi University and am registered for the CMPE 352 course during the 2024 Spring semester.
 
@@ -570,7 +570,7 @@ Related to the submission of all the project deliverables for the project of the
 
 ### Zeynep Buse Aydın
 
-Related to the submission of all the project deliverables for the project of the CMPE 352 course, during the 2024 Spring semester, reported in this report, I, Bilge Kaan Güneyli, declare that:
+Related to the submission of all the project deliverables for the project of the CMPE 352 course, during the 2024 Spring semester, reported in this report, I, Zeynep Buse Aydın, declare that:
 
 - I am a student in the Computer Engineering program at Boğaziçi University and am registered for the CMPE 352 course during the 2024 Spring semester.
 
