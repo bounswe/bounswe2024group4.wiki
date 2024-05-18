@@ -29,15 +29,15 @@ empty cell -> None
 | Post creation implementation | -- | -- | -- | -- | | | -- | -- |  |
 | Profile Page | -- | -- | -- | -- | | | -- | -- |  |
 | **Backend Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Write Unit Tests | -- |  |  |  | -- | -- | -- | -- | -- |
-|Adding Swagger API | -- |  |  |:red_circle: C  | -- | -- | -- | -- | -- |
-|Implement Searching Post| -- |  |  |  | -- | -- | -- | -- | -- |
+|Write Unit Tests | -- |  | :red_circle: C |  | -- | -- | -- | -- | -- |
+|Adding Swagger API | -- |  | :large_blue_circle: R |:red_circle: C  | -- | -- | -- | -- | -- |
+|Implement Searching Post| -- |  | :large_blue_circle: R |  | -- | -- | -- | -- | -- |
 |Implement Post Structure | -- |  |  | :large_blue_circle: R | -- | -- | -- | -- | -- |
-|Implement Comments| -- |  |  | :red_circle: C | :large_blue_circle: R | -- | -- | -- | -- |
-|Implement Post Detail | -- |  |  | :red_circle: C | :large_blue_circle: R | -- | -- | -- | -- |
-|Implement like and bookmark| -- |  |  | :large_blue_circle: R | -- | -- | -- | -- | -- |
-|Implement Follow - Unfollow properties| -- |  |  | :large_blue_circle: R | -- | -- | -- | -- | -- |
-|Implement Profile edit and view| -- |  |  | :large_blue_circle: R | :large_blue_circle: R | -- | -- | -- | -- |
+|Implement Comments| -- |  | :large_blue_circle: R | :red_circle: C | :large_blue_circle: R | -- | -- | -- | -- |
+|Implement Post Detail | -- |  | :large_blue_circle: R | :red_circle: C | :large_blue_circle: R | -- | -- | -- | -- |
+|Implement like and bookmark| -- |  | :red_circle: C | :large_blue_circle: R | -- | -- | -- | -- | -- |
+|Implement Follow - Unfollow properties| -- |  | :red_circle: C | :large_blue_circle: R | -- | -- | -- | -- | -- |
+|Implement Profile edit and view| -- |  | :red_circle: C | :large_blue_circle: R | :large_blue_circle: R | -- | -- | -- | -- |
 |**Report**   | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |Create RAM for Milestone 3  | -- |  | -- |:red_circle: C | -- | -- | -- | -- | |
 |Executive Summary| -- | -- | -- | -- | -- | -- | -- | -- | -- |
