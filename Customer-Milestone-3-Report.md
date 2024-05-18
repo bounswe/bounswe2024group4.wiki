@@ -230,7 +230,7 @@ The basic functionality of the application -mobile part- is explained with the s
 | Application Deployed using Docker | Delivered on time | 17 May 2024 at 22:00 | [http://64.226.89.39:3000](http://64.226.89.39:3000) |
 | APK file for Mobile Application | Delivered on time | 17 May 2024 at 22:00 | Assets part of [Release Tag 2](https://github.com/bounswe/bounswe2024group4/releases/tag/Group4-Practice-App-Release-v0.2) |
 | Documented API | Delivered on time | 19 May 2024 at 12:00 | [http://64.226.89.39:8000/swagger/](http://64.226.89.39:8000/swagger/) |
-| Final SRS | Delivered on time | 19 May 2024 at 12:00 | [Final SRS](https://github.com/bounswe/bounswe2024group4/wiki/Customer-Milestone-3-Report#status-of-requirements) |
+| Final SRS | Delivered on time | 19 May 2024 at 12:00 | [Final SRS](https://github.com/bounswe/bounswe2024group4/wiki/Final-Software-Requirement-Specifications) |
 | Final Design Diagrams | Delivered on time | 19 May 2024 at 12:00 | [Class Diagram](https://github.com/bounswe/bounswe2024group4/wiki/Class-Diagram) [Use Case Diagrams](https://github.com/bounswe/bounswe2024group4/wiki/Use-Case-Diagrams) [Sequence Diagrams](https://github.com/bounswe/bounswe2024group4/wiki/Sequence-Diagrams) |
 | Project Plan | Delivered on time | 19 May 2024 at 12:00 | [Github Roadmap](https://github.com/orgs/bounswe/projects/47/views/4) |
 | RAM | Delivered on time | 19 May 2024 at 12:00 | [RAM](https://github.com/bounswe/bounswe2024group4/wiki/Milestone3-RAM) |
