@@ -80,9 +80,9 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 - 2.4.2 - 
 - 2.4.3 - Done
 
-- 2.5.1 - 
-- 2.5.2 - 
-- 2.5.3
+- 2.5.1 - Not done
+- 2.5.2 - Done
+- 2.5.3 - Not tested
 
 - 2.6.1 - 
 - 2.6.2 - Done
