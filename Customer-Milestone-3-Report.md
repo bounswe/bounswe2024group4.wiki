@@ -28,7 +28,6 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 
 </details>
 
-<details>
 <details><summary>1.1.1.2 Account </summary>
 
 - 1.1.1.2.1 - Done with changes (not able to edit username on web and mobile, not able to edit profile picture on mobile, able to see number of followers and followed people on web and mobile, able to see list of these in web)
@@ -39,14 +38,11 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 
 </details>
 
-<details>
 <details><summary>1.1.1.3 User activities </summary>
 
 - 1.1.1.3.1 - Done
 - 1.1.1.3.2 - Done
 - 1.1.1.3.3 - Done
-
-</details>
 
 <details>
 <details><summary>1.1.1.4 Member activities </summary>
