@@ -207,7 +207,7 @@ Also, keeping synced with other teams was difficult because people were not avai
 
 * Implement Swagger API for the project [[#227]](https://github.com/bounswe/bounswe2024group4/issues/227)
 * Edit Post and post_detail parts [[#225]](https://github.com/bounswe/bounswe2024group4/issues/225) 
-* Implement comment part  [[#226]]([https://github.com/bounswe/bounswe2024group4/issues/226](https://github.com/bounswe/bounswe2024group4/issues/225)) 
+* Implement comment part  [[#226]]([https://github.com/bounswe/bounswe2024group4/issues/226)
 
 
 **Three most important pull requests:**
