@@ -8,6 +8,8 @@ Our project is an NBA Forum that users can create post related to the NBA and in
 
 You can find our initial requirements [here](https://github.com/bounswe/bounswe2024group4/wiki/Requirements), below list is made using this page.
 
+You can find our initial requirements [here](https://github.com/bounswe/bounswe2024group4/wiki/Requirements), below list is made using this page.
+
 - 1.1.1.1.1 - Mostly done (not checking whether the email address exists or not)
 - 1.1.1.1.2 - Done
 - 1.1.1.1.3 - Done
@@ -15,14 +17,82 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 - 1.1.1.1.5 - Mostly done (can't change username)
 - 1.1.1.1.6 - Done
 
-- 1.1.1.2.1 - Mostly done (not able to edit username)
+- 1.1.1.2.1 - Mostly done (not able to edit username on web and mobile, not able to edit profile picture on mobile)
 - 1.1.1.2.2 - Not done
 - 1.1.1.2.3 - Not done
 - 1.1.1.2.4 - Not done
 - 1.1.1.2.5 - Not done
 
-- 
+- 1.1.1.3.1 - Done
+- 1.1.1.3.2 - Done
+- 1.1.1.3.3 - Done
 
+- 1.1.1.4.1 - Done
+- 1.1.1.4.2 - Mostly done (can't post videos)
+- 1.1.1.4.3 - Done
+- 1.1.1.4.4 - Not done
+- 1.1.1.4.5 - Done
+- 1.1.1.4.6 - Done
+- 1.1.1.4.7 - Done
+- 1.1.1.4.8 - Done
+
+- 1.1.2.1.1 - Mostly done (can't view user posts)
+
+- 1.2.1.1 - Done
+- 1.2.1.2 - Not done
+- 1.2.1.3 - Done
+- 1.2.1.4 - Partially done (only following feed)
+- 1.2.1.5 - Not done
+- 1.2.1.6 - Not done
+
+- 1.2.2.1 - Done with extra (also show division)
+- 1.2.2.2 - Done
+
+- 1.2.3.1 - Done with changes (age replaced by date of birth, jersey number replaced by awards received)
+- 1.2.3.2 - Done
+
+- 1.2.4.1 - Done
+- 1.2.4.2 - Not done (returns nothing when there is no match)
+- 1.2.4.3 - Done
+- 1.2.4.4 - Done with extra (returns users and user posts)
+- 1.2.4.5 - Partially done (returns result if the query is contained in result)
+- 1.2.4.6 - Not done
+- 1.2.4.7 - Not done
+
+- 1.2.5.1 - Mostly done (can't upload videos on web and mobile, can't upload images on mobile)
+- 1.2.5.2 - Partially done (only web has the feature)
+- 1.2.5.3 - Partially done (user has to specify the word to contain the link, only available in web)
+
+- 1.2.6.1 - Done
+- 1.2.6.2 - Done with extra (follower and followed users' usernames are available in web)
+
+- 2.1.1 - Done
+- 2.1.2 - Done
+- 2.1.3 - Mostly done (mobile has some additional features missing)
+
+- 2.2.1 - 
+- 2.2.2 - 
+- 2.2.3 - 
+
+- 2.3.1 - 
+- 2.3.2 - 
+- 2.3.3 - 
+
+- 2.4.1 - 
+- 2.4.2 - 
+- 2.4.3 - 
+
+- 2.5.1 - 
+- 2.5.2 - 
+- 2.5.3 - 
+
+- 2.6.1 - 
+- 2.6.2 - 
+- 2.6.3 - 
+
+- 2.7.1 - 
+- 2.7.2 - 
+- 2.7.3 - 
 
 ### List the status of deliverables and URLs
 
