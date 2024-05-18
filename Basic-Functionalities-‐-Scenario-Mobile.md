@@ -49,12 +49,15 @@ Buse goes back to her feed page and tries to remember (but unfortunately cannot)
 ***
 
 
-<img src="https://github.com/bounswe/bounswe2024group4/assets/88784379/0922bb81-0bbe-4a62-bcc7-f18a98112110" width="250"> profil
-<img src="https://github.com/bounswe/bounswe2024group4/assets/88784379/2667d7fa-ff0a-48e5-a166-3ba717f27657" width="250"> edit profile
+After searching this much and learning new so many things, Buse decides that she is not just into Lakers, she is actually becoming an NBA fan. So she taps on the Profile and goes to her own profile page. She presses on the "Edit Profile" button. She then deletes "Lakers" on her bio and types "NBA fan to be <3". After she clicks on the Save Changes button she gets a success message and sees on her profile that her bio is changed. <br><br>
+<img src="https://github.com/bounswe/bounswe2024group4/assets/88784379/0922bb81-0bbe-4a62-bcc7-f18a98112110" width="250">
+<img src="https://github.com/bounswe/bounswe2024group4/assets/88784379/2667d7fa-ff0a-48e5-a166-3ba717f27657" width="250">
 <img src="https://github.com/bounswe/bounswe2024group4/assets/88784379/dcfec644-d771-49f5-8b19-11d516a9a064" width="250">
 <img src="https://github.com/bounswe/bounswe2024group4/assets/88784379/0c1efdd4-3233-4b0b-a9d4-1c7b9be696f4" width="250">
 <img src="https://github.com/bounswe/bounswe2024group4/assets/88784379/3b31ba2c-97c4-4a19-92da-5458c2d7acdd" width="250">
-<img src="https://github.com/bounswe/bounswe2024group4/assets/88784379/b0cffde7-0243-4d3e-8bad-7e4f6bc19139" width="250">
+
+***
+Now it is time for Buse to create a post because she is curios about the opinions of her 3 followers on the game that will be played tonight. She presses on the "+" button. She sees the "create a new post page" and she types the content of her post. She then pushes the "Share" button. After getting the success message, she goes to her profile and sees the new post there. She returns back to the feed page to spend a little bit more time on the forum, and again she sees her new post. <br><br>
 <img src="https://github.com/bounswe/bounswe2024group4/assets/88784379/0016d48f-8c24-4891-880b-bcf391580a77" width="250">
 <img src="https://github.com/bounswe/bounswe2024group4/assets/88784379/004706ca-4d85-42ce-a312-64c38a93f3f4" width="250">
 <img src="https://github.com/bounswe/bounswe2024group4/assets/88784379/abb7ded8-41c0-4d7a-af41-cab0723c7396" width="250">
