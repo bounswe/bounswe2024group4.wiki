@@ -205,15 +205,15 @@ Also, keeping synced with other teams was difficult because people were not avai
 
 **Three important issues**
 
-* Implement Swagger API for the project [[#227]](https://github.com/bounswe/bounswe2024group4/issues/227)
-* Edit Post and post_detail parts [[#225]](https://github.com/bounswe/bounswe2024group4/issues/225) 
+* Implement Swagger API for the project [#227](https://github.com/bounswe/bounswe2024group4/issues/227)
+* Edit Post and post_detail parts [#225](https://github.com/bounswe/bounswe2024group4/issues/225) 
 * Implement comment part [#226](https://github.com/bounswe/bounswe2024group4/issues/226)
 
 
 **Three most important pull requests:**
 
-* Swagger API [[#280]]( https://github.com/bounswe/bounswe2024group4/pull/280) 
-* Post_detail and Post structure  [[#229]]( https://github.com/bounswe/bounswe2024group4/pull/229) 
+* Swagger API [#280]( https://github.com/bounswe/bounswe2024group4/pull/280) 
+* Post_detail and Post structure  [#229]( https://github.com/bounswe/bounswe2024group4/pull/229) 
 
 
 [Wiki Personal Page]( https://github.com/bounswe/bounswe2024group4/wiki/Murat-Can-Kocakulak)   
@@ -233,8 +233,7 @@ Designed and implemented the function to handle the creation of comments on post
 Detailed post retrieval function that returns crucial data required by the frontend. This includes comments (with their id, content, liked_by_user status, likes_count, username, and user profile picture), post details, username, creation date, like count, and user profile picture. This comprehensive approach ensures that the frontend has all necessary information for displaying post details effectively.
 
 
-Also worked on 
- [[post]]( https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L148)   behind [Bilge Kaan]( https://github.com/bounswe/bounswe2024group4/wiki/Bilge-Kaan-G%C3%BCneyli). This involved backend integration and ensuring that the post feature is scalable and efficient.
+Also worked on [post]( https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L148)   behind [Bilge Kaan]( https://github.com/bounswe/bounswe2024group4/wiki/Bilge-Kaan-G%C3%BCneyli). This involved backend integration and ensuring that the post feature is scalable and efficient.
 
 
 #### Description of other work:
