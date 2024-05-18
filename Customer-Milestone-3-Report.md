@@ -216,7 +216,7 @@ Also, keeping synced with other teams was difficult because people were not avai
 * Post_detail and Post structure  [[#280]]( https://github.com/bounswe/bounswe2024group4/pull/229) 
 
 
-**Wiki Personal Page** [[#280]]( https://github.com/bounswe/bounswe2024group4/wiki/Murat-Can-Kocakulak)   
+**[Wiki Personal Page]**( https://github.com/bounswe/bounswe2024group4/wiki/Murat-Can-Kocakulak)   
 
 
 **API Functions I implemented**
