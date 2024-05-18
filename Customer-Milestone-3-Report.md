@@ -78,21 +78,21 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 - 2.3.2 - Not done
 - 2.3.3 - Not done
 
-- 2.4.1 - 
-- 2.4.2 - 
+- 2.4.1 - Not done
+- 2.4.2 - Not done
 - 2.4.3 - Done
 
 - 2.5.1 - Not done
 - 2.5.2 - Done
 - 2.5.3 - Not tested
 
-- 2.6.1 - 
+- 2.6.1 - Done
 - 2.6.2 - Done
 - 2.6.3 - Done
 
 - 2.7.1 - Done
 - 2.7.2 - Done
-- 2.7.3
+- 2.7.3 - Not Done
 
 ### Basic Functionalities of the Mobile Application
 The basic functionality of the application -mobile part- is explained with the screenshots [here](https://github.com/bounswe/bounswe2024group4/wiki/Basic-Functionalities-%E2%80%90-Scenario-Mobile).
