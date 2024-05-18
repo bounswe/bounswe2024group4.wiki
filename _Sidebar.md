@@ -25,6 +25,7 @@
 * [Customer Milestone 1 Report](https://github.com/bounswe/bounswe2024group4/wiki/Customer-Milestone-I-Report)
 * [Customer Milestone 2 Report](https://github.com/bounswe/bounswe2024group4/wiki/Customer-Milestone-2-Report)
 * [Customer Milestone 3 Report](https://github.com/bounswe/bounswe2024group4/wiki/Customer-Milestone-3-Report)
+* [Basic Functionalities - Mobile](https://github.com/bounswe/bounswe2024group4/wiki/Basic-Functionalities-%E2%80%90-Scenario-Mobile)
 ### Diagrams
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2024group4/wiki/Sequence-Diagrams)
 * [Class Diagram](https://github.com/bounswe/bounswe2024group4/wiki/Class-Diagram)
