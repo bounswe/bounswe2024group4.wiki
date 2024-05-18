@@ -30,7 +30,8 @@
 
 #### 1.1.1 Member requirements
 
-<details><summary>1.1.1.1 Authentication</summary>
+<details>
+<summary>1.1.1.1 Authentication</summary>
 
 - 1.1.1.1.1 Users shall be able to sign up to the platform with an email address and a password that contains at least 8 characters, including at least 1 number, 1 special character, 1 uppercase and 1 lowercase letter.
 - 1.1.1.1.2 Users shall choose a unique username that can only contain upper or lowercase letters, numbers and underscore while signing up.
@@ -40,13 +41,15 @@
 
 </details>
 
-<details><summary>1.1.1.2 Account </summary>
+<details>
+<summary>1.1.1.2 Account </summary>
 
 - 1.1.1.2.1 Members shall be able to view their account information, including profile picture, email address, bio, number and list of followers and people they follow.
 - 1.1.1.2.2 Members shall be able to edit their account information, including profile picture (only from web), email address, bio.
 
 </details>
-<details><summary>1.1.1.3 User activities </summary>
+<details>
+<summary>1.1.1.3 User activities </summary>
 
 - 1.1.1.3.1 Users shall be able to view the main page.
 - 1.1.1.3.2 Users shall be able to view the user posts, the team and player pages.
@@ -145,7 +148,7 @@ by the system.
 
 </details>
 
-<details><summary>2.4 Security </summary>
+<details><summary>2.3 Security </summary>
 
 - 2.4.1 The platform shall exclusively use the HTTPS protocol for all data transmissions.
 - 2.4.2 The platform shall comply with modern Secure Sockets Layer (SSL) requirements, including obtaining SSL certificates from Let's Encrypt.
