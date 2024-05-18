@@ -107,50 +107,50 @@ Method: Retrieves posts from users that the current user is following and their 
 
 #### All Unit Tests
 
-#### [All Unit Tests](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#descriptions-of-unit-tests)
+- [All Unit Tests](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#descriptions-of-unit-tests)
 
 #### Unit Tests I Implemented
 
 
-##### [SignUpViewTestCase](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#signupviewtestcase)
+- [SignUpViewTestCase](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#signupviewtestcase)
 
-##### [UserLoginTestCase](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#userlogintestcase)
+- [UserLoginTestCase](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#userlogintestcase)
 
-##### [PostsTestCase](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#poststestcase)
+- [PostsTestCase](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#poststestcase)
 
-##### [CreateCommentTestCase](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#createcommenttestcase)
+- [CreateCommentTestCase](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#createcommenttestcase)
 
-##### [LikeOrUnlikePostTestCase](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#likeorunlikeposttestcase)
+- [LikeOrUnlikePostTestCase](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#likeorunlikeposttestcase)
 
-##### [LikeOrUnlikeCommentTestCase](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#likeorunlikecommenttestcase)
+- [LikeOrUnlikeCommentTestCase](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#likeorunlikecommenttestcase)
 
-##### [BookmarkOrUnbookmarkPostTestCase](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#bookmarkorunbookmarkposttestcase)
+- [BookmarkOrUnbookmarkPostTestCase](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#bookmarkorunbookmarkposttestcase)
 
-##### [PostDetailTestCase](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#postdetailtestcase)
+- [PostDetailTestCase](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#postdetailtestcase)
 
-##### [UserFollowingsTestCase](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#userfollowingstestcase)
+- [UserFollowingsTestCase](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#userfollowingstestcase)
 
-##### [UserFollowersTestCase](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#userfollowerstestcase)
+- [UserFollowersTestCase](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#userfollowerstestcase)
 
-##### [GetBookmarkedPostIdsTestCase](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#getbookmarkedpostidstestcase)
+- [GetBookmarkedPostIdsTestCase](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#getbookmarkedpostidstestcase)
 
-##### [ProfileViewEditAuthTestCase](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#profilevieweditauthtestcase)
+- [ProfileViewEditAuthTestCase](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#profilevieweditauthtestcase)
 
-##### [ProfileViewEditOthersTestCase](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#profilevieweditotherstestcase)
+- [ProfileViewEditOthersTestCase](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#profilevieweditotherstestcase)
 
-##### [ResetPasswordTestCase](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#resetpasswordtestcase)
+- [ResetPasswordTestCase](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#resetpasswordtestcase)
 
-##### [FollowUserTestCase](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#followusertestcase)
+- [FollowUserTestCase](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#followusertestcase)
 
-##### [UnfollowUserTestCase](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#unfollowusertestcase)
+- [UnfollowUserTestCase](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#unfollowusertestcase)
 
-##### [FeedTestCase](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#feedtestcase)
+- [FeedTestCase](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#feedtestcase)
 
-##### [SearchTestCase](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#searchtestcase)
+- [SearchTestCase](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#searchtestcase)
 
-##### [PlayerViewTestCase](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#playerviewtestcase)
+- [PlayerViewTestCase](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#playerviewtestcase)
 
-##### [SessionViewTestCase](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#sessionviewtestcase)
+- [SessionViewTestCase](https://github.com/bounswe/bounswe2024group4/wiki/Descriptions-of-Unit-Tests#sessionviewtestcase)
 
 
 #### Description of Other Significant Work
