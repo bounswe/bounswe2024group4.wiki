@@ -4,9 +4,6 @@
 empty cell -> None 
 | | Berat Yılmaz | Bilge Kaan Güneyli | Fatih Demir | Murat Can Kocakulak | Zeynep Buse Aydın | Nurullah Uçan | Ceyhun Sonyürek | Ahmet Batuhan Canlı | Talha Ordukaya |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-**Design**| - | - | - | - | - | - | - | - | - | - |
-| Task1 | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Task1 | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **Mobile Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Feed Page | -- | -- | -- | -- | :red_circle: C |:large_blue_circle: R  | -- | -- | :large_blue_circle: R |
 | Search Results Page | -- | -- | -- | -- | :red_circle: C |:red_circle: C | -- | -- | :large_blue_circle: R |
@@ -43,6 +40,5 @@ empty cell -> None
 |Executive Summary| -- | -- | -- | -- | -- | -- | -- | -- | :large_blue_circle: R |
 | Lessons learned | -- | -- | -- | -- | -- | -- | -- | -- | :red_circle: C |
 | Challenges | -- | -- | -- | -- | -- | :red_circle: C | -- | -- | :red_circle: C |
-|  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Basic Functionalities Explanation (mobile) | -- | -- | -- | -- | :red_circle: C | -- | -- | -- | -- |
+| Basic Functionalities Explanation (web)  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
