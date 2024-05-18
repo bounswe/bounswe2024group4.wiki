@@ -14,6 +14,7 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 <summary>1. Functional Requirements</summary>
 
 <details>
+<br>
 <summary>1.1 User Requirements</summary>
 
 <details>
