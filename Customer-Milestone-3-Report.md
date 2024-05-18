@@ -399,7 +399,24 @@ The most challenging part of this project was solving bugs in the code that I di
 
 ### Nurullah Uçan   
 
+### My most important 3 issues
+* Implement Others Profile Page. [#273](https://github.com/bounswe/bounswe2024group4/issues/273)
+* Implement Edit Profile Page. [#272](https://github.com/bounswe/bounswe2024group4/issues/272)
+* Implement search results page. [#223](https://github.com/bounswe/bounswe2024group4/issues/223)
+### My most important 3 PRs
+* Mobile profile page.  [#277](https://github.com/bounswe/bounswe2024group4/pull/277)
+* Mobile search results. [#276](https://github.com/bounswe/bounswe2024group4/pull/276)
+* Mobile add new password [#296](https://github.com/bounswe/bounswe2024group4/pull/296)
+### Wiki Personal Page: [Nurullah Uçan](https://github.com/bounswe/bounswe2024group4/wiki/Nurullah-U%C3%A7an).
+
+* User tests have been created for search and edit profile functionalities. [Mobile Test Case 002]( https://github.com/bounswe/bounswe2024group4/wiki/Mobile-TC002-%E2%80%90-Search)
+[Mobile Test Case 005]( https://github.com/bounswe/bounswe2024group4/wiki/Mobile-TC005-%E2%80%90-Edit-Profile)
+
+#### Description of Other Significant Work
+* I worked on creating the profile, edit profile, others' profiles, and search results pages, along with their respective functionalities, striving to fulfill their intended purposes.
+
 #### Challenges I Encountered
+At times, I devoted considerable time to implementing specific functionalities, facing challenges throughout the process. Of particular significance were challenges related to API calls. Sometimes, I managed to resolve them independently, while other times, I sought assistance from my team members. I frequently encountered errors attributed to the emulator, initially attributing them to the code I had written. However, I later realized that other factors were contributing to these errors.
 
 ***
 
