@@ -42,7 +42,7 @@ empty cell -> None
 |Create RAM for Milestone 3  | -- |  | -- |:red_circle: C | -- | -- | -- | -- | :red_circle: C |
 |Executive Summary| -- | -- | -- | -- | -- | -- | -- | -- | :large_blue_circle: R |
 | Lessons learned | -- | -- | -- | -- | -- | -- | -- | -- | :red_circle: C |
-| Challenges | -- | -- | -- | -- | -- | -- | -- | -- | :red_circle: C |
+| Challenges | -- | -- | -- | -- | -- | :red_circle: C | -- | -- | :red_circle: C |
 |  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
