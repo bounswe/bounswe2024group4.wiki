@@ -180,8 +180,8 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 <details>
 <summary>2.4 Security</summary>
 
-- 2.4.1 - 
-- 2.4.2 - 
+- 2.4.1 - Not tested
+- 2.4.2 - Not tested
 - 2.4.3 - Done
 
 </details>
@@ -198,7 +198,7 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 <details>
 <summary>2.6 Maintainability</summary>
 
-- 2.6.1 - 
+- 2.6.1 - Not tested
 - 2.6.2 - Done
 - 2.6.3 - Done
 
@@ -209,7 +209,7 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 
 - 2.7.1 - Done
 - 2.7.2 - Done
-- 2.7.3
+- 2.7.3 - Not tested
 
 </details>
 
