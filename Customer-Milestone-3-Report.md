@@ -45,7 +45,9 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 - 1.1.1.3.3 - Done
 
 <details>
-<details><summary>1.1.1.4 Member activities </summary>
+
+<details>
+<summary>1.1.1.4 Member activities </summary>
 
 - 1.1.1.4.1 - Done
 - 1.1.1.4.2 - Mostly done (can't post videos)
@@ -60,7 +62,8 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 
 1.1.2 Guest requirements
 
-<details><summary>1.1.2.1 Guest activities </summary>
+<details>
+<summary>1.1.2.1 Guest activities </summary>
 - 1.1.2.1.1 - Mostly done (can't view user posts)
 
 </details>
@@ -68,7 +71,7 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 1.2 System requirements
 
 <details>
-<details><summary>1.2.1 Main page </summary>
+<summary>1.2.1 Main page </summary>
 
 - 1.2.1.1 - Done
 - 1.2.1.2 - Not done
@@ -80,7 +83,7 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 </details>
 
 <details>
-<details><summary>1.2.2 Team pages </summary>
+<summary>1.2.2 Team pages </summary>
 
 - 1.2.2.1 - Done with extra (also show division)
 - 1.2.2.2 - Done
@@ -88,7 +91,7 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 </details>
 
 <details>
-<details><summary>1.2.3 Player pages </summary>
+<summary>1.2.3 Player pages </summary>
 
 - 1.2.3.1 - Done with changes (age replaced by date of birth, jersey number replaced by awards received)
 - 1.2.3.2 - Done
@@ -96,7 +99,7 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 </details>
 
 <details>
-<details><summary>1.2.4 Search constraints </summary>
+<summary>1.2.4 Search constraints </summary>
 
 - 1.2.4.1 - Done
 - 1.2.4.2 - Not done (returns nothing when there is no match)
@@ -109,7 +112,7 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 </details>
 
 <details>
-<details><summary>1.2.5 Posts </summary>
+<summary>1.2.5 Posts </summary>
 
 - 1.2.5.1 - Mostly done (can't upload videos on web and mobile, can't upload images on mobile)
 - 1.2.5.2 - Partially done (only web has the feature)
