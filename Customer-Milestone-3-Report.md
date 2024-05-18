@@ -20,7 +20,6 @@
 ### Lessons learned from the evaluation of tools and Processes used for team management
 
 ### Challenges encountered and strategies
-### Challenges encountered and strategies
 * **Planning the Database**: Figuring out how to set up the database and draw diagrams showing how data is connected was tricky.
 * **Setting Up Software**: We needed to pick and install the right software so everything would work well together, especially the database.
 * **Linking Frontend and Backend**: Making sure frontend and the backend part talk to each other smoothly was important.
