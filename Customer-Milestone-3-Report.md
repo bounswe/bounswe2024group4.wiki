@@ -111,6 +111,8 @@ The basic functionality of the application -mobile part- is explained with the s
 | RAM | Delivered on time | 19 May 2024 at 12:00 | [RAM](https://github.com/bounswe/bounswe2024group4/wiki/Milestone3-RAM) |
 | Meeting Notes | Delivered on time | 19 May 2024 at 12:00 | [Meeting Notes 11](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-11-Notes-%E2%80%90-08.05.2024) [Meeting Notes 12](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-12-Notes-%E2%80%90-13.05.2024) |
 ### How to Build and Deploy the Application Using Docker
+* Information regarding this can be found in the [README](https://github.com/bounswe/bounswe2024group4/blob/main/README.md)
+
 ### Information Needed to Test the Application
 ### Lessons learned from the evaluation of tools and Processes used for team management
 
