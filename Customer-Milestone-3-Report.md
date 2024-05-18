@@ -6,16 +6,16 @@
 
 | Deliverable | Status     | Due Date   | Related Link |
 |-------------|-------------|-------------|------------|
-| Repo | Delivered on time | 18 May 2024 at 12:00 | [Repo](https://github.com/bounswe/bounswe2024group4) |
-| Release Tag | Delivered on time | 18 May 2024 at 12:00 | [Release Tag 2](https://github.com/bounswe/bounswe2024group4/releases/tag/Group4-Practice-App-Release-v0.2) |
-| Application Deployed using Docker | Delivered on time | 18 May 2024 at 12:00 | [http://64.226.89.39:3000](http://64.226.89.39:3000) |
-| APK file for Mobile Application | Delivered on time | 18 May 2024 at 12:00 | Assets part of [Release Tag 2](https://github.com/bounswe/bounswe2024group4/releases/tag/Group4-Practice-App-Release-v0.2) |
-| Documented API | Delivered on time | 18 May 2024 at 12:00 | [http://64.226.89.39:8000/swagger/](http://64.226.89.39:8000/swagger/) |
-| Final SRS | Delivered on time | 18 May 2024 at 12:00 | ---- |
-| Final Design Diagrams | Delivered on time | 18 May 2024 at 12:00 | [Class Diagram](https://github.com/bounswe/bounswe2024group4/wiki/Class-Diagram) [Use Case Diagrams](https://github.com/bounswe/bounswe2024group4/wiki/Use-Case-Diagrams) [Sequence Diagrams](https://github.com/bounswe/bounswe2024group4/wiki/Sequence-Diagrams) |
-| Project Plan | Delivered on time | 18 May 2024 at 12:00 | [Github Roadmap](https://github.com/orgs/bounswe/projects/47/views/4) |
-| RAM | Delivered on time | 18 May 2024 at 12:00 | [RAM](https://github.com/bounswe/bounswe2024group4/wiki/Milestone3-RAM) |
-| Meeting Notes | Delivered on time | 18 May 2024 at 12:00 | [Meeting Notes 11](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-11-Notes-%E2%80%90-08.05.2024) [Meeting Notes 12](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-12-Notes-%E2%80%90-13.05.2024) |
+| Repo | Delivered on time | 17 May 2024 at 22:00 | [Repo](https://github.com/bounswe/bounswe2024group4) |
+| Release Tag | Delivered on time | 17 May 2024 at 22:00 | [Release Tag 2](https://github.com/bounswe/bounswe2024group4/releases/tag/Group4-Practice-App-Release-v0.2) |
+| Application Deployed using Docker | Delivered on time | 17 May 2024 at 22:00 | [http://64.226.89.39:3000](http://64.226.89.39:3000) |
+| APK file for Mobile Application | Delivered on time | 17 May 2024 at 22:00 | Assets part of [Release Tag 2](https://github.com/bounswe/bounswe2024group4/releases/tag/Group4-Practice-App-Release-v0.2) |
+| Documented API | Delivered on time | 19 May 2024 at 12:00 | [http://64.226.89.39:8000/swagger/](http://64.226.89.39:8000/swagger/) |
+| Final SRS | Delivered on time | 19 May 2024 at 12:00 | ---- |
+| Final Design Diagrams | Delivered on time | 19 May 2024 at 12:00 | [Class Diagram](https://github.com/bounswe/bounswe2024group4/wiki/Class-Diagram) [Use Case Diagrams](https://github.com/bounswe/bounswe2024group4/wiki/Use-Case-Diagrams) [Sequence Diagrams](https://github.com/bounswe/bounswe2024group4/wiki/Sequence-Diagrams) |
+| Project Plan | Delivered on time | 19 May 2024 at 12:00 | [Github Roadmap](https://github.com/orgs/bounswe/projects/47/views/4) |
+| RAM | Delivered on time | 19 May 2024 at 12:00 | [RAM](https://github.com/bounswe/bounswe2024group4/wiki/Milestone3-RAM) |
+| Meeting Notes | Delivered on time | 19 May 2024 at 12:00 | [Meeting Notes 11](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-11-Notes-%E2%80%90-08.05.2024) [Meeting Notes 12](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-12-Notes-%E2%80%90-13.05.2024) |
 
 ### Lessons learned from the evaluation of tools and Processes used for team management
 
@@ -32,7 +32,33 @@
 ## Contributions by Team Members
 ### Zeynep Buse Aydın
 
+### My most important 3 issues
+* I implemented the feed page including posts of the followed users. [issue#202](https://github.com/bounswe/bounswe2024group4/issues/202)
+* I implemented liking and commenting on posts. [issue#216](https://github.com/bounswe/bounswe2024group4/issues/216)
+* I implemented displaying the posts of the users on their profile pages. [issue#250](https://github.com/bounswe/bounswe2024group4/issues/250)
+### My most important 3 PRs
+* I implemented the post page component in mobile.  [PR#257](https://github.com/bounswe/bounswe2024group4/pull/257)
+* I implemented the feed page in mobile. [PR#220](https://github.com/bounswe/bounswe2024group4/pull/220)
+* I implemented comment component. [PR#290](https://github.com/bounswe/bounswe2024group4/pull/290)
+### Wiki Personal Page: [Zeynep Buse Aydın](https://github.com/bounswe/bounswe2024group4/wiki/Zeynep-Buse-Ayd%C4%B1n).
+### API Functions I implemented
+* [log_out](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L117)
+I implemented the log_out endpoint that receives a get request, logs out the current user and returns a 200 HTTP Success response.
+    * **Sample Call**
+**Request URL:** http://64.226.89.39:8000/log_out/ <br>
+**Request Method:** GET <br>
+**Response Status Code:** 200 OK <br>
+**Response Message:** Logged out successfully <br>
+
+* Here is the decription of the user test for mobile I created: [Mobile Test Case 001]( https://github.com/bounswe/bounswe2024group4/wiki/Mobile-TC001-%E2%80%90-Sign-Up)
+
+#### Description of Other Significant Work
+* I prepared the set up for mobile using react native and expo. 
+* I generated the APK.
+* I implemented the feed page, posts, comments and the functionalities liking a post/comment, commenting on a post, following/unfollowing a user on mobile. I also helped implementing profile pages and search results page.
+
 #### Challenges I Encountered
+In this milestone I encountered lots of package and compatibility issues. I solved the package problems with using other packages :smile:. There were also lots of bugs that I needed to take care of. But the biggest challenge for me was to create the APK. I nearly spent 5 hours for that before I figured out with my friends in CMPE lounge it wasn't working just because eduroam was blocking our application.
 
 ***
 
