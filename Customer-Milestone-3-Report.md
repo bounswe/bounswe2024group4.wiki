@@ -8,14 +8,6 @@ Our project is an NBA Forum that users can create post related to the NBA and in
 
 You can find our initial requirements [here](https://github.com/bounswe/bounswe2024group4/wiki/Requirements), below list is made using this page.
 
-You can find our initial requirements [here](https://github.com/bounswe/bounswe2024group4/wiki/Requirements), below list is made using this page.
-
-### Status of Requirements
-
-You can find our initial requirements [here](https://github.com/bounswe/bounswe2024group4/wiki/Requirements), below list is made using this page.
-
-You can find our initial requirements [here](https://github.com/bounswe/bounswe2024group4/wiki/Requirements), below list is made using this page.
-
 - 1.1.1.1.1 - Mostly done (not checking whether the email address exists or not)
 - 1.1.1.1.2 - Done
 - 1.1.1.1.3 - Done
