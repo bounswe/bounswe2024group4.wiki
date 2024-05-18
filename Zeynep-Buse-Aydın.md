@@ -167,13 +167,14 @@ Hi, I am Zeynep Buse Aydın (preferring Buse), a -kind of- senior Computer Engin
 | Attend weekly meeting | Meeting | 1.5 hour | | 
 | Fix data display errors on team and player pages | Bug Fix | 15 min | [issue #191](https://github.com/bounswe/bounswe2024group4/issues/191) | 
 | Implement feed page | Feature Request | 3 days | [issue #194](https://github.com/bounswe/bounswe2024group4/issues/194) [issue #202](https://github.com/bounswe/bounswe2024group4/issues/202) |
-| Implement post and comment components | Feature Request | 2.5 hours |  |
-| Implement liking and commenting on posts | Feature Request | 1 hour |  |
-| Implement liking comments  | Feature Request | 30 min |  |
-| Implement follow/unfollow  | Feature Request | 30 min |  |
-| Display the posts on users' profile pages | Feature Request | 1 hour |  |
-| Fetch the found posts on search results | Feature Request | 20 min |  |
-| Fix bookmark displaying and button errors | Bug Fix | 2 hours |  |
-| Generate APK | Deliverable | 5 hours | |
-
+| Implement liking and commenting on posts | Feature Request | 1 hour | [issue#215](https://github.com/bounswe/bounswe2024group4/issues/215) [issue#216](https://github.com/bounswe/bounswe2024group4/issues/216) |
+| Implement liking comments  | Feature Request | 30 min | [PR#290](https://github.com/bounswe/bounswe2024group4/pull/290) |
+| Implement follow/unfollow  | Feature Request | 30 min | [PR#290](https://github.com/bounswe/bounswe2024group4/pull/290) |
+| Display the posts on users' profile pages | Feature Request | 1 hour | [issue#250](https://github.com/bounswe/bounswe2024group4/issues/250)  |
+| Fetch the found posts on search results | Feature Request | 20 min | [issue#271](https://github.com/bounswe/bounswe2024group4/issues/271) |
+| Fix bookmark displaying and button errors | Bug Fix | 2 hours | [PR#308](https://github.com/bounswe/bounswe2024group4/pull/308) |
+| Generate APK | Deliverable | 5 hours | [issue#259](https://github.com/bounswe/bounswe2024group4/issues/259) |
+| Fill out the personal part on milestone 3 report | Deliverable | 30 min | [my personal part](https://github.com/bounswe/bounswe2024group4/wiki/Customer-Milestone-3-Report#zeynep-buse-ayd%C4%B1n) |
+| Create a user test on sign up | Deliverable | 20 min | [Test Case 001](https://github.com/bounswe/bounswe2024group4/wiki/Mobile-TC001-%E2%80%90-Sign-Up) |
+| Create a page to display the basic functionalities of the mobile application with screenshots | Deliverable | 1.5 hours | [Basic Functionalities Mobile](https://github.com/bounswe/bounswe2024group4/wiki/Basic-Functionalities-%E2%80%90-Scenario-Mobile) |
 </details>
