@@ -30,16 +30,16 @@ empty cell -> None
 | Profile Page | -- | -- | -- | -- | | | -- | -- |  |
 | **Backend Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |Write Unit Tests | -- |  |  |  | -- | -- | -- | -- | -- |
-|Adding Swagger API | -- |  |  |  | -- | -- | -- | -- | -- |
+|Adding Swagger API | -- |  |  |:red_circle: C  | -- | -- | -- | -- | -- |
 |Implement Searching Post| -- |  |  |  | -- | -- | -- | -- | -- |
-|Implement Post Structure | -- |  |  |  | -- | -- | -- | -- | -- |
-|Implement Comments| -- |  |  |  | :large_blue_circle: R | -- | -- | -- | -- |
-|Implement Post Detail | -- |  |  |  | :large_blue_circle: R | -- | -- | -- | -- |
-|Implement like and bookmark| -- |  |  |  | -- | -- | -- | -- | -- |
-|Implement Follow - Unfollow properties| -- |  |  |  | -- | -- | -- | -- | -- |
+|Implement Post Structure | -- |  |  | :large_blue_circle: R | -- | -- | -- | -- | -- |
+|Implement Comments| -- |  |  | :red_circle: C | :large_blue_circle: R | -- | -- | -- | -- |
+|Implement Post Detail | -- |  |  | :red_circle: C | :large_blue_circle: R | -- | -- | -- | -- |
+|Implement like and bookmark| -- |  |  | :large_blue_circle: R | -- | -- | -- | -- | -- |
+|Implement Follow - Unfollow properties| -- |  |  | :large_blue_circle: R | -- | -- | -- | -- | -- |
 |Implement Profile edit and view| -- |  |  |  | :large_blue_circle: R | -- | -- | -- | -- |
 |**Report**   | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Create RAM for Milestone 3  | -- |  | -- | | -- | -- | -- | -- | |
+|Create RAM for Milestone 3  | -- |  | -- |:red_circle: C | -- | -- | -- | -- | |
 |Executive Summary| -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Lessons learned | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Challenges | -- | -- | -- | -- | -- | -- | -- | -- | -- |
