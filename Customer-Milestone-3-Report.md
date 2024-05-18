@@ -11,6 +11,9 @@ From the first milestone deadline until now, we updated requirements for project
 You can find our initial requirements [here](https://github.com/bounswe/bounswe2024group4/wiki/Requirements), below list is made using this page. And [here](https://github.com/bounswe/bounswe2024group4/wiki/Final-Software-Requirement-Specifications) is the link for our final requirements which is completely matching the information below.
 
 <details>
+<summary>User Requirements<summary>
+
+<details>
 <summary>1.1.1.1 Authentication</summary>
 
 - 1.1.1.1.1 - Mostly done (not checking whether the email address exists or not)
@@ -55,7 +58,7 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 - 1.1.1.4.8 - Done
 
 </details>
-
+<details>
 <details>
 <summary>1.1.2.1 Guest activities </summary>
 
