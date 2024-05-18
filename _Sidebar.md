@@ -42,6 +42,7 @@
 * [TC002 - Search](https://github.com/bounswe/bounswe2024group4/wiki/Mobile-TC002-%E2%80%90-Search)
 * [TC003 - Follow-Unfollow](https://github.com/bounswe/bounswe2024group4/wiki/Mobile-TC003-%E2%80%90-Follow-Unfollow)
 * [TC004 - Bookmark-Post](https://github.com/bounswe/bounswe2024group4/wiki/Mobile-TC004-%E2%80%90-Bookmark-Post)
+* [TC005 - Edit Profile](https://github.com/bounswe/bounswe2024group4/wiki/Mobile-TC005-%E2%80%90-Edit-Profile)
 
 #### Frontend
 * [TC106 - Like Post](https://github.com/bounswe/bounswe2024group4/wiki/Frontend-TC106-%E2%80%90-Like-Post)
