@@ -142,7 +142,7 @@ I implemented the log_out endpoint that receives a get request, logs out the cur
 **Response Status Code:** 200 OK <br>
 **Response Message:** Logged out successfully <br>
 
-#### User Test for Mobile I Created
+#### User Tests for Mobile I Created
  * [Mobile Test Case 001]( https://github.com/bounswe/bounswe2024group4/wiki/Mobile-TC001-%E2%80%90-Sign-Up)
  * [Mobile Test Case 006](https://github.com/bounswe/bounswe2024group4/wiki/Mobile-TC006-%E2%80%90-Like-Post)
 
