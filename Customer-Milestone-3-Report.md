@@ -36,75 +36,71 @@
 
 ### Fatih Demir
 #### The three important issues :
-##### [Profile Pages Backend](https://github.com/bounswe/bounswe2024group4/issues/195)
-##### [Like and Bookmark Backend](https://github.com/bounswe/bounswe2024group4/issues/224)
-##### [Follow Unfollow](https://github.com/bounswe/bounswe2024group4/issues/311)
+- [Profile Pages Backend](https://github.com/bounswe/bounswe2024group4/issues/195)
+- [Like and Bookmark Backend](https://github.com/bounswe/bounswe2024group4/issues/224)
+- [Follow Unfollow](https://github.com/bounswe/bounswe2024group4/issues/311)
 
 #### The three important pull requests :
-##### [Like and Bookmark](https://github.com/bounswe/bounswe2024group4/pull/228)
-##### [Profile Page Endpoints](https://github.com/bounswe/bounswe2024group4/pull/197)
-##### [Unit Tests](https://github.com/bounswe/bounswe2024group4/pull/246)
+- [Like and Bookmark](https://github.com/bounswe/bounswe2024group4/pull/228)
+- [Profile Page Endpoints](https://github.com/bounswe/bounswe2024group4/pull/197)
+- [Unit Tests](https://github.com/bounswe/bounswe2024group4/pull/246)
 
 #### Wiki Personal Page : [Fatih Demir](https://github.com/bounswe/bounswe2024group4/wiki/Fatih-Demir)
 
 #### API Functions I Implemented
-##### [sign_up](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L38)
+- [sign_up](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L38)
 Purpose: Handles user sign-up requests.
 Method: Accepts POST requests containing username, email, and password. Checks if the provided email and username are available. Creates a new user if they are unique.
 
-##### [log_out](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L117)
-Purpose: Logs out the user.
-Method: Logs out the currently authenticated user.
-
-##### [like_or_unlike_post](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L206)
+- [like_or_unlike_post](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L206)
 Purpose: Handles liking or unliking a post.
 Method: Accepts POST requests to like or unlike a post identified by post_id. Creates or deletes a LikePost object associated with the user and post.
 
-##### [like_or_unlike_comment](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L236)
+- [like_or_unlike_comment](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L236)
 Purpose: Handles liking or unliking a comment.
 Method: Accepts POST requests to like or unlike a comment identified by comment_id. Creates or deletes a LikeComment object associated with the user and comment.
 
-##### [bookmark_or_unbookmark_post](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L270)
+- [bookmark_or_unbookmark_post](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L270)
 Purpose: Handles bookmarking or unbookmarking a post.
 Method: Accepts POST requests to bookmark or unbookmark a post identified by post_id. Creates or deletes a Bookmark object associated with the user and post.
 
-##### [user_followings](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L384)
+- [user_followings](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L384)
 Purpose: Retrieves the list of users that the current user is following.
 Method: Retrieves followings associated with the current user and constructs a JSON response containing user IDs and usernames.
 
-##### [user_followers](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L414)
+- [user_followers](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L414)
 Purpose: Retrieves the list of users following the current user.
 Method: Retrieves followers associated with the current user and constructs a JSON response containing user IDs and usernames.
 
-##### [get_users_like_post](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L461)
+- [get_users_like_post](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L461)
 Purpose: Retrieves users who liked a specific post.
 Method: Queries LikePost objects related to the given post and constructs a JSON response containing user IDs and usernames.
 
-##### [get_bookmarked_post_ids](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L508)
+- [get_bookmarked_post_ids](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L508)
 Purpose: Retrieves IDs of posts bookmarked by the current user.
 Method: Queries Bookmark objects related to the current user and constructs a JSON response containing post IDs.
 
-##### [profile_view_edit_auth](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L560)
+- [profile_view_edit_auth](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L560)
 Purpose: Handles profile view and edit requests for the authenticated user.
 Method: For POST requests, updates user profile information based on provided data. For GET requests, retrieves and returns the authenticated user's profile information.
 
-##### [profile_view_edit_others](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L641)
+- [profile_view_edit_others](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L641)
 Purpose: Handles profile view requests for other users.
 Method: Retrieves and returns profile information of the specified user including basic details, follower and following counts, and posts.
 
-##### [reset_password](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L669)
+- [reset_password](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L669)
 Purpose: Handles password reset requests.
 Method: Accepts POST requests with email or username and a new password. Resets the password for the specified user.
 
-##### [follow_user](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L727)
+- [follow_user](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L727)
 Purpose: Handles requests to follow a user.
 Method: Accepts POST requests to follow the user specified by username. Creates a new follow instance if not already following.
 
-##### [unfollow_user](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L770)
+- [unfollow_user](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L770)
 Purpose: Handles requests to unfollow a user.
 Method: Accepts POST requests to unfollow the user specified by username. Deletes the follow instance if already following.
 
-##### [feed](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L807)
+- [feed](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L807)
 Purpose: Retrieves posts for the current user's feed.
 Method: Retrieves posts from users that the current user is following and their own posts, then constructs a JSON response containing post IDs.
 
