@@ -8,7 +8,7 @@ From the first milestone deadline until now, we updated requirements for project
 
 ### Status of Requirements
 
-You can find our initial requirements [here](https://github.com/bounswe/bounswe2024group4/wiki/Requirements), below list is made using this page.
+You can find our initial requirements [here](https://github.com/bounswe/bounswe2024group4/wiki/Requirements), below list is made using this page. And [here](https://github.com/bounswe/bounswe2024group4/wiki/Final-Software-Requirement-Specifications) is the link for our final requirements which is completely matching the information below.
 
 - 1.1.1.1.1 - Mostly done (not checking whether the email address exists or not)
 - 1.1.1.1.2 - Done
