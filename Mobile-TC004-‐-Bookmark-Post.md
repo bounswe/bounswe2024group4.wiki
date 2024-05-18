@@ -11,11 +11,6 @@
 | 3    | You can see bookmarked posts in the screen, tap on the "Bookmark" icon to unbookmark | <img src="https://github.com/bounswe/bounswe2024group4/assets/102034862/6920a647-670c-4527-acd4-ec1588fa9c53" width="250"> |       | - [ ] Pass<br>- [ ] Fail |
 | 4    | You can see empty page | <img src="https://github.com/bounswe/bounswe2024group4/assets/102034862/885911ee-c98f-4b5e-9fea-655c296b3bff" width="250"> | | - [ ] Pass<br>- [ ] Fail |
 
-()
-()
-()
-()
-
 
 ## Expected Results
 
