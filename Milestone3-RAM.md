@@ -9,15 +9,15 @@ empty cell -> None
 | Task1 | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **Mobile Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Feed Page | -- | -- | -- | -- | :red_circle: C | | -- | -- | :large_blue_circle: R |
-| Search Results Page | -- | -- | -- | -- | :red_circle: C | | -- | -- | :large_blue_circle: R |
-| Profile Page | -- | -- | -- | -- | :red_circle: C | | -- | -- | :large_blue_circle: R |
-| Editing Profile | -- | -- | -- | -- | :large_blue_circle: R | | -- | -- | :large_blue_circle: R |
+| Search Results Page | -- | -- | -- | -- | :red_circle: C |:red_circle: C | -- | -- | :large_blue_circle: R |
+| Profile Page | -- | -- | -- | -- | :red_circle: C |:red_circle: C | -- | -- | :large_blue_circle: R |
+| Editing Profile | -- | -- | -- | -- | :large_blue_circle: R |:red_circle: C | -- | -- | :large_blue_circle: R |
 | Follow/Unfollow User | -- | -- | -- | -- | :red_circle: C | | -- | -- | :large_blue_circle: R |
 | Post Creation | -- | -- | -- | -- | :red_circle: C | | -- | -- | :red_circle: C | 
 | Post Features (comment and like) | -- | -- | -- | -- | :red_circle: C | | -- | -- | :large_blue_circle: R |
 | Comment Features (like) | -- | -- | -- | -- | :red_circle: C | | -- | -- | :large_blue_circle: R |
 | Bookmarking  | -- | -- | -- | -- | :red_circle: C | | -- | -- | :red_circle: C |
-| Create User Tests  | -- | -- | -- | -- | :red_circle: C | | -- | -- | :red_circle: C |
+| Create User Tests  | -- | -- | -- | -- | :red_circle: C |:red_circle: C | -- | -- | :red_circle: C |
 | Manually Run User Test  | -- | -- | -- | -- |  | | -- | -- | :red_circle: C |
 | Create APK  | -- | -- | -- | -- |  | | -- | -- | :red_circle: C |
 |**Frontend Implementation**  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
