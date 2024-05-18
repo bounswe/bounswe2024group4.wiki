@@ -6,6 +6,11 @@ Our project is an NBA Forum that users can create post related to the NBA and in
 
 ### Status of Requirements
 
+You can find our initial requirements [here](https://github.com/bounswe/bounswe2024group4/wiki/Requirements), below list is made using this page.
+
+1.1.1.1 - Mostly done (not checking whether the email address exist or not)
+
+
 ### List the status of deliverables and URLs
 
 | Deliverable | Status     | Due Date   | Related Link |
