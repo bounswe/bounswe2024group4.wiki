@@ -91,6 +91,10 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 - 2.7.1 - Done
 - 2.7.2 - Done
 - 2.7.3
+
+### [Basic Functionalities of the Mobile Application](https://github.com/bounswe/bounswe2024group4/wiki/Basic-Functionalities-%E2%80%90-Scenario-Mobile)
+
+
 ### List the status of deliverables and URLs
 
 | Deliverable | Status     | Due Date   | Related Link |
