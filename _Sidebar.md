@@ -49,6 +49,7 @@
 
 #### Frontend
 * [TC106 - Like Post](https://github.com/bounswe/bounswe2024group4/wiki/Frontend-TC106-%E2%80%90-Like-Post)
+* [TC107 - Comment](https://github.com/bounswe/bounswe2024group4/wiki/Frontend-TC107-%E2%80%90-Comment)
 
 ## 📞 [Communication Plan](https://github.com/bounswe/bounswe2024group4/wiki/Communication-Plan)
 
