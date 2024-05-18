@@ -52,7 +52,7 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 - 1.2.4.1 - Done
 - 1.2.4.2 - Not done (returns nothing when there is no match)
 - 1.2.4.3 - Done
-- 1.2.4.4 - Done with extra (returns users and user posts)
+- 1.2.4.4 - Done with extra (returns user posts on web and mobile and users on web)
 - 1.2.4.5 - Partially done (returns result if the query is contained in result)
 - 1.2.4.6 - Not done
 - 1.2.4.7 - Not done
