@@ -68,7 +68,7 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 - 2.1.2 - Done
 - 2.1.3 - Mostly done (mobile has some additional features missing)
 
-- 2.2.1 - 
+- 2.2.1 - Not tested
 - 2.2.2 - Mostly done (Wikidata API retrievals may fail)
 - 2.2.3 - Not done
 
