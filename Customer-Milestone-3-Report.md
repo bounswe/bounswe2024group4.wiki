@@ -17,7 +17,7 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 - 1.1.1.1.5 - Mostly done (can't change username)
 - 1.1.1.1.6 - Done
 
-- 1.1.1.2.1 - Mostly done (not able to edit username on web and mobile, not able to edit profile picture on mobile)
+- 1.1.1.2.1 - Done with changes (not able to edit username on web and mobile, not able to edit profile picture on mobile, able to see number of followers and followed people on web and mobile, able to see list of these in web)
 - 1.1.1.2.2 - Not done
 - 1.1.1.2.3 - Not done
 - 1.1.1.2.4 - Not done
@@ -64,7 +64,7 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 - 1.2.5.3 - Partially done (user has to specify the word to contain the link, only available in web)
 
 - 1.2.6.1 - Done
-- 1.2.6.2 - Done with extra (follower and followed users' usernames are available in web)
+- 1.2.6.2 - Done
 
 - 2.1.1 - Done
 - 2.1.2 - Done
@@ -78,21 +78,21 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 - 2.3.2 - Not done
 - 2.3.3 - Not done
 
-- 2.4.1 - Not done
-- 2.4.2 - Not done
+- 2.4.1 - 
+- 2.4.2 - 
 - 2.4.3 - Done
 
 - 2.5.1 - Not done
 - 2.5.2 - Done
 - 2.5.3 - Not tested
 
-- 2.6.1 - Done
+- 2.6.1 - 
 - 2.6.2 - Done
 - 2.6.3 - Done
 
 - 2.7.1 - Done
 - 2.7.2 - Done
-- 2.7.3 - Not Done
+- 2.7.3
 
 ### Basic Functionalities of the Mobile Application
 The basic functionality of the application -mobile part- is explained with the screenshots [here](https://github.com/bounswe/bounswe2024group4/wiki/Basic-Functionalities-%E2%80%90-Scenario-Mobile).
