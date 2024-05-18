@@ -37,7 +37,7 @@ empty cell -> None
 |Implement Post Detail | -- |  |  | :red_circle: C | :large_blue_circle: R | -- | -- | -- | -- |
 |Implement like and bookmark| -- |  |  | :large_blue_circle: R | -- | -- | -- | -- | -- |
 |Implement Follow - Unfollow properties| -- |  |  | :large_blue_circle: R | -- | -- | -- | -- | -- |
-|Implement Profile edit and view| -- |  |  |  | :large_blue_circle: R | -- | -- | -- | -- |
+|Implement Profile edit and view| -- |  |  | :large_blue_circle: R | :large_blue_circle: R | -- | -- | -- | -- |
 |**Report**   | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |Create RAM for Milestone 3  | -- |  | -- |:red_circle: C | -- | -- | -- | -- | |
 |Executive Summary| -- | -- | -- | -- | -- | -- | -- | -- | -- |
