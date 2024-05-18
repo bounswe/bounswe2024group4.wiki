@@ -40,9 +40,9 @@ empty cell -> None
 |Implement Profile edit and view| -- |  | :red_circle: C | :large_blue_circle: R | :large_blue_circle: R | -- | -- | -- | -- |
 |**Report**   | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |Create RAM for Milestone 3  | -- |  | -- |:red_circle: C | -- | -- | -- | -- | |
-|Executive Summary| -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Lessons learned | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Challenges | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+|Executive Summary| -- | -- | -- | -- | -- | -- | -- | -- | :large_blue_circle: R |
+| Lessons learned | -- | -- | -- | -- | -- | -- | -- | -- | :red_circle: C |
+| Challenges | -- | -- | -- | -- | -- | -- | -- | -- | :red_circle: C |
 |  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
