@@ -203,8 +203,46 @@ Also, keeping synced with other teams was difficult because people were not avai
 
 ### Murat Can Kocakulak 
 
+**Three important issues**
 
-#### Challenges I Encountered
+* Implement Swagger API for the project [[#227]](https://github.com/bounswe/bounswe2024group4/issues/227)
+* Edit Post and post_detail parts [[#225]](https://github.com/bounswe/bounswe2024group4/issues/225) 
+* Implement comment part  [[#226]]([https://github.com/bounswe/bounswe2024group4/issues/226](https://github.com/bounswe/bounswe2024group4/issues/225)) 
+
+
+**Three most important pull requests:**
+
+* Swagger API [[#280]]( https://github.com/bounswe/bounswe2024group4/pull/280) 
+* Post_detail and Post structure  [[#280]]( https://github.com/bounswe/bounswe2024group4/pull/229) 
+
+
+**Wiki Personal Page** [[#280]]( https://github.com/bounswe/bounswe2024group4/wiki/Murat-Can-Kocakulak)   
+
+
+**API Functions I implemented**
+
+
+* [log_in]( https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L93)   
+Logs the user in.
+
+
+* [create_comment]( https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L175)   
+Handles creating comment on a post
+
+* [post_detail](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L319)   
+Returns critical values for frontend like comment (id, content, liked_by_user, likes_count, comment_username, comment_user_pp), post, username, create date, like count, profile picture etc
+
+
+Also worked on 
+ [[post]]( https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L148)   behind [Bilge Kaan]( https://github.com/bounswe/bounswe2024group4/wiki/Bilge-Kaan-G%C3%BCneyli)
+
+
+#### Description of other work:
+I have created the RAM part of the milestone3
+
+
+#### Challenges I Encountered:
+Creating swagger schemas for every view function was a challenge for me because they all had different variables and some of them required different methods
 
 ***
 
