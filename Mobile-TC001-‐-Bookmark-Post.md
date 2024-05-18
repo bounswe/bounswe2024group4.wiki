@@ -6,10 +6,15 @@
 
 | Step Description                          | Expected Screenshot                     | Actual Results             | Status               |
 |-------------------------------------------|-----------------------------------------|----------------------------|----------------------|
-| 1.    Launch the app                       | <img src="https://github.com/bounswe/bounswe2024group4/assets/88784379/87141327-5944-497c-9c82-276aac9d4fc2" width="300"> |  | - [ ] Pass<br>- [ ] Fail |
-| 2.    Push the Sign Up button and navigate to Sign Up screen.  | <img src="https://github.com/bounswe/bounswe2024group4/assets/88784379/bdd825df-5bfd-4dfc-b643-b346114636dd" width="200"> |     | - [ ] Pass <br>- [ ] Fail |
-| 3.    Enter 'Testuser1' in the 'Username' text field, 'Testuser1@gmail.com' in the 'Email' text field, 'Test1234*' in the 'Password' text field and enter the same password to 'Confirm Password' text field. | <img src="https://github.com/bounswe/bounswe2024group4/assets/88784379/a393c6c5-8dff-4ab6-b511-17285bb80ea9" width="200"> |       | - [ ] Pass<br>- [ ] Fail |
-| 4.    Tap on the "Sign Up" button, you should see the feed page.  | <img src="https://github.com/bounswe/bounswe2024group4/assets/88784379/800cf64d-204a-4832-9061-6f6624e4b8b9" width="200"> | | - [ ] Pass<br>- [ ] Fail |
+| Launch the app and tap "Bookmark" icon in the post of "Buse" with description "Please tell me more about Lakers" post | <img src="https://github.com/bounswe/bounswe2024group4/assets/102034862/17dada79-31ca-4e0f-8f6e-c493b3642e35" width="250"> |  | - [ ] Pass<br>- [ ] Fail |
+| Tap on the "Bookmarks" button in the navigation bar | <img src="https://github.com/bounswe/bounswe2024group4/assets/102034862/0364b18c-4876-43d9-a8ed-dd2321d61cec" width="250"> |     | - [ ] Pass <br>- [ ] Fail |
+| You can see bookmarked posts in the screen, tap on the "Bookmark" icon to unbookmark | <img src="https://github.com/bounswe/bounswe2024group4/assets/102034862/6920a647-670c-4527-acd4-ec1588fa9c53" width="250"> |       | - [ ] Pass<br>- [ ] Fail |
+| You can see empty page | <img src="https://github.com/bounswe/bounswe2024group4/assets/102034862/885911ee-c98f-4b5e-9fea-655c296b3bff" width="250"> | | - [ ] Pass<br>- [ ] Fail |
+
+()
+()
+()
+()
 
 
 ## Expected Results
