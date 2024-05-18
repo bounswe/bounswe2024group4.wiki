@@ -87,3 +87,94 @@ Hi, I'm Fatih, currently a 3rd year student in Bogazici University Computer Engi
 
 
 </details>
+
+
+<details>
+  <summary>Week 6</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Attend Weekly Meeting | Communication | 1 hour | - |
+
+</details>
+
+<details>
+  <summary>Week 7</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Attend Weekly Meeting | Communication | 1 hour | - |
+
+</details>
+
+<details>
+  <summary>Week 8</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Attend Weekly Meeting | Communication | 1.30 hours | - |
+</details>
+
+<details>
+  <summary>Week 9</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Add the requirments about bookmarking | Deliverable | 20 mins | - |
+| Create sequence diagram for bookmarking | Deliverable | 40 mins | - |
+
+</details>
+
+<details>
+  <summary>Week 10</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Attend weekly meeting | Communication | 40 mins | - |
+| Attend backend team meeting | Communication | 1 hour | - |
+
+</details>
+
+<details>
+  <summary>Week 11</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Study Django and start the backend part of the project | Implementation | 1 day | - |
+| Attend Weekly Meeting | Communication | 40 mins | - |
+
+</details>
+
+<details>
+  <summary>Week 12</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Implement follow/unfollow endpoints | Implementation | 1 hour | - |
+| Research Wikidata API | Research and Documentation | 45 mins | - |
+| Run tests on code | Testing | 1.30 hours  | - |
+| Fixing bugs related to my code which were reported by fronted and mobile team | Debugging | 2 hours | - |
+
+</details>
+<details>
+  <summary>Week 13</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Attend Weekly Meeting | Communication | 40 mins | - |
+| Implement like and bookmarking endpoints | Implementation | 3 hours | - |
+
+</details>
+
+<details>
+  <summary>Week 14</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Attend weekly meeting | Communication | 1.30 hours | - |
+| Research the Unit Test concept |Research and Documentation | 2 hours | - |
+| Write and Test the Unit Tests for backend | Implementation | 5 hours | - |
+| Fix the bugs I have found or reported by the team  | Implementation | 3 hours | - |
+| Enhancements in the api's | 2 hours | - |
+
+</details>
