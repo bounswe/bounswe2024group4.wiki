@@ -1,4 +1,4 @@
-# Test Case ID: TC003
+# Test Case ID: TC005
 
 **Description**: Verify that the user can edit their profile information successfully.
 
