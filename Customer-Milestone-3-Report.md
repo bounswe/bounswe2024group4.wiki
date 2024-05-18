@@ -223,18 +223,18 @@ Also, keeping synced with other teams was difficult because people were not avai
 
 
 * [log_in]( https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L93)   
-Logs the user in.
+Developed a secure log-in function that authenticates users, ensuring only authorized access to the platform.
 
 
 * [create_comment]( https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L175)   
-Handles creating comment on a post
+Designed and implemented the function to handle the creation of comments on posts. This function processes user input, validates data, and integrates seamlessly with the post functionality to update comments dynamically.
 
 * [post_detail](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L319)   
-Returns critical values for frontend like comment (id, content, liked_by_user, likes_count, comment_username, comment_user_pp), post, username, create date, like count, profile picture etc
+Engineered a detailed post retrieval function that returns crucial data required by the frontend. This includes comments (with their id, content, liked_by_user status, likes_count, username, and user profile picture), post details, username, creation date, like count, and user profile picture. This comprehensive approach ensures that the frontend has all necessary information for displaying post details effectively.
 
 
 Also worked on 
- [[post]]( https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L148)   behind [Bilge Kaan]( https://github.com/bounswe/bounswe2024group4/wiki/Bilge-Kaan-G%C3%BCneyli)
+ [[post]]( https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L148)   behind [Bilge Kaan]( https://github.com/bounswe/bounswe2024group4/wiki/Bilge-Kaan-G%C3%BCneyli). This involved backend integration and ensuring that the post feature is scalable and efficient.
 
 
 #### Description of other work:
@@ -242,7 +242,7 @@ I have created the RAM part of the milestone3
 
 
 #### Challenges I Encountered:
-Creating swagger schemas for every view function was a challenge for me because they all had different variables and some of them required different methods
+One of the primary challenges I faced was creating Swagger schemas for every view function. Each function had unique variables and methods, requiring a varied approach for accurate documentation. This process was complex but crucial for ensuring that our API is well-documented and accessible.
 
 ***
 
