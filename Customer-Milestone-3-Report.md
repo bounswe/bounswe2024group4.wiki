@@ -10,6 +10,12 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 
 You can find our initial requirements [here](https://github.com/bounswe/bounswe2024group4/wiki/Requirements), below list is made using this page.
 
+### Status of Requirements
+
+You can find our initial requirements [here](https://github.com/bounswe/bounswe2024group4/wiki/Requirements), below list is made using this page.
+
+You can find our initial requirements [here](https://github.com/bounswe/bounswe2024group4/wiki/Requirements), below list is made using this page.
+
 - 1.1.1.1.1 - Mostly done (not checking whether the email address exists or not)
 - 1.1.1.1.2 - Done
 - 1.1.1.1.3 - Done
@@ -71,29 +77,28 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 - 2.1.3 - Mostly done (mobile has some additional features missing)
 
 - 2.2.1 - 
-- 2.2.2 - 
-- 2.2.3 - 
+- 2.2.2 - Mostly done (Wikidata API retrievals may fail)
+- 2.2.3 - Not done
 
-- 2.3.1 - 
-- 2.3.2 - 
-- 2.3.3 - 
+- 2.3.1 - Not done
+- 2.3.2 - Not done
+- 2.3.3 - Not done
 
 - 2.4.1 - 
 - 2.4.2 - 
-- 2.4.3 - 
+- 2.4.3 - Done
 
 - 2.5.1 - 
 - 2.5.2 - 
-- 2.5.3 - 
+- 2.5.3
 
 - 2.6.1 - 
-- 2.6.2 - 
-- 2.6.3 - 
+- 2.6.2 - Done
+- 2.6.3 - Done
 
-- 2.7.1 - 
-- 2.7.2 - 
-- 2.7.3 - 
-
+- 2.7.1 - Done
+- 2.7.2 - Done
+- 2.7.3
 ### List the status of deliverables and URLs
 
 | Deliverable | Status     | Due Date   | Related Link |
