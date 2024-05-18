@@ -2,7 +2,7 @@
 
 **Description**: Verify that the user can like a post.
 
-**Preconditions**: User must have a registered account, must be already logged in and must have posts created before or follow another user with posts.
+**Preconditions**: User must have a registered account, must be already logged in and must have posts created before or follow another user with posts. (You can use Buse username and Buse1234* password).
 
 ## Test Steps
 
