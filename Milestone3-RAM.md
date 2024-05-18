@@ -18,26 +18,26 @@ empty cell -> None
 | Manually Run User Test  | -- | -- | -- | -- |  | | -- | -- | :red_circle: C |
 | Create APK  | -- | -- | -- | -- | :red_circle: C |:large_blue_circle: R  | -- | -- | :red_circle: C |
 |**Frontend Implementation**  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Feed Page | -- | -- | -- | -- | | | -- | -- |  |
-| Search result page | -- | -- | -- | -- | | | -- | -- |  |
-| Profile editing functionality | -- | -- | -- | -- | | | -- | -- |  |
-| Post specific page | -- | -- | -- | -- | | | -- | -- |  |
-| Bookmarks page | -- | -- | -- | -- | | | -- | -- |  |
-| Post creation implementation | -- | -- | -- | -- | | | -- | -- |  |
-| Profile Page | -- | -- | -- | -- | | | -- | -- |  |
+| Feed Page | -- | :large_blue_circle: R | -- | -- | | | -- | -- |  |
+| Search result page | -- | :large_blue_circle: R | -- | -- | | | -- | -- |  |
+| Profile editing functionality | -- | :large_blue_circle: R | -- | -- | | | -- | -- |  |
+| Post specific page | -- | :large_blue_circle: R | -- | -- | | | -- | -- |  |
+| Bookmarks page | -- | :large_blue_circle: R | -- | -- | | | -- | -- |  |
+| Post creation implementation | -- | :large_blue_circle: R | -- | -- | | | -- | -- |  |
+| Profile Page | -- | :large_blue_circle: R | -- | -- | | | -- | -- |  |
 | **Backend Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |Write Unit Tests | -- |  | :red_circle: C |  | -- | -- | -- | -- | -- |
-|Adding Swagger API | -- |  | :large_blue_circle: R |:red_circle: C  | -- | -- | -- | -- | -- |
-|Implement Searching Post| -- |  | :large_blue_circle: R |  | -- | -- | -- | -- | -- |
-|Implement Post Structure | -- |  |  | :large_blue_circle: R | -- | -- | -- | -- | -- |
+|Adding Swagger API | -- |  :red_circle: C | :large_blue_circle: R |:red_circle: C  | -- | -- | -- | -- | -- |
+|Implement Searching Post| -- |  :red_circle: C | :large_blue_circle: R |  | -- | -- | -- | -- | -- |
+|Implement Post Structure | -- |  :red_circle: C |  | :large_blue_circle: R | -- | -- | -- | -- | -- |
 |Implement Comments| -- |  | :large_blue_circle: R | :red_circle: C | :large_blue_circle: R | -- | -- | -- | -- |
-|Implement Post Detail | -- |  | :large_blue_circle: R | :red_circle: C | :large_blue_circle: R | -- | -- | -- | -- |
+|Implement Post Detail | -- |  :red_circle: C | :large_blue_circle: R | :red_circle: C | :large_blue_circle: R | -- | -- | -- | -- |
 |Implement like and bookmark| -- |  | :red_circle: C | :large_blue_circle: R | -- | -- | -- | -- | -- |
 |Implement Follow - Unfollow properties| -- |  | :red_circle: C | :large_blue_circle: R | -- | -- | -- | -- | -- |
 |Implement Profile edit and view| -- |  | :red_circle: C | :large_blue_circle: R | :large_blue_circle: R | -- | -- | -- | -- |
 |**Report**   | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-|Create RAM for Milestone 3  | -- |  | -- |:red_circle: C | -- | -- | -- | -- | :red_circle: C |
-|Executive Summary| -- | -- | -- | -- | -- | -- | -- | -- | :large_blue_circle: R |
+| Create RAM for Milestone 3 | -- |  | -- |:red_circle: C | -- | -- | -- | -- | :red_circle: C |
+| Executive Summary | -- |  :red_circle: C | -- | -- | -- | -- | -- | -- | :large_blue_circle: R |
 | Lessons learned | -- | -- | -- | -- | -- | -- | -- | -- | :red_circle: C |
 | Challenges | -- | -- | -- | -- | -- | :red_circle: C | -- | -- | :red_circle: C |
 | Basic Functionalities Explanation (mobile) | -- | -- | -- | -- | :red_circle: C | -- | -- | -- | -- |
