@@ -120,7 +120,7 @@ Hi, I'm Fatih, currently a 3rd year student in Bogazici University Computer Engi
 
 | Description | Type | Duration | Additional Info |
 |-------------|------|-------|-----------------|
-| Add the requirments about bookmarking | Deliverable | 20 mins | - |
+| Add the requirements about bookmarking | Deliverable | 20 mins | - |
 | Create sequence diagram for bookmarking | Deliverable | 40 mins | - |
 
 </details>
@@ -175,6 +175,6 @@ Hi, I'm Fatih, currently a 3rd year student in Bogazici University Computer Engi
 | Research the Unit Test concept |Research and Documentation | 2 hours | - |
 | Write and Test the Unit Tests for backend | Implementation | 5 hours | - |
 | Fix the bugs I have found or reported by the team  | Implementation | 3 hours | - |
-| Enhancements in the api's | 2 hours | - |
+| Enhancements in the api's | Implementation | 2 hours | - |
 
 </details>
