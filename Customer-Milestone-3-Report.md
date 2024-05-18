@@ -230,7 +230,7 @@ Developed a secure log-in function that authenticates users, ensuring only autho
 Designed and implemented the function to handle the creation of comments on posts. This function processes user input, validates data, and integrates seamlessly with the post functionality to update comments dynamically.
 
 * [post_detail](https://github.com/bounswe/bounswe2024group4/blob/main/backend/nba_app/views.py#L319)   
-Engineered a detailed post retrieval function that returns crucial data required by the frontend. This includes comments (with their id, content, liked_by_user status, likes_count, username, and user profile picture), post details, username, creation date, like count, and user profile picture. This comprehensive approach ensures that the frontend has all necessary information for displaying post details effectively.
+Detailed post retrieval function that returns crucial data required by the frontend. This includes comments (with their id, content, liked_by_user status, likes_count, username, and user profile picture), post details, username, creation date, like count, and user profile picture. This comprehensive approach ensures that the frontend has all necessary information for displaying post details effectively.
 
 
 Also worked on 
