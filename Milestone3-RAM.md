@@ -19,7 +19,7 @@ empty cell -> None
 | Bookmarking  | -- | -- | -- | -- | :red_circle: C | | -- | -- | :red_circle: C |
 | Create User Tests  | -- | -- | -- | -- | :red_circle: C |:red_circle: C | -- | -- | :red_circle: C |
 | Manually Run User Test  | -- | -- | -- | -- |  | | -- | -- | :red_circle: C |
-| Create APK  | -- | -- | -- | -- |  | | -- | -- | :red_circle: C |
+| Create APK  | -- | -- | -- | -- | :red_circle: C | | -- | -- | :red_circle: C |
 |**Frontend Implementation**  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Feed Page | -- | -- | -- | -- | | | -- | -- |  |
 | Search result page | -- | -- | -- | -- | | | -- | -- |  |
