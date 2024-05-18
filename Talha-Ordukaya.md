@@ -42,6 +42,7 @@ Hi, I am Talha, a third-year computer engineering student. I am interested in mo
 | Researching Git | Research | 1 hours | - |
 | Discovering repositories and documenting favorite repo | Research and documentation | 2 hours | - |
 | Creating personal page | Documentation | 30 mins | - |
+<details>
 
 <details>
   <summary>Week 2</summary>
