@@ -305,8 +305,25 @@ One of the primary challenges I faced was creating Swagger schemas for every vie
 ***
 
 ### Talha Ordukaya
-#### Challenges I Encountered
 
+### My most important 3 issues
+* I implemented the post-creation page UI. [issue#192](https://github.com/bounswe/bounswe2024group4/issues/192)
+* I implemented the functionality of bookmarking a post and a page for bookmarked posts. [issue#217](https://github.com/bounswe/bounswe2024group4/issues/217)
+* I implemented the post-creation page with functionalities. [issue#248](https://github.com/bounswe/bounswe2024group4/issues/248)
+### My most important 2 PRs
+* I implemented the post-creation page component for mobile.  [PR#274](https://github.com/bounswe/bounswe2024group4/pull/274)
+* I implemented the bookmarking-post functionality for mobile. [PR#286](https://github.com/bounswe/bounswe2024group4/pull/286)
+### Wiki Personal Page: [Talha Ordukaya](https://github.com/bounswe/bounswe2024group4/wiki/Talha-Ordukaya).
+
+#### Description of Other Significant Work
+* I made designs for mobile application UI in Figma.
+* I implemented create a new post page.
+* I implemented bookmarking functionality and bookmarked posts page.
+* I tried to generate APK.
+* I created user tests for follow/unfollow and bookmark a post.
+
+#### Challenges I Encountered
+The most challenging part of this project was solving bugs in the code that I did not write. It was tough to understand my friend's codes and then change them. Another challenging part was creating the APK. There were lots of package errors and many other errors. Writing code from zero was not that part of this project. Because now we are used to React Native and also to our project.
 
 ***
 
