@@ -8,7 +8,14 @@ Our project is an NBA Forum that users can create post related to the NBA and in
 
 You can find our initial requirements [here](https://github.com/bounswe/bounswe2024group4/wiki/Requirements), below list is made using this page.
 
-1.1.1.1 - Mostly done (not checking whether the email address exist or not)
+1.1.1.1.1 - Mostly done (not checking whether the email address exists or not)
+1.1.1.1.2 - Done
+1.1.1.1.3 - Done
+1.1.1.1.4 - Mostly done (being logged in is enough)
+1.1.1.1.5 - Mostly done (can't change username)
+1.1.1.1.6 - Done
+
+1.1.1.2.1 - 
 
 
 ### List the status of deliverables and URLs
