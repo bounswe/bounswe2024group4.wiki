@@ -11,7 +11,7 @@ From the first milestone deadline until now, we updated requirements for project
 You can find our initial requirements [here](https://github.com/bounswe/bounswe2024group4/wiki/Requirements), below list is made using this page. And [here](https://github.com/bounswe/bounswe2024group4/wiki/Final-Software-Requirement-Specifications) is the link for our final requirements which is completely matching the information below.
 
 <details>
-<summary>1.1.1.1</summary>
+<summary>1.1.1.1 Authentication</summary>
 
 - 1.1.1.1.1 - Mostly done (not checking whether the email address exists or not)
 - 1.1.1.1.2 - Done
@@ -23,7 +23,7 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 </details>
 
 <details>
-<summary>1.1.1.2</summary>
+<summary>1.1.1.2 Account </summary>
 
 - 1.1.1.2.1 - Done with changes (not able to edit username on web and mobile, not able to edit profile picture on mobile, able to see number of followers and followed people on web and mobile, able to see list of these in web)
 - 1.1.1.2.2 - Not done
@@ -34,7 +34,7 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 </details>
 
 <details>
-<summary>1.1.1.3</summary>
+<summary>1.1.1.3 User activities </summary>
 
 - 1.1.1.3.1 - Done
 - 1.1.1.3.2 - Done
@@ -43,7 +43,7 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 </details>
 
 <details>
-<summary>1.1.1.4</summary>
+<summary>1.1.1.4 Member activities </summary>
 
 - 1.1.1.4.1 - Done
 - 1.1.1.4.2 - Mostly done (can't post videos)
@@ -57,14 +57,14 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 </details>
 
 <details>
-<summary>1.1.2.1</summary>
+<summary>1.1.2.1 Guest activities </summary>
 
 - 1.1.2.1.1 - Mostly done (can't view user posts)
 
 </details>
 
 <details>
-<summary>1.2.1</summary>
+<summary>1.2.1 Main page </summary>
 
 - 1.2.1.1 - Done
 - 1.2.1.2 - Not done
@@ -76,7 +76,7 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 </details>
 
 <details>
-<summary>1.2.2</summary>
+<summary>1.2.2 Team pages </summary>
 
 - 1.2.2.1 - Done with extra (also show division)
 - 1.2.2.2 - Done
@@ -84,7 +84,7 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 </details>
 
 <details>
-<summary>1.2.3</summary>
+<summary>1.2.3 Player pages </summary>
 
 - 1.2.3.1 - Done with changes (age replaced by date of birth, jersey number replaced by awards received)
 - 1.2.3.2 - Done
@@ -92,7 +92,7 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 </details>
 
 <details>
-<summary>1.2.4</summary>
+<summary>1.2.4 Search constraints </summary>
 
 - 1.2.4.1 - Done
 - 1.2.4.2 - Not done (returns nothing when there is no match)
@@ -105,7 +105,7 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 </details>
 
 <details>
-<summary>1.2.5</summary>
+<summary>1.2.5 Posts </summary>
 
 - 1.2.5.1 - Mostly done (can't upload videos on web and mobile, can't upload images on mobile)
 - 1.2.5.2 - Partially done (only web has the feature)
@@ -114,7 +114,7 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 </details>
 
 <details>
-<summary>1.2.6</summary>
+<summary>1.2.6 Profile Page </summary>
 
 - 1.2.6.1 - Done
 - 1.2.6.2 - Done
@@ -122,7 +122,7 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 </details>
 
 <details>
-<summary>2.1</summary>
+<summary>2.1 Accessibility & Availability </summary>
 
 - 2.1.1 - Done
 - 2.1.2 - Done
@@ -131,7 +131,7 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 </details>
 
 <details>
-<summary>2.2</summary>
+<summary>2.2 Performance & Reliability </summary>
 
 - 2.2.1 - Not tested
 - 2.2.2 - Mostly done (Wikidata API retrievals may fail)
@@ -140,7 +140,7 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 </details>
 
 <details>
-<summary>2.3</summary>
+<summary>2.3 Privacy </summary>
 
 - 2.3.1 - Not done
 - 2.3.2 - Not done
@@ -149,7 +149,7 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 </details>
 
 <details>
-<summary>2.4</summary>
+<summary>2.4 Security </summary>
 
 - 2.4.1 - 
 - 2.4.2 - 
@@ -158,7 +158,7 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 </details>
 
 <details>
-<summary>2.5</summary>
+<summary>2.5 Scalability </summary>
 
 - 2.5.1 - Not done
 - 2.5.2 - Done
@@ -167,7 +167,7 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 </details>
 
 <details>
-<summary>2.6</summary>
+<summary>2.6 Maintainability </summary>
 
 - 2.6.1 - 
 - 2.6.2 - Done
@@ -176,7 +176,7 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 </details>
 
 <details>
-<summary>2.7</summary>
+<summary>2.7 Compatibility </summary>
 
 - 2.7.1 - Done
 - 2.7.2 - Done
