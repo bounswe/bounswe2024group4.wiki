@@ -220,6 +220,9 @@ You can find our initial requirements [here](https://github.com/bounswe/bounswe2
 ### Basic Functionalities of the Mobile Application
 The basic functionality of the application -mobile part- is explained with the screenshots [here](https://github.com/bounswe/bounswe2024group4/wiki/Basic-Functionalities-%E2%80%90-Scenario-Mobile).
 
+### Basic Functionalities of the Web Application
+
+The basic functionality of the application -web part- is explained with the screenshots [here](https://github.com/bounswe/bounswe2024group4/wiki/Basic-Functionalities-%E2%80%90-Scenario-Web).
 
 ### List the status of deliverables and URLs
 
