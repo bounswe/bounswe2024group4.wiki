@@ -50,6 +50,7 @@ classDiagram
         -- Aggregates posts
     }
 
+    User "1" --> "1" User : follows
     User "1" --> "1" UserProfile : has
     User "1" --> "*" Post : creates
     User "1" --> "*" Comment : writes
