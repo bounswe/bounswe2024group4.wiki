@@ -552,7 +552,7 @@ The most challenging part of this project was solving bugs in the code that I di
 * Mobile add new password [#296](https://github.com/bounswe/bounswe2024group4/pull/296)
 ### Wiki Personal Page: [Nurullah Uçan](https://github.com/bounswe/bounswe2024group4/wiki/Nurullah-U%C3%A7an).
 
-* User tests have been created for search and edit profile functionalities. [Mobile Test Case 002]( https://github.com/bounswe/bounswe2024group4/wiki/Mobile-TC002-%E2%80%90-Search)
+* User tests have been created for search and edit profile functionalities. [Mobile Test Case 003]( https://github.com/bounswe/bounswe2024group4/wiki/Mobile-TC003-%E2%80%90-Search)
 [Mobile Test Case 005]( https://github.com/bounswe/bounswe2024group4/wiki/Mobile-TC005-%E2%80%90-Edit-Profile)
 
 #### Description of Other Significant Work
