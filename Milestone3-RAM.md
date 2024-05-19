@@ -16,7 +16,7 @@ empty cell -> None
 | Bookmarking  | -- | -- | -- | -- | :red_circle: C |:large_blue_circle: R  | -- | -- | :red_circle: C |
 | Create User Tests  | -- | -- | -- | -- | :red_circle: C |:red_circle: C | -- | -- | :red_circle: C |
 | Manually Run User Test  | -- | -- | -- | -- |  | | -- | -- | :red_circle: C |
-| Create APK  | -- | -- | -- | -- | :red_circle: C |:large_blue_circle: R  | -- | -- | :red_circle: C |
+| Create APK  | -- | :large_blue_circle: R | -- | -- | :red_circle: C |:large_blue_circle: R  | -- | -- | :red_circle: C |
 |**Frontend Implementation**  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Feed Page | -- | :large_blue_circle: R | -- | -- | | | -- | -- |  |
 | Search result page | -- | :large_blue_circle: R | -- | -- | | | -- | -- |  |
@@ -45,3 +45,4 @@ empty cell -> None
 | Basic Functionalities Explanation (web)  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Update Use Case Diagrams | -- | -- | -- | -- | -- | -- | -- | :red_circle: C | -- |
 | Update Sequence Diagrams | -- | :red_circle: C | -- | -- | -- | -- | -- | -- | -- |
+| Update Class Diagrams | :red_circle: C | :red_circle: C | -- | -- | -- | -- | -- | -- | -- |
