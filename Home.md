@@ -2,7 +2,7 @@
 
 ## 🏗️ About Project
 
-We will let you know about our project when its determined, now we are setting up our repo :)
+Our project is an NBA Forum that users can create post related to the NBA and interact with others using properties like following, commenting on posts and liking post. Users can also store some posts that they might to want to check out later using the bookmark feature. Also, users can find information about NBA teams and players using the dedicated pages of teams and players. These informations are retrieved using Wikidata.
 
 ## 👥 Group Members
 * [Berat Yılmaz](https://github.com/bounswe/bounswe2024group4/wiki/Berat-Yılmaz)
