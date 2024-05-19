@@ -565,6 +565,42 @@ The most challenging part of this project was solving bugs in the code that I di
 
 ***
 
+### Ceyhun Sonyürek
+
+### My most important 3 issues
+
+* Implement a player page in frontend. [#165](https://github.com/bounswe/bounswe2024group4/issues/165)
+* Implement a search result page in frontend. [#237](https://github.com/bounswe/bounswe2024group4/issues/237)
+* Implement bookmarks page in frontend. [#242](https://github.com/bounswe/bounswe2024group4/issues/242)
+
+### My most important 3 PRs
+
+* Team and player pages for frontend [#164](https://github.com/bounswe/bounswe2024group4/pull/164)
+* Search result page added in frontend [#249](https://github.com/bounswe/bounswe2024group4/pull/249)
+* Bookmarks page added to menu in frontend [#269](https://github.com/bounswe/bounswe2024group4/pull/269)
+
+#### Wiki Personal Page : [Ceyhun Sonyürek](https://github.com/bounswe/bounswe2024group4/wiki/Ceyhun-Sony%C3%BCrek)
+
+### User tests I created for Frontend
+
+* [TC101 - Sign Up](https://github.com/bounswe/bounswe2024group4/wiki/Frontend-TC101-%E2%80%90-Sign-Up)
+* [TC104 ‐ See Other's Profile](https://github.com/bounswe/bounswe2024group4/wiki/Frontend-TC104-%E2%80%90-See-Other's-Profile)
+* [TC105 ‐ Follow-Unfollow](https://github.com/bounswe/bounswe2024group4/wiki/Frontend-TC105-%E2%80%90-Follow-Unfollow)
+* [TC109 ‐ Like Comment](https://github.com/bounswe/bounswe2024group4/wiki/Frontend-TC109-%E2%80%90-Like-Comment)
+* [TC110 - Search](https://github.com/bounswe/bounswe2024group4/wiki/Frontend-TC110-%E2%80%90-Search)
+
+#### Description of Other Significant Work
+
+* Enhanced search results page to display more than one teams, players and users.
+
+* Fixed bugs occured after change of some endpoints to improve response time of team and player pages and search functionality.
+
+#### Challenges I Encountered
+
+Main challenges that I faced were fixing data fetching issues from the backend that caused incorrect information to display and designing a user interface that was both functional and attractive. I resolved the data issues by correcting the retrieval process and improved the UI through iterative design and feedback. Also, sometimes I encountered package and compatibility errors that causes backend be corrupted on my local and slows me down. I dealt these issues but I was unable to sleep on some days.
+
+***
+
 ### Nurullah Uçan   
 
 ### My most important 3 issues
@@ -585,13 +621,6 @@ The most challenging part of this project was solving bugs in the code that I di
 
 #### Challenges I Encountered
 At times, I devoted considerable time to implementing specific functionalities, facing challenges throughout the process. Of particular significance were challenges related to API calls. Sometimes, I managed to resolve them independently, while other times, I sought assistance from my team members. I frequently encountered errors attributed to the emulator, initially attributing them to the code I had written. However, I later realized that other factors were contributing to these errors.
-
-***
-
-### Ceyhun Sonyürek
-
-#### Challenges I Encountered
-
 
 ***
 
@@ -665,6 +694,18 @@ Related to the submission of all the project deliverables for the project of the
 ### Bilge Kaan Güneyli
 
 Related to the submission of all the project deliverables for the project of the CMPE 352 course, during the 2024 Spring semester, reported in this report, I, Bilge Kaan Güneyli, declare that:
+
+- I am a student in the Computer Engineering program at Boğaziçi University and am registered for the CMPE 352 course during the 2024 Spring semester.
+
+- All the material that I am submitting related to my project (including but not limited to the project repository, the final project report, and supplementary documents) have been exclusively prepared by myself.
+
+- I have prepared this material individually without the assistance of anyone else with the exception of permitted peer assistance which I have explicitly disclosed in this report.
+
+***
+
+### Ceyhun Sonyürek
+
+Related to the submission of all the project deliverables for the project of the CMPE 352 course, during the 2024 Spring semester, reported in this report, I, Ceyhun Sonyürek, declare that:
 
 - I am a student in the Computer Engineering program at Boğaziçi University and am registered for the CMPE 352 course during the 2024 Spring semester.
 
