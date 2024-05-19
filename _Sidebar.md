@@ -55,6 +55,7 @@
 
 
 #### Frontend
+* [TC101 - Sign-Up](https://github.com/bounswe/bounswe2024group4/wiki/Frontend-TC101-%E2%80%90-Sign-Up)
 * [TC102 - Log In](https://github.com/bounswe/bounswe2024group4/wiki/Frontend-TC102-%E2%80%90-Log-In)
 * [TC103 ‐ Create Post](https://github.com/bounswe/bounswe2024group4/wiki/Frontend-TC103-%E2%80%90-Create-Post)
 * [TC106 - Like Post](https://github.com/bounswe/bounswe2024group4/wiki/Frontend-TC106-%E2%80%90-Like-Post)
