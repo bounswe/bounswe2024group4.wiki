@@ -559,7 +559,15 @@ At times, I devoted considerable time to implementing specific functionalities, 
 
 * Implement posts in frontend. [#234](https://github.com/bounswe/bounswe2024group4/issues/234)
 * Implement profile editing in frontend. [#240](https://github.com/bounswe/bounswe2024group4/issues/240)
-* Implement post specific page in frontend. [#241](https://github.com/bounswe/bounswe2024group4/issues/241) 
+* Implement post specific page in frontend. [#241](https://github.com/bounswe/bounswe2024group4/issues/241)
+
+### My most important 3 PRs
+
+* Add profile pages [#235](https://github.com/bounswe/bounswe2024group4/pull/235)
+* Add edit profile button to frontend [#265](https://github.com/bounswe/bounswe2024group4/pull/265)
+* Add comments and post specific pages [#289](https://github.com/bounswe/bounswe2024group4/pull/289)
+
+* User tests I created for Frontend 
 
 #### Challenges I Encountered
 
