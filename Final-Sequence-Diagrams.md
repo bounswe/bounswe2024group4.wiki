@@ -21,6 +21,26 @@ sequenceDiagram
 
 ```
 
+## Like or Unlike a Post
+
+```mermaid
+sequenceDiagram
+    actor User
+    User->>+UserInterface: likePost(post_id)
+    UserInterface->>+ Database: likePost(username, post_id)
+    alt Success
+       alt post_id not liked
+           Database-->>UserInterface: <OK, post_likes>
+           UserInterface-->> User: updatePostLikes(post_id, updated_likes)
+       else post_id liked
+           Database-->>UserInterface: <OK, post_unlikes>
+           UserInterface-->> User: updatePostLikes(post_id, updated_likes)
+    else Failure
+        Database-->>UserInterface: <ERR_CODE>
+        UserInterface-->> User: displayErrorMessage(ERR_CODE, errorMessage)
+    end
+```
+
 # Search
 ## Search a Query with Filters
 
