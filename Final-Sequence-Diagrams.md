@@ -29,12 +29,13 @@ sequenceDiagram
     User->>+UserInterface: likeUnlikePost(post_id)
     UserInterface->>+ Database: likeUnlikePost(username, post_id)
     alt Success
-         alt Post is liked
-             Database-->>UserInterface: <OK, post_unlikes>
-             UserInterface-->> User: updatePostLikes(post_id, updated_likes)
+        alt Post is liked
+            Database-->>UserInterface: <OK, post_unlikes>
+            UserInterface-->> User: updatePostLikes(post_id, updated_likes)
         else Post is not liked
-              Database-->>UserInterface: <OK, post_likes>
-             UserInterface-->> User: updatePostLikes(post_id, updated_likes)
+            Database-->>UserInterface: <OK, post_likes>
+            UserInterface-->> User: updatePostLikes(post_id, updated_likes)
+        end
     else Failure
         Database-->>UserInterface: <ERR_CODE>
         UserInterface-->> User: displayErrorMessage(ERR_CODE, errorMessage)
@@ -55,6 +56,7 @@ sequenceDiagram
         else Post is not bookmarked
             Database-->>UserInterface: <OK, post_bookmark>
             UserInterface-->> User: updatePostBookmark(post_id, updated_bookmarks)
+        end
     else Failure
         Database-->>UserInterface: <ERR_CODE>
         UserInterface-->> User: displayErrorMessage(ERR_CODE, errorMessage)
