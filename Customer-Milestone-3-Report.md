@@ -251,6 +251,8 @@ Password: Buse1234*
 ### Lessons learned from the evaluation of tools and Processes used for team management
 #### Expo
 We believed expo would help us a lot at the beginning of the semester because none of us had experience with React Native and it was suggested on their website. It was working fine for us until we needed to generate the APK. At that point we saw that it was actually more difficult and causing some problems. Also, we couldn't do it with one Expo account as it was making us wait for 1.5 hours before building the app because we were using a free account. So we needed to open another account to make build much faster. All in all it was not as good as we hoped it would be.
+#### Swagger
+We learnt that Swagger should be part of the project from the beginning because it makes connecting the backend and frontend easier and also it makes keeping things in order easier. Also, it is very important to make the API understandable and maintainable.
 #### Whatsapp
 Whatsapp was good in the way that everyone in our team uses Whatsapp all the time and gets notified instantly. But the problem is missing the important texts within a group was very easy especially at the night before our demo session. We may use another group or another platform (maybe Discord) for more important messages/announcements.
 
