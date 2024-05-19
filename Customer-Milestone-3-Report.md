@@ -254,7 +254,7 @@ We believed expo would help us a lot at the beginning of the semester because no
 
 ### Challenges encountered and strategies
 * **Configuring Swagger**: Establishing Swagger is crucial for linking the frontend and backend components. We encountered some challenges in this linkage, which we resolved through effective communication among team members and configuring Swagger subsequently.
-* **Synnchronization**: There were lots of changes during the implementation phase. We actually planned the phase in a good way, but there were unplanned details. So whenever something needed to change that was effecting the other teams as well (and it happened a lot) we needed to update each other all the time. We struggled a bit about that.
+* **Synchronization**: There were lots of changes during the implementation phase. We actually planned the phase in a good way, but there were unplanned details. So whenever something needed to change that was effecting the other teams as well (and it happened a lot) we needed to update each other all the time. We struggled a bit about that.
 
 ## Contributions by Team Members
 ### Zeynep Buse Aydın
