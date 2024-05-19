@@ -567,7 +567,10 @@ At times, I devoted considerable time to implementing specific functionalities, 
 * Add edit profile button to frontend [#265](https://github.com/bounswe/bounswe2024group4/pull/265)
 * Add comments and post specific pages [#289](https://github.com/bounswe/bounswe2024group4/pull/289)
 
-* User tests I created for Frontend 
+### User tests I created for Frontend
+
+* [TC106 - Like Post](https://github.com/bounswe/bounswe2024group4/wiki/Frontend-TC106-%E2%80%90-Like-Post)
+* [TC107 - Comment](https://github.com/bounswe/bounswe2024group4/wiki/Frontend-TC107-%E2%80%90-Comment)
 
 #### Challenges I Encountered
 
