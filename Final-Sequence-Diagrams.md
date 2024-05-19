@@ -143,7 +143,7 @@ sequenceDiagram
 
 sequenceDiagram
     actor User
-    User->+Search: search(query, filters)
+    User->>+Search: search(query, filters)
     Search->>Wikidata API: search(query)
     Search->>Database: search(query)
     alt Success
@@ -211,3 +211,20 @@ sequenceDiagram
         UserInterface-->> User: displayErrorMessage(ERR_CODE, errorMessage)
     end
 ```
+
+# Account
+## View Own Profile
+```mermaid
+    sequenceDiagram
+    actor U as User
+    
+    U->>+Profile: getProfile(userID)
+    Profile->>Database: getUsername(userID)
+    Database-->> Profile: username
+    Profile->>Database: getEmailAddress(userID)
+    Database-->> Profile: emailAddress
+    Profile->>Database: getProfilePicture(userID)
+    Database-->> Profile: profilePicture
+    Profile->>Database: getBio(userID)
+    Database-->> Profile: bio
+    Profile-->>U: displayProfile(profileInformation)
