@@ -552,7 +552,13 @@ At times, I devoted considerable time to implementing specific functionalities, 
 
 ***
 
-### Berat Yılmaz 
+### Berat Yılmaz
+
+### My most important 3 issues
+
+* Implement posts in frontend. [#234](https://github.com/bounswe/bounswe2024group4/issues/234)
+* Implement profile editing in frontend. [#240](https://github.com/bounswe/bounswe2024group4/issues/240)
+* Implement post specific page in frontend. [#241](https://github.com/bounswe/bounswe2024group4/issues/241) 
 
 #### Challenges I Encountered
 
