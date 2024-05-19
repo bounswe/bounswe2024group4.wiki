@@ -592,7 +592,15 @@ At times, I devoted considerable time to implementing specific functionalities, 
 * [TC106 - Like Post](https://github.com/bounswe/bounswe2024group4/wiki/Frontend-TC106-%E2%80%90-Like-Post)
 * [TC107 - Comment](https://github.com/bounswe/bounswe2024group4/wiki/Frontend-TC107-%E2%80%90-Comment)
 
+#### Description of Other Significant Work
+
+* Deployed the app multiple times to DigitalOcean, one for testing the image uploads and one for the final deployment, with the help of Bilge Kaan Güneyli.
+
+* Implemented the post component which is utilized in feed, profile, bookmarks and the search results page. Implemented the profile page, and the post specific page where users can comment on posts.
+
 #### Challenges I Encountered
+
+Most significant challenge was designing and styling the UI as in this milestone's work I was already accustomed to workings of React, and as the designs of the pages in this milestone were more complicated with more UI items this part was harder. In the previous milestone I already set up the foundations for page routing and got experience with making API calls to the backend, so creating the connections with the backend for the pages I implemented was not that hard as it was in the previous milestone, but in this milestone the backend had much more endpoints that changed more frequently as they were more complicated and required an iterative development process, so I had to adapt to the changes in endpoints in the frontend code, which was another challenge of itself.
 
 ## Honor Code Statements
 
