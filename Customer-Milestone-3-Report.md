@@ -451,7 +451,6 @@ Method: Retrieves posts from users that the current user is following and their 
 #### Description of Other Significant Work
 
 - I also worked on fixing the bugs that arose during development and testing.
-- I looked into the NBA, focusing on the current teams, players, and matches. 
 
 #### Challenges I Encountered
 
