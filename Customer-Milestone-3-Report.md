@@ -481,7 +481,7 @@ Helper:
 - profile_view_edit_auth
 
 #### Description of Other Significant Work
-I made a deploy test with [Berat Yılmaz](https://github.com/bounswe/bounswe2024group4/wiki/Berat-Yılmaz) to make sure that when the project is deployed we would be able to receive and display images in the program. I also helped [Berat Yılmaz](https://github.com/bounswe/bounswe2024group4/wiki/Berat-Yılmaz) for the final deployment.
+I made a deploy test with [Berat](https://github.com/bounswe/bounswe2024group4/wiki/Berat-Yılmaz) to make sure that when the project is deployed we would be able to receive and display images in the program. I also helped [Berat](https://github.com/bounswe/bounswe2024group4/wiki/Berat-Yılmaz) for the final deployment. In addition, I helped [Buse]() while generating the APK.
 
 #### Challenges I Encountered
 Biggest challenge I encountered was making sure that search results and team/player pages were working fast. Since we were retrieving so much information we had to send too many requests and that was making the work slow. So, I tried creating big queries to lower the number of Wikidata call but that made the program way slower than before. Therefore, I returned back to the previous approach. 
