@@ -31,6 +31,41 @@ He views Shai Gilgeous-Alexander's player page.
 
 <img width="1440" alt="Screen Shot 2024-05-19 at 04 22 34" src="https://github.com/bounswe/bounswe2024group4/assets/70844497/f2c1ca7c-6d7a-4c96-905a-d5cc5b009ec1">
 
+He is so impressed from SGA's play, he wants to update his profile picture with a picture of him, so he navigates to his profile page through the menu button on the navigation bar.
+
+<img width="1440" alt="Screen Shot 2024-05-19 at 04 41 28" src="https://github.com/bounswe/bounswe2024group4/assets/70844497/514a106c-9ebe-40ef-b8d9-fbe31aaf5b89">
+
+<img width="1440" alt="Screen Shot 2024-05-19 at 04 41 40" src="https://github.com/bounswe/bounswe2024group4/assets/70844497/c2e54ba4-f356-452c-9ffc-0c76b2cc4b9a">
+
+He realizes he gained some followers since he last checked, so he presses on his follower count to see who followed him.
+
+<img width="1440" alt="Screen Shot 2024-05-19 at 04 41 55" src="https://github.com/bounswe/bounswe2024group4/assets/70844497/6d786ec2-8eff-403e-999c-ee339cc8a9b2">
+
+He then presses `Edit Profile` to edit his profile. He uploads a picture of SGA and changes his bio.
+
+<img width="1440" alt="Screen Shot 2024-05-19 at 04 48 42" src="https://github.com/bounswe/bounswe2024group4/assets/70844497/6bfb61ac-973d-4046-831a-d0c86eb6c15c">
+
+<img width="1440" alt="Screen Shot 2024-05-19 at 04 48 55" src="https://github.com/bounswe/bounswe2024group4/assets/70844497/2a997dce-bed0-4b57-9cb7-066be4cce63e">
+
+Then he scrolls a bit in the posts section in his profile to check how his latest post is doing.
+<img width="1440" alt="Screen Shot 2024-05-19 at 04 49 13" src="https://github.com/bounswe/bounswe2024group4/assets/70844497/21ebc9cd-9007-4437-a565-644def9f7341">
+
+He realizes 2 people liked his post so he clicks on the like count to see who liked the post.
+
+<img width="1440" alt="Screen Shot 2024-05-19 at 04 52 07" src="https://github.com/bounswe/bounswe2024group4/assets/70844497/94baa0cd-7380-4dba-9067-7e07c60a1651">
+
+He then presses on the comment icon to see the comments made on his post and he is redirected to the post specific page.
+
+<img width="1440" alt="Screen Shot 2024-05-19 at 04 52 30" src="https://github.com/bounswe/bounswe2024group4/assets/70844497/798140fb-5416-4aa9-af00-4789205cd19c">
+
+He agrees with the comment of `kaan4` so he likes the comment.
+
+<img width="1440" alt="Screen Shot 2024-05-19 at 04 52 33" src="https://github.com/bounswe/bounswe2024group4/assets/70844497/e2323d42-96d2-4e2f-ab90-d3a252b72a8e">
+
+
+
+
+
 
 
 
