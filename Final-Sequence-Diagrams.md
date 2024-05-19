@@ -21,25 +21,70 @@ sequenceDiagram
 
 ```
 
-## Like or Unlike a Post
+## Like a Post
 
 ```mermaid
 sequenceDiagram
     actor User
     User->>+UserInterface: likePost(post_id)
-    UserInterface->>+ Database: likePost(username, post_id)
+    UserInterface->>+ Database: likePost(user_id, post_id)
     alt Success
-        alt post_id not liked
-            Database-->>UserInterface: <OK, post_likes>
-        else post_id liked
-            Database-->>UserInterface: <OK, post_unlikes>
-        end
-        UserInterface-->> User: updatePostLikes(post_id, updated_likes)
+       Database-->>UserInterface: <OK, post_likes>
+       UserInterface-->> User: updatePostLikes(post_id, updated_likes)     
     else Failure
         Database-->>UserInterface: <ERR_CODE>
         UserInterface-->> User: displayErrorMessage(ERR_CODE, errorMessage)
     end
 ```
+
+## Remove Like from a Post
+
+```mermaid
+sequenceDiagram
+    actor User
+    User->>+UserInterface: removeLikePost(post_id)
+    UserInterface->>+ Database: likePost(username, post_id)
+    alt Success
+       Database-->>UserInterface: <OK, post_likes>
+       UserInterface-->> User: updatePostLikes(post_id, updated_likes)     
+    else Failure
+        Database-->>UserInterface: <ERR_CODE>
+        UserInterface-->> User: displayErrorMessage(ERR_CODE, errorMessage)
+    end
+```
+
+## Bookmark a Post
+
+```mermaid
+sequenceDiagram
+    actor User
+    User->>+UserInterface: BookmarkPost(post_id)
+    UserInterface->>+ Database: bookmarkPost(user_id, post_id)
+    alt Success
+       Database-->>UserInterface: <OK, post_bookmarked>
+       UserInterface-->> User: Post bookmarked successfully.  
+    else Failure
+        Database-->>UserInterface: <ERR_CODE>
+        UserInterface-->> User: displayErrorMessage(ERR_CODE, errorMessage)
+    end
+```
+
+## Remove Bookmark from a Post
+
+```mermaid
+sequenceDiagram
+    actor User
+    User->>+UserInterface: RemoveBookmarkPost(post_id)
+    UserInterface->>+ Database: removeBookmarkPost(user_id, post_id)
+    alt Success
+       Database-->>UserInterface: <OK, post_bookmark_deleted>
+       UserInterface-->> User: Post unbookmarked successfully.  
+    else Failure
+        Database-->>UserInterface: <ERR_CODE>
+        UserInterface-->> User: displayErrorMessage(ERR_CODE, errorMessage)
+    end
+```
+
 
 # Search
 ## Search a Query with Filters
@@ -72,6 +117,23 @@ sequenceDiagram
     else
         Wikidata API-->>Search: <ERR_CODE, results>
         Search-->>User: ERR_CODE
+    end
+```
+
+## View a Post (with its Comments)
+
+```mermaid
+sequenceDiagram
+    actor User
+    User->>+UserInterface: viewPost(post_id)
+    UserInterface->>+ Database: viewPost(post_id)
+    alt Success
+       Database-->>UserInterface: <OK, post, comments>
+       UserInterface-->> User: displayPost(post)
+       UserInterface-->> User: displayComments(comments)     
+    else Failure
+        Database-->>UserInterface: <ERR_CODE>
+        UserInterface-->> User: displayErrorMessage(ERR_CODE, errorMessage)
     end
 ```
 
