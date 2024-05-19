@@ -179,12 +179,11 @@ I am a third-year computer engineering student at Bogazici University. Throughou
 | Description | Type | Estimation |Duration | Additional Info |
 |-------------|------|-------|-----------------|- |
 |Attend weekly meeting | Meeting  | 1 hour  | 1.5 hours | |
-| Implement profile page  | Feature Request  |   |  | [#193
-](https://github.com/bounswe/bounswe2024group4/issues/193) |
-| Implement Edit Profile Page | Feature Request    |   |  |[#272](https://github.com/bounswe/bounswe2024group4/issues/272) |
-|Implement Others Profile Page  | Feature Request    |   |  |[#273](https://github.com/bounswe/bounswe2024group4/issues/273) |
-| Implement search results page | Feature Request   |   |  |[#223](https://github.com/bounswe/bounswe2024group4/issues/223) |
-| Mobile add new password | Feature Request   |   |  |[#312](https://github.com/bounswe/bounswe2024group4/issues/312) |
+| Implement profile page  | Feature Request  | 1 day  | 1 day  | [#193](https://github.com/bounswe/bounswe2024group4/issues/193) |
+| Implement Edit Profile Page | Feature Request    | 1 day  | 1 day |[#272](https://github.com/bounswe/bounswe2024group4/issues/272) |
+|Implement Others Profile Page  | Feature Request    | 1 day  | 1 day |[#273](https://github.com/bounswe/bounswe2024group4/issues/273) |
+| Implement search results page | Feature Request   | 3 hours  | 4 hours  |[#223](https://github.com/bounswe/bounswe2024group4/issues/223) |
+| Mobile add new password | Feature Request   | 30 minutes   | 1 hour  |[#312](https://github.com/bounswe/bounswe2024group4/issues/312) |
 |Fill out the personal part on milestone 3 report  | Deliverable  | 30 minutes  | 45 minutes  |[Customer Milestone 3 Report](https://github.com/bounswe/bounswe2024group4/wiki/Customer-Milestone-3-Report#nurullah-u%C3%A7an) |
 | Create a user test on search | Deliverable   | 30 minutes   |30 minutes  | [Mobile TC003 ‐ Search](https://github.com/bounswe/bounswe2024group4/wiki/Mobile-TC003-%E2%80%90-Search) |
 | Create a user test on edit profile | Deliverable  | 30 minutes   |30 minutes  |  [Mobile TC005 ‐ Edit Profile](https://github.com/bounswe/bounswe2024group4/wiki/Mobile-TC005-%E2%80%90-Edit-Profile) |
