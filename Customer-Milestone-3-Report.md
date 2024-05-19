@@ -231,8 +231,7 @@ The basic functionality of the application -mobile part- is explained with the s
 | APK file for Mobile Application | Delivered on time | 17 May 2024 at 22:00 | Assets part of [Release Tag 2](https://github.com/bounswe/bounswe2024group4/releases/tag/Group4-Practice-App-Release-v0.2) |
 | Documented API | Delivered on time | 19 May 2024 at 12:00 | [http://64.226.89.39:8000/swagger/](http://64.226.89.39:8000/swagger/) |
 | Final SRS | Delivered on time | 19 May 2024 at 12:00 | [Final SRS](https://github.com/bounswe/bounswe2024group4/wiki/Final-Software-Requirement-Specifications) |
-| Final Design Diagrams | Delivered on time | 19 May 2024 at 12:00 | [Final UC Diag.](https://github.com/bounswe/bounswe2024group4/wiki/Final-Use-Case-Diagrams) [Final Seq. Diag.](https://github.com/bounswe/bounswe2024group4/wiki/Final-Sequence-Diagrams)
-[Final Class Diag.](https://github.com/bounswe/bounswe2024group4/wiki/Final-Class-Diagram) |
+| Final Design Diagrams | Delivered on time | 19 May 2024 at 12:00 | ---- |
 | Project Plan | Delivered on time | 19 May 2024 at 12:00 | [Github Roadmap](https://github.com/orgs/bounswe/projects/47/views/4) |
 | RAM | Delivered on time | 19 May 2024 at 12:00 | [RAM](https://github.com/bounswe/bounswe2024group4/wiki/Milestone3-RAM) |
 | Meeting Notes | Delivered on time | 19 May 2024 at 12:00 | [Meeting Notes 11](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-11-Notes-%E2%80%90-08.05.2024) [Meeting Notes 12](https://github.com/bounswe/bounswe2024group4/wiki/Meeting-12-Notes-%E2%80%90-13.05.2024) |
