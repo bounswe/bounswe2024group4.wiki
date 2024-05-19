@@ -143,7 +143,7 @@ sequenceDiagram
 
 sequenceDiagram
     actor User
-    User->>+Search: search(query, filters)
+    User->+Search: search(query, filters)
     Search->>Wikidata API: search(query)
     Search->>Database: search(query)
     alt Success
@@ -167,5 +167,47 @@ sequenceDiagram
     else
         Wikidata API-->>Search: <ERR_CODE, results>
         Search-->>User: ERR_CODE
+    end
+```
+
+# User Interactions
+## View Profiles
+
+```mermaid
+sequenceDiagram
+    actor U as User
+    U->>+UserInterface: getOtherProfile(username)
+    UserInterface->>Database: getUsername(username)
+    Database-->> UserInterface: username
+    UserInterface->>Database: getProfilePicture(username)
+    Database-->> UserInterface: profilePicture
+    UserInterface->>Database: getBio(userID)
+    Database-->> UserInterface: bio
+    UserInterface->>Database: getFollowerCount(username)
+    Database-->> UserInterface: followerCount
+    UserInterface-->>U: displayOtherProfile(profileInformation)
+    alt allowed to view
+        UserInterface->>Database: getPosts(username)
+        Database-->> UserInterface: <OK, posts>
+        UserInterface-->>U: displayPosts(posts)
+    else not allowed
+        Database-->> UserInterface: <ERR_CODE>
+        UserInterface-->>U: <ERR_CODE, disallowanceMessage>
+    end
+```
+
+## Follow Other Users
+
+```mermaid
+sequenceDiagram
+    actor User
+    User->>+UserInterface: followUser(username)
+    UserInterface->>+ Database: followUser(username)
+    alt Success
+       Database-->>UserInterface: <OK, follower_count>
+       UserInterface-->> User: updateFollowers(username, updated_follower_count)
+    else Failure
+        Database-->>UserInterface: <ERR_CODE>
+        UserInterface-->> User: displayErrorMessage(ERR_CODE, errorMessage)
     end
 ```
