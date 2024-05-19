@@ -43,3 +43,5 @@ empty cell -> None
 | Challenges | -- | -- | -- | -- | :red_circle: C | :red_circle: C | -- | -- | :red_circle: C |
 | Basic Functionalities Explanation (mobile) | -- | -- | -- | -- | :red_circle: C | -- | -- | -- | -- |
 | Basic Functionalities Explanation (web)  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Update Use Case Diagrams | -- | -- | -- | -- | -- | -- | -- | :red_circle: C | -- |
+| Update Sequence Diagrams | -- | :red_circle: C | -- | -- | -- | -- | -- | -- | -- |
