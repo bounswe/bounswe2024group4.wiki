@@ -239,6 +239,15 @@ The basic functionality of the application -mobile part- is explained with the s
 * Information regarding this can be found in the [README](https://github.com/bounswe/bounswe2024group4/blob/main/README.md)
 
 ### Information Needed to Test the Application
+- The mobile application does not function when the device is connected to eduroam.
+- If you want to test the application with already existing users you can use the following username, passwords:
+ - Username: berat_y <br>
+Password: Abcde*123
+ - Username: kaan4  <br>
+Password: Abcde1234* 
+- Username: Buse <br>
+Password: Buse1234*
+
 ### Lessons learned from the evaluation of tools and Processes used for team management
 
 ### Challenges encountered and strategies
@@ -270,6 +279,7 @@ I implemented the log_out endpoint that receives a get request, logs out the cur
 * [Mobile Test Case 002](https://github.com/bounswe/bounswe2024group4/wiki/Mobile-TC002%E2%80%90--Log-In)
 * [Mobile Test Case 006](https://github.com/bounswe/bounswe2024group4/wiki/Mobile-TC006-%E2%80%90-Like-Post)
 * [Mobile Test Case 008](https://github.com/bounswe/bounswe2024group4/wiki/Mobile-TC008-%E2%80%90-Comment)
+* [Mobile Test Case 009](https://github.com/bounswe/bounswe2024group4/wiki/Mobile-TC009-%E2%80%90-Create-Post)
 
 #### Description of Other Significant Work
 * I prepared the set up for mobile using react native and expo. 
