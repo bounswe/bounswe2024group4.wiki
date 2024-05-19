@@ -21,32 +21,20 @@ sequenceDiagram
 
 ```
 
-## Like a Post
+## Like or Unlike a Post
 
 ```mermaid
 sequenceDiagram
     actor User
-    User->>+UserInterface: likePost(post_id)
-    UserInterface->>+ Database: likePost(user_id, post_id)
+    User->>+UserInterface: likeUnlikePost(post_id)
+    UserInterface->>+ Database: likeUnlikePost(username, post_id)
     alt Success
-       Database-->>UserInterface: <OK, post_likes>
-       UserInterface-->> User: updatePostLikes(post_id, updated_likes)     
-    else Failure
-        Database-->>UserInterface: <ERR_CODE>
-        UserInterface-->> User: displayErrorMessage(ERR_CODE, errorMessage)
-    end
-```
-
-## Remove Like from a Post
-
-```mermaid
-sequenceDiagram
-    actor User
-    User->>+UserInterface: removeLikePost(post_id)
-    UserInterface->>+ Database: likePost(username, post_id)
-    alt Success
-       Database-->>UserInterface: <OK, post_likes>
-       UserInterface-->> User: updatePostLikes(post_id, updated_likes)     
+         alt Post is liked
+             Database-->>UserInterface: <OK, post_unlikes>
+             UserInterface-->> User: updatePostLikes(post_id, updated_likes)
+        else Post is not liked
+              Database-->>UserInterface: <OK, post_likes>
+             UserInterface-->> User: updatePostLikes(post_id, updated_likes)
     else Failure
         Database-->>UserInterface: <ERR_CODE>
         UserInterface-->> User: displayErrorMessage(ERR_CODE, errorMessage)
@@ -58,11 +46,15 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
     actor User
-    User->>+UserInterface: BookmarkPost(post_id)
-    UserInterface->>+ Database: bookmarkPost(user_id, post_id)
+    User->>+UserInterface: bookmarkUnbookmarkPost(post_id)
+    UserInterface->>+ Database: bookmarkUnbookmarkPost(username, post_id)
     alt Success
-       Database-->>UserInterface: <OK, post_bookmarked>
-       UserInterface-->> User: Post bookmarked successfully.  
+         alt Post is bookmarked
+            Database-->>UserInterface: <OK, post_unbookmark>
+            UserInterface-->> User: updatePostBookmarks(post_id, updated_bookmarks)
+        else Post is not bookmarked
+            Database-->>UserInterface: <OK, post_bookmark>
+            UserInterface-->> User: updatePostBookmark(post_id, updated_bookmarks)
     else Failure
         Database-->>UserInterface: <ERR_CODE>
         UserInterface-->> User: displayErrorMessage(ERR_CODE, errorMessage)
