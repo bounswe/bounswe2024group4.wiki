@@ -269,6 +269,7 @@ I implemented the log_out endpoint that receives a get request, logs out the cur
 * [Mobile Test Case 001](https://github.com/bounswe/bounswe2024group4/wiki/Mobile-TC001-%E2%80%90-Sign-Up)
 * [Mobile Test Case 002](https://github.com/bounswe/bounswe2024group4/wiki/Mobile-TC002%E2%80%90--Log-In)
 * [Mobile Test Case 006](https://github.com/bounswe/bounswe2024group4/wiki/Mobile-TC006-%E2%80%90-Like-Post)
+* [Mobile Test Case 008](https://github.com/bounswe/bounswe2024group4/wiki/Mobile-TC008-%E2%80%90-Comment)
 
 #### Description of Other Significant Work
 * I prepared the set up for mobile using react native and expo. 
