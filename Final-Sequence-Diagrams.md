@@ -137,10 +137,9 @@ sequenceDiagram
 ```
 
 # Search
-## Search a Query with Filters
+## Search a Query
 
 ```mermaid
-
 sequenceDiagram
     actor User
     User->>+Search: search(query, filters)
@@ -148,8 +147,8 @@ sequenceDiagram
     Search->>Database: search(query)
     alt Success
         Database-->>Search: <OK, results>
-        alt results.tag is entry
-            Search-->>User : entry
+        alt results.tag is post
+            Search-->>User : post
         else results.tag is username
             Search-->>User : username
         end
@@ -160,9 +159,17 @@ sequenceDiagram
     alt Success
         Wikidata API-->>Search: <OK, results>
         alt results.tag is team
-            Search-->>User : team page
+            Search-->>User : team.id
+            Search-->>User : team.logo
+            Search-->>User : team.name
+            Search-->>User : team.coach
+            Search-->>User : team.conference
         else results.tag is player
-            Search-->>User : player page
+            Search-->>User : player.id
+            Search-->>User : player.name
+            Search-->>User : player.picture
+            Search-->>User : player.height
+            Search-->>User : player.dateOfBirth
         end
     else
         Wikidata API-->>Search: <ERR_CODE, results>
