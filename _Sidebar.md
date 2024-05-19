@@ -65,6 +65,7 @@
 * [TC106 - Like Post](https://github.com/bounswe/bounswe2024group4/wiki/Frontend-TC106-%E2%80%90-Like-Post)
 * [TC107- Comment](https://github.com/bounswe/bounswe2024group4/wiki/Frontend-TC107-%E2%80%90-Comment)
 * [TC108 ‐ Bookmark Unbookmark a Post](https://github.com/bounswe/bounswe2024group4/wiki/Frontend-TC108-%E2%80%90-Bookmark---Unbookmark-a-Post)
+* [TC109 - Like Comment](https://github.com/bounswe/bounswe2024group4/wiki/Frontend-TC109-%E2%80%90-Like-Comment)
 * [TC110 ‐ Search](https://github.com/bounswe/bounswe2024group4/wiki/Frontend-TC110-%E2%80%90-Search)
 * [TC111 ‐ Edit Profile](https://github.com/bounswe/bounswe2024group4/wiki/Frontend-TC111-%E2%80%90-Edit-Profile)
 
