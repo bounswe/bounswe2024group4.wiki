@@ -282,8 +282,25 @@ In this milestone I encountered lots of package and compatibility issues. I solv
 
 
 ### Ahmet Batuhan Canlı
+#### My important issues 
+- [Create Create a post page and hyperlinks](https://github.com/bounswe/bounswe2024group4/issues/255)
+- [Create Feed Page](https://github.com/bounswe/bounswe2024group4/issues/288)
+#### Pull requests
+- [Feed implementation and bugfix for hyperlinks](https://github.com/bounswe/bounswe2024group4/pull/291)
+- [Create a Post page implementation with hyperlink and edit post component to show hyperlinks correctly](https://github.com/bounswe/bounswe2024group4/pull/256)
+
+#### User Tests I Created
+* [TC102 - Log In](https://github.com/bounswe/bounswe2024group4/wiki/Frontend-TC102-%E2%80%90-Log-In)
+* [TC103 ‐ Create Post](https://github.com/bounswe/bounswe2024group4/wiki/Frontend-TC103-%E2%80%90-Create-Post)
+* [TC108 ‐ Bookmark Unbookmark a Post](https://github.com/bounswe/bounswe2024group4/wiki/Frontend-TC108-%E2%80%90-Bookmark---Unbookmark-a-Post)
+* [TC111 ‐ Edit Profile](https://github.com/bounswe/bounswe2024group4/wiki/Frontend-TC111-%E2%80%90-Edit-Profile)
 
 #### Challenges I Encountered
+My biggest challenge was implementing the hyperlinks.I put so much effort to make them properly.Also 1 day before the demo our search endpoint 
+changed so there was a bug in hyperlinks.I managed to solve it but it was challenging.
+
+#### Personal Page 
+* [Ahmet Batuhan Canlı](https://github.com/bounswe/bounswe2024group4/wiki/Ahmet-Batuhan-Canlı)
 
 ***
 
