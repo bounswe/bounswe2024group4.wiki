@@ -237,7 +237,7 @@ sequenceDiagram
 
 ## Edit Profile
 ```mermaid
-        sequenceDiagram
+    sequenceDiagram
     actor U as User
 
     U->>+Profile: changeEmailAddress(userID, newEmailAddress)
