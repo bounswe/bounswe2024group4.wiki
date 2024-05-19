@@ -18,14 +18,14 @@ empty cell -> None
 | Manually Run User Test  | -- | -- | -- | -- |  | | -- | -- | :red_circle: C |
 | Create APK  | -- | :large_blue_circle: R | -- | -- | :red_circle: C |:large_blue_circle: R  | -- | -- | :red_circle: C |
 |**Frontend Implementation**  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Feed Page | :large_blue_circle: R | :large_blue_circle: R | -- | -- | | | :large_blue_circle: R | -- |  |
-| Search result page | :large_blue_circle: R | :large_blue_circle: R | -- | -- | | | :red_circle: C | -- |  |
-| Profile editing functionality | :red_circle: C | :large_blue_circle: R | -- | -- | | | :large_blue_circle: R | -- |  |
-| Post Features (comment, like, bookmark, liking comment) | :red_circle: C | -- | -- | -- | -- | -- | :large_blue_circle: R | -- | -- |
-| Post specific page | :red_circle: C | :large_blue_circle: R | -- | -- | | | :large_blue_circle: R | -- |  |
-| Bookmarks page | :large_blue_circle: R | :large_blue_circle: R | -- | -- | | | :red_circle: C | -- |  |
-| Post creation implementation | :large_blue_circle: R | :large_blue_circle: R | -- | -- | | | :large_blue_circle: R | -- |  |
-| Profile Page | :red_circle: C | :large_blue_circle: R | -- | -- | | | :large_blue_circle: R | -- |  |
+| Feed Page | :large_blue_circle: R | :large_blue_circle: R | -- | -- | | | :large_blue_circle: R | :red_circle: C |  |
+| Search result page | :large_blue_circle: R | :large_blue_circle: R | -- | -- | | | :red_circle: C | :large_blue_circle: R |  |
+| Profile editing functionality | :red_circle: C | :large_blue_circle: R | -- | -- | | | :large_blue_circle: R | :large_blue_circle: R |  |
+| Post Features (comment, like, bookmark, liking comment) | :red_circle: C | -- | -- | -- | -- | -- | :large_blue_circle: R | :large_blue_circle: R | -- |
+| Post specific page | :red_circle: C | :large_blue_circle: R | -- | -- | | | :large_blue_circle: R | :red_circle: C |  |
+| Bookmarks page | :large_blue_circle: R | :large_blue_circle: R | -- | -- | | | :red_circle: C | :large_blue_circle: R |  |
+| Post creation implementation | :large_blue_circle: R | :large_blue_circle: R | -- | -- | | | :large_blue_circle: R | :red_circle: C |  |
+| Profile Page | :red_circle: C | :large_blue_circle: R | -- | -- | | | :large_blue_circle: R | :large_blue_circle: R |  |
 | **Backend Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |Write Unit Tests | -- | -- | :red_circle: C | -- | -- | -- | -- | -- | -- |
 |Adding Swagger API | -- |  :red_circle: C | :large_blue_circle: R |:red_circle: C  | -- | -- | -- | -- | -- |
