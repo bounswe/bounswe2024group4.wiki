@@ -183,8 +183,9 @@ Hi, I'm Kaan, a third year computer engineering student. My main interest is on 
 | Trying to find the fastest option for team and player pages | Implementation | 2 hours | - |
 | Enhance search to give semantic information about players | Implementation | 1 hour | - |  
 | Enhance search to return multiple teams and players | Implementation | 15 mins | - |
-| Fix the bugs I have found or reported by the team  | Implementation | 3 hours | - |
+| Fix the bugs I have found or reported by the team  | Implementation | 5 hours | - |
 | Create some of the swagger annotations | Documentation | 1 hour | - |
-| Small enhancements in the api's (ex. displaying profile picture on certain pages) | 2 hours | - |
+| Small enhancements in the api's (ex. displaying profile picture on certain pages) | Implementation | 3 hours | - |
+| Creating the summary of the project and final SRS | Documentation | 2.30 hours | - |
 
 </details>
