@@ -50,6 +50,7 @@
 * [TC006 - Like Post](https://github.com/bounswe/bounswe2024group4/wiki/Mobile-TC006-%E2%80%90-Like-Post)
 * [TC007 - Follow-Unfollow](https://github.com/bounswe/bounswe2024group4/wiki/Mobile-TC007-%E2%80%90-Follow-Unfollow)
 * [TC008 - Comment](https://github.com/bounswe/bounswe2024group4/wiki/Mobile-TC008-%E2%80%90-Comment)
+* [TC009 - Create a Post](https://github.com/bounswe/bounswe2024group4/wiki/Mobile-TC009-%E2%80%90-Create-Post)
 
 
 #### Frontend
