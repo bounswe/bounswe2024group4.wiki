@@ -129,7 +129,7 @@ Hi, I am Ceyhun, a third year Computer Engineering student at Bogazici Universit
 
 </details>
 
-details>
+<details>
   <summary>Week 11</summary>
 
 | Description | Type | Duration | Additional Info |
