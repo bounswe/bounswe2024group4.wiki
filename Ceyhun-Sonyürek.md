@@ -168,6 +168,7 @@ Hi, I am Ceyhun, a third year Computer Engineering student at Bogazici Universit
 | Implement search results page | Implementation | 1 day | - |
 | Implement bookmarks page | Implementation | 5 hours | - |
 | Fixed bugs occured on search results page and team/player pages | Implementation | 2 hours | - |
+| Created 5 user tests | Deliverable | 2 hours | - |
 
 </details>
 
