@@ -187,5 +187,6 @@ Hi, I'm Kaan, a third year computer engineering student. My main interest is on 
 | Create some of the swagger annotations | Documentation | 1 hour | - |
 | Small enhancements in the api's (ex. displaying profile picture on certain pages) | Implementation | 3 hours | - |
 | Creating the summary of the project and final SRS | Documentation | 2.30 hours | - |
+| Update sequence diagrams | Deliverable | 1 hour |
 
 </details>
