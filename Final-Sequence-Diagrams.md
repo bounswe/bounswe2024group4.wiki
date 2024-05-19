@@ -297,3 +297,42 @@ sequenceDiagram
        Profile-->>U: <ERR_CODE, invalidMessage>
     end
 ```
+
+# Wikidata API
+## View Team Information From Wikidata
+
+```mermaid
+sequenceDiagram
+    actor User
+    User->>+ UserInterface: viewTeamPage(team_name)
+    UserInterface->>+ SearchComponent: searchTeam(team_id)
+    SearchComponent->>+ Wikidata API: requestTeam(query)
+    alt Success
+       Wikidata API-->> SearchComponent: <OK, response>
+       SearchComponent-->> UserInterface: <OK, data>
+       UserInterface-->> User: displayTeamPage(team_data)
+    else Failure
+        Wikidata API-->> SearchComponent: <ERR_CODE, None>
+        SearchComponent-->> UserInterface: <ERR_CODE>
+        UserInterface-->> User: displayErrorMessage(ERR_CODE, errorMessage)
+    end
+```
+
+## View Player Information From Wikidata
+
+```mermaid
+sequenceDiagram
+    actor User
+    User->>+ UserInterface: viewPlayerPage(player_name)
+    UserInterface->>+ SearchComponent: searchPlayer(player_id)
+    SearchComponent->>+ Wikidata API: requestPlayer(query)
+    alt Success
+       Wikidata API-->> SearchComponent: <OK, response>
+       SearchComponent-->> UserInterface: <OK, data>
+       UserInterface-->> User: displayPlayerPage(player_data)
+    else Failure
+        Wikidata API-->> SearchComponent: <ERR_CODE, None>
+        SearchComponent-->> UserInterface: <ERR_CODE>
+        UserInterface-->> User: displayErrorMessage(ERR_CODE, errorMessage)
+    end
+```
