@@ -1,4 +1,4 @@
-# Test Case ID: TC003
+# Test Case ID: TC110
 
 **Description**: Verify that the user can search for teams, players, users and posts.
 
