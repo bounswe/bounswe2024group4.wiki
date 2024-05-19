@@ -249,9 +249,12 @@ Password: Abcde1234*
 Password: Buse1234*
 
 ### Lessons learned from the evaluation of tools and Processes used for team management
+#### Expo
+We believed expo would help us a lot at the beginning of the semester because none of us had experience with React Native and it was suggested on their website. It was working fine for us until we needed to generate the APK. At that point we saw that it was actually more difficult and causing some problems. Also, we couldn't do it with one Expo account as it was making us wait for 1.5 hours before building the app because we were using a free account. So we needed to open another account to make build much faster. All in all it was not as good as we hoped it would be.
 
 ### Challenges encountered and strategies
 * **Configuring Swagger**: Establishing Swagger is crucial for linking the frontend and backend components. We encountered some challenges in this linkage, which we resolved through effective communication among team members and configuring Swagger subsequently.
+* **Synnchronization**: There were lots of changes during the implementation phase. We actually planned the phase in a good way, but there were unplanned details. So whenever something needed to change that was effecting the other teams as well (and it happened a lot) we needed to update each other all the time. We struggled a bit about that.
 
 ## Contributions by Team Members
 ### Zeynep Buse Aydın
