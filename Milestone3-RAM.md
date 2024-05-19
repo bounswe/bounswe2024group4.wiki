@@ -21,6 +21,7 @@ empty cell -> None
 | Feed Page | :large_blue_circle: R | :large_blue_circle: R | -- | -- | | | -- | -- |  |
 | Search result page | :large_blue_circle: R | :large_blue_circle: R | -- | -- | | | -- | -- |  |
 | Profile editing functionality | :red_circle: C | :large_blue_circle: R | -- | -- | | | -- | -- |  |
+| Post Features (comment, like, bookmark, liking comment) | :red_circle: C | -- | -- | -- | -- | -- | -- | -- | -- |
 | Post specific page | :red_circle: C | :large_blue_circle: R | -- | -- | | | -- | -- |  |
 | Bookmarks page | :large_blue_circle: R | :large_blue_circle: R | -- | -- | | | -- | -- |  |
 | Post creation implementation | :large_blue_circle: R | :large_blue_circle: R | -- | -- | | | -- | -- |  |
