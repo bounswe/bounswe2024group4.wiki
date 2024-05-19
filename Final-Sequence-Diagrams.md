@@ -234,6 +234,7 @@ sequenceDiagram
     UserInterface->>Database: getPosts(username)
     Database-->> UserInterface: posts
     Profile-->>U: displayProfile(profileInformation)
+```
 
 ## Edit Profile
 ```mermaid
