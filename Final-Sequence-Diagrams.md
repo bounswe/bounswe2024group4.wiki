@@ -185,15 +185,11 @@ sequenceDiagram
     Database-->> UserInterface: bio
     UserInterface->>Database: getFollowerCount(username)
     Database-->> UserInterface: followerCount
+    UserInterface->>Database: getFollowedCount(username)
+    Database-->> UserInterface: followedCount
+    UserInterface->>Database: getPosts(username)
+    Database-->> UserInterface: posts
     UserInterface-->>U: displayOtherProfile(profileInformation)
-    alt allowed to view
-        UserInterface->>Database: getPosts(username)
-        Database-->> UserInterface: <OK, posts>
-        UserInterface-->>U: displayPosts(posts)
-    else not allowed
-        Database-->> UserInterface: <ERR_CODE>
-        UserInterface-->>U: <ERR_CODE, disallowanceMessage>
-    end
 ```
 
 ## Follow Other Users
@@ -227,4 +223,76 @@ sequenceDiagram
     Database-->> Profile: profilePicture
     Profile->>Database: getBio(userID)
     Database-->> Profile: bio
+    UserInterface->>Database: getFollowerCount(username)
+    Database-->> UserInterface: followerCount
+    UserInterface->>Database: getFollowedCount(username)
+    Database-->> UserInterface: followedCount
+    UserInterface->>Database: getFollowers(username)
+    Database-->> UserInterface: followerCount
+    UserInterface->>Database: getFollowedUsers(username)
+    Database-->> UserInterface: followedUsers
+    UserInterface->>Database: getPosts(username)
+    Database-->> UserInterface: posts
     Profile-->>U: displayProfile(profileInformation)
+
+## Edit Profile
+```mermaid
+        sequenceDiagram
+    actor U as User
+
+    U->>+Profile: changeEmailAddress(userID, newEmailAddress)
+    alt email address is valid
+       Profile->>Database: setEmailAddress(userID, newEmailAddress)
+       alt success
+          Database-->>Profile: <OK>
+          Profile-->>U: <OK, successMessage>
+       else
+          Database-->>Profile: <ERR_CODE>
+          Profile-->>U: <ERR_CODE, errorMessage>
+       end
+    else
+       Profile-->>U: <ERR_CODE, invalidMessage>
+    end
+
+    U->>+Profile: changeProfilePicture(userID, newProfilePicture)
+    alt profile picture is valid
+       Profile->>Database: setProfilePicture(userID, newProfilePicture)
+       alt success
+          Database-->>Profile: <OK>
+          Profile-->>U: <OK, successMessage>
+       else
+          Database-->>Profile: <ERR_CODE>
+          Profile-->>U: <ERR_CODE, errorMessage>
+       end
+    else
+       Profile-->>U: <ERR_CODE, invalidMessage>
+    end
+
+    U->>+Profile: changeBio(userID, newBio)
+    alt bio is valid
+       Profile->>Database: setBio(userID, newBio)
+       alt success
+          Database-->>Profile: <OK>
+          Profile-->>U: <OK, successMessage>
+       else
+          Database-->>Profile: <ERR_CODE>
+          Profile-->>U: <ERR_CODE, errorMessage>
+       end
+    else
+       Profile-->>U: <ERR_CODE, invalidMessage>
+    end
+
+    U->>+Profile: changePassword(userID, newPassword)
+    alt password is valid
+       Profile->>Database: setPassword(userID, newPassword)
+       alt success
+          Database-->>Profile: <OK>
+          Profile-->>U: <OK, successMessage>
+       else
+          Database-->>Profile: <ERR_CODE>
+          Profile-->>U: <ERR_CODE, errorMessage>
+       end
+    else
+       Profile-->>U: <ERR_CODE, invalidMessage>
+    end
+```
