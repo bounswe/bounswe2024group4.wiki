@@ -1,3 +1,26 @@
+# Post
+## Create a Post
+
+```mermaid
+
+sequenceDiagram
+  actor User
+  participant UserInterface
+  participant Database
+
+  User->>UserInterface: createPost(content, image)
+  UserInterface->>Database: post(username, content, image)
+
+  alt Success
+    Database-->>UserInterface: Success.
+    UserInterface-->>User: Post created successfully.
+  else Failure
+    Database-->>UserInterface: <ERR_CODE>
+    UserInterface-->>User: <ERR_CODE, errorMessage>
+  end
+
+```
+
 # Search
 ## Search a Query with Filters
 
