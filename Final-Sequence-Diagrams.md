@@ -119,6 +119,23 @@ sequenceDiagram
     end
 ```
 
+# Feed
+
+## View Following Feed
+```mermaid
+sequenceDiagram
+    actor User
+    User->>+FeedController: viewFollowingFeed(username)
+    FeedController->>+Database: getFollowingFeed(username)
+    Database-->>FeedController: followingFeed
+    alt Success
+        FeedController-->>User: displayFollowingFeed(followingFeed)
+    else Error
+        FeedController-->>User: displayErrorMessage("Error retrieving following feed")
+    end
+
+```
+
 # Search
 ## Search a Query with Filters
 
