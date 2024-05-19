@@ -256,6 +256,10 @@ Password: Buse1234*
 We believed expo would help us a lot at the beginning of the semester because none of us had experience with React Native and it was suggested on their website. It was working fine for us until we needed to generate the APK. At that point we saw that it was actually more difficult and causing some problems. Also, we couldn't do it with one Expo account as it was making us wait for 1.5 hours before building the app because we were using a free account. So we needed to open another account to make build much faster. All in all it was not as good as we hoped it would be.
 #### Swagger
 We learnt that Swagger should be part of the project from the beginning because it makes connecting the backend and frontend easier and also it makes keeping things in order easier. Also, it is very important to make the API understandable and maintainable.
+#### DigitalOcean
+Utilizing DigitalOcean as our cloud provider has been a good experience since our deployment in the previous milestone, and the final deployment was almost effortless as well. Spinning up a VM with DigitalOcean is very easy and provides a pleasant deployment experience.
+#### Tailwind
+Tailwind is the CSS library we used for styling our web app. It gives the ability to style the website directly from the HTML with preconfigured classes that can be combined to achieve styling. It was our first time using it but setting aside some weird behaviors such as wrapping a profile picture around link tags to achieve redirection resulting in making the profile picture ellipse shaped, it was joyful to use Tailwind as it provided a much needed peace of mind with styling.
 #### Whatsapp
 Whatsapp was good in the way that everyone in our team uses Whatsapp all the time and gets notified instantly. But the problem is missing the important texts within a group was very easy especially at the night before our demo session. We may use another group or another platform (maybe Discord) for more important messages/announcements.
 
