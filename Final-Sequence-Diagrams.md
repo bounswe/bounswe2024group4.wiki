@@ -42,7 +42,7 @@ sequenceDiagram
     end
 ```
 
-## Bookmark a Post
+## Bookmark or Remove Bookmark from a Post
 
 ```mermaid
 sequenceDiagram
@@ -57,22 +57,6 @@ sequenceDiagram
             Database-->>UserInterface: <OK, post_bookmark>
             UserInterface-->> User: updatePostBookmark(post_id, updated_bookmarks)
         end
-    else Failure
-        Database-->>UserInterface: <ERR_CODE>
-        UserInterface-->> User: displayErrorMessage(ERR_CODE, errorMessage)
-    end
-```
-
-## Remove Bookmark from a Post
-
-```mermaid
-sequenceDiagram
-    actor User
-    User->>+UserInterface: RemoveBookmarkPost(post_id)
-    UserInterface->>+ Database: removeBookmarkPost(user_id, post_id)
-    alt Success
-       Database-->>UserInterface: <OK, post_bookmark_deleted>
-       UserInterface-->> User: Post unbookmarked successfully.  
     else Failure
         Database-->>UserInterface: <ERR_CODE>
         UserInterface-->> User: displayErrorMessage(ERR_CODE, errorMessage)
