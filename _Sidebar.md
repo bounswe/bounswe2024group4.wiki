@@ -41,11 +41,14 @@
 ### User Tests
 #### Mobile
 * [TC001 - Sign-Up](https://github.com/bounswe/bounswe2024group4/wiki/Mobile-TC001-%E2%80%90-Sign-Up)
-* [TC002 - Search](https://github.com/bounswe/bounswe2024group4/wiki/Mobile-TC002-%E2%80%90-Search)
-* [TC003 - Follow-Unfollow](https://github.com/bounswe/bounswe2024group4/wiki/Mobile-TC003-%E2%80%90-Follow-Unfollow)
+* [TC002 - Log In](https://github.com/bounswe/bounswe2024group4/wiki/Mobile-TC002%E2%80%90--Log-In)
+* [TC003 - Search](https://github.com/bounswe/bounswe2024group4/wiki/Mobile-TC003-%E2%80%90-Search)
 * [TC004 - Bookmark-Post](https://github.com/bounswe/bounswe2024group4/wiki/Mobile-TC004-%E2%80%90-Bookmark-Post)
 * [TC005 - Edit Profile](https://github.com/bounswe/bounswe2024group4/wiki/Mobile-TC005-%E2%80%90-Edit-Profile)
 * [TC006 - Like Post](https://github.com/bounswe/bounswe2024group4/wiki/Mobile-TC006-%E2%80%90-Like-Post)
+* [TC007 - Follow-Unfollow](https://github.com/bounswe/bounswe2024group4/wiki/Mobile-TC007-%E2%80%90-Follow-Unfollow)
+
+
 
 #### Frontend
 * [TC102 - Log In](https://github.com/bounswe/bounswe2024group4/wiki/Frontend-TC102-%E2%80%90-Log-In)
