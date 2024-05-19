@@ -137,3 +137,19 @@ sequenceDiagram
     end
 ```
 
+# Comment
+## Create a Comment
+
+```mermaid
+sequenceDiagram
+    actor U as User
+    U->>+UserInterface: comment(post_id, message)
+    UserInterface->>+ Database: saveComment(username, post_id, message)
+    alt Success
+       Database-->>UserInterface: <OK, comments>
+       UserInterface-->> U: displayComments(comments)     
+    else Error
+        Database-->>UserInterface: <ERR_CODE, comments>
+        UserInterface-->> U: displayCommentsWithErr(ERR_CODE, comments)
+    end
+```
