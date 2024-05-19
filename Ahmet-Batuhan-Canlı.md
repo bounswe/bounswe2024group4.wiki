@@ -64,5 +64,59 @@ Hi I am Batuhan.I am currently in my third year of studies
 |Writing summary of project and overall status in Customer milestone report|Documentation|30m|[Milestone Report 1](https://github.com/bounswe/bounswe2024group4/wiki/Customer-Milestone-I-Report)
 
 
+
+</details>
+<details>
+  <summary>Week 9</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Creating use case diagrams | Documentation | 2h | - |
+
+
+
+</details>
+<details>
+  <summary>Week 10</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Fixing user requirements | Documentation | 2h | - |
+| Attending group meeting | Communication | 1 hour | - |
+
+</details>
+<details>
+  <summary>Week 11</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Enchance navbar | Implementation | 2h | - |
+| Attending group and frontend meeting | Communication | 3 hour | - |
+
+</details>
+
+<details>
+  <summary>Week 12</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Dockerize frontend | Implementation | 2h | - |
+| Attending group meeting | Communication | 1 hour | - |
+|Creating demo feed|Implementation|1h||
+|implement search communication with backend|Implementation|5h||
+
+</details>
+
+<details>
+  <summary>Week 14</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Create a post page | Implementation | 2h | - |
+| Create final feed | Implementation | 1 h | - |
+|Creating hyperlinks|Implementation|3h||
+|Writing milestone personal effort|Implementation|30m||
+|Finalize use case diagrams|Documentation|30m||
+
 </details>
 
