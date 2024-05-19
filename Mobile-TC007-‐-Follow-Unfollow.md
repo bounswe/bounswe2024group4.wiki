@@ -1,6 +1,6 @@
-# Test Case ID: TC001
+# Test Case ID: TC007
 
-**Description**: Verify that the user can sign up with valid input.
+**Description**: Verify that the user can follow another user.
 
 ## Test Steps
 
@@ -16,10 +16,7 @@
 
 ## Expected Results
 
-
-
-
-- User should be redirected to the feed page.
+- User shall be able to follow and unfollow a user without errors.
 
 ## Actual Results
 
