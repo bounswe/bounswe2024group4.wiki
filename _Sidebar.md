@@ -28,6 +28,7 @@
 ## 📞 [Communication Plan](https://github.com/bounswe/bounswe2024group4/wiki/Communication-Plan)
 
 ## 📝 Meeting Notes
+* [Lab1 Meeting Notes](https://github.com/bounswe/bounswe2024group4/wiki/24.09.2024-%E2%80%90-Lab1-Meeting-Notes)
 
 ## 🧪 Research
 
