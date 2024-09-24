@@ -2,7 +2,7 @@
 ---
 ## About
 
-Hey, I'm Berat! I'm a junior computer engineering student. In the times I'm not exhausted from school work, I play with smart contracts or indulge myself with history content.
+Hey, I'm Berat! I'm a senior computer engineering student. In the times I'm not exhausted from school work, I play with smart contracts or indulge myself with history content.
 
 ---
 
