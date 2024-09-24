@@ -17,7 +17,7 @@
 * [Fatih Demir](https://github.com/bounswe/bounswe2024group4/wiki/Fatih-Demir)
 
 ## 352 
-* [CMPE 352 Work Done](https://github.com/bounswe/bounswe2024group4/wiki/352-Work)
+* [CMPE 352 Work Done](https://github.com/bounswe/bounswe2024group4/wiki/352-Work-Done)
 
 ## 🏗️ Project
 
