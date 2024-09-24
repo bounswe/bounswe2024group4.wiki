@@ -6,7 +6,6 @@
 ## 👥 Group Members
 * [Berat Yılmaz](https://github.com/bounswe/bounswe2024group4/wiki/Berat-Yılmaz)
 * [Bilge Kaan Güneyli](https://github.com/bounswe/bounswe2024group4/wiki/Bilge-Kaan-Güneyli)
-* [Fatih Demir](https://github.com/bounswe/bounswe2024group4/wiki/Fatih-Demir)
 * [Murat Can Kocakulak](https://github.com/bounswe/bounswe2024group4/wiki/Murat-Can-Kocakulak)
 * [Zeynep Buse Aydın](https://github.com/bounswe/bounswe2024group4/wiki/Zeynep-Buse-Ayd%C4%B1n)
 * [Nurullah Uçan](https://github.com/bounswe/bounswe2024group4/wiki/Nurullah-Uçan)
@@ -15,6 +14,7 @@
 * [Talha Ordukaya](https://github.com/bounswe/bounswe2024group4/wiki/Talha-Ordukaya)
 ### Former Members
 * [Ümmü Sena Özpınar](https://github.com/bounswe/bounswe2024group4/wiki/%C3%9Cmm%C3%BC-Sena-%C3%96zp%C4%B1nar)
+* [Fatih Demir](https://github.com/bounswe/bounswe2024group4/wiki/Fatih-Demir)
 
 ## 352 
 * [CMPE 352 Work Done](https://github.com/bounswe/bounswe2024group4/wiki/352-Work)
