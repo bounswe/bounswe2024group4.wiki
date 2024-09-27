@@ -12,6 +12,7 @@
 * [Ceyhun Sonyürek](https://github.com/bounswe/bounswe2024group4/wiki/Ceyhun-Sonyürek)
 * [Ahmet Batuhan Canlı](https://github.com/bounswe/bounswe2024group4/wiki/Ahmet-Batuhan-Canlı)
 * [Talha Ordukaya](https://github.com/bounswe/bounswe2024group4/wiki/Talha-Ordukaya)
+* [Miraç Öztürk](https://github.com/bounswe/bounswe2024group4/wiki/Mira%C3%A7-%C3%96zt%C3%BCrk)
 ### Former Members
 * [Ümmü Sena Özpınar](https://github.com/bounswe/bounswe2024group4/wiki/%C3%9Cmm%C3%BC-Sena-%C3%96zp%C4%B1nar)
 * [Fatih Demir](https://github.com/bounswe/bounswe2024group4/wiki/Fatih-Demir)
