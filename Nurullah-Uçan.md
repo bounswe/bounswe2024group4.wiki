@@ -1,7 +1,7 @@
 # Nurullah Uçan
 ---
 ## About
-I am a third-year computer engineering student at Bogazici University. Throughout my education, I have been striving to build a strong foundation in fundamental areas such as algorithms, data structures, and software engineering principles. I aim to apply this knowledge to real-world scenarios through university projects.
+I am a senior computer engineering student at Bogazici University. Throughout my education, I have been striving to build a strong foundation in fundamental areas such as algorithms, data structures, and software engineering principles. I aim to apply this knowledge to real-world scenarios through university projects.
 
 
 ---
