@@ -2,7 +2,7 @@
 ---
 ## About
 
-Hi, I am Ceyhun, a third year Computer Engineering student at Bogazici University and also a member of bounswe2024group4 team.
+Hi, I am Ceyhun, a fourth year Computer Engineering student at Bogazici University and also a member of bounswe2024group4 team.
 
 ---
 
