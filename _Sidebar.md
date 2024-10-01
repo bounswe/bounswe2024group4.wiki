@@ -34,6 +34,7 @@
 
 ## 📝 Lab Reports
 * [Lab1 Report](https://github.com/bounswe/bounswe2024group4/wiki/Lab1-Report)
+* [Lab2 Report](https://github.com/bounswe/bounswe2024group4/wiki/Lab2-Report)
 
 
 ## 🧪 Research
