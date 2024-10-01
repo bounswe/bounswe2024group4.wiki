@@ -7,4 +7,6 @@
   * Creating a leaderboard and a scoring system that scores users by other user's rating points for their shared exercise and diet program.
   * A daily streak system which users can track their progress in following exercises and diet programs.
   * User roles that are indicated by being an instructor or being a top user according to the leaderboard.
-
+* We specified the domain-specific user features:
+  * creating workout routines
+  * creating diet programs
