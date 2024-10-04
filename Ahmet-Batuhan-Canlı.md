@@ -2,7 +2,7 @@
 ---
 ## About
 
-Hi I am Batuhan.I am currently in my third year of studies
+Hi I am Batuhan.I am currently in my 4th year of studies
 
 ---
 
