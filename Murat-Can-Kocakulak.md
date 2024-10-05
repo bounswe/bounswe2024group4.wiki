@@ -33,8 +33,12 @@ Hello, I am Murat Can Kocakulak, senior computer engineering student in Bogazici
 
 <details>
   <summary>Week 1</summary>
+
 | Description | Type | Duration | Additional Info |
 |-------------|------|-------|-----------------|
+|  |  |  |  |
+
+
 </details>
 
 
