@@ -25,6 +25,7 @@
 ### Diagrams
 
 ### Scenarios
+* [Scenario 5](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-5:-Chatting-with-Another-User)
 
 ## 📞 [Communication Plan](https://github.com/bounswe/bounswe2024group4/wiki/Communication-Plan)
 
