@@ -52,3 +52,4 @@ _**Notes by:**_ \
 * Chat Scenario (Nurullah Uçan
 * Web Mockup (Berat Yılmaz)
 * Login and see a post scenario (Miraç Öztürk)
+* Leaderboard scenario (Ceyhun Soyürek)
