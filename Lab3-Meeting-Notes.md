@@ -18,6 +18,10 @@ _**Notes by:**_ \
 
 # Agenda
 
+* Tasks regarding the milestone will be distributed
+* Issues will be opened
+* Team setup (Frontend, Backend, Mobile) will be finalized
+
 *  A) Constructing 5 User Scenarios
 1. Exercise Plan Sharing and seeing post
 2. Nutrition Plan Sharing and seeing post
@@ -39,4 +43,5 @@ _**Notes by:**_ \
 * D) Initializing the project
 
 # Action Items
+* User Requirements (Bilge Kaan Güneyli)
 * 
