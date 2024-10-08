@@ -18,7 +18,6 @@
 * [Fatih Demir](https://github.com/bounswe/bounswe2024group4/wiki/Fatih-Demir)
 
 ## 🏗️ Project
-## 🏗️ Project
 ### Requirements
 The requirements of our project Fitness and Diet Forum can be found [here](https://github.com/bounswe/bounswe2024group4/wiki/Requirements-Fitness-and-Diet-Forum)
 ### Diagrams
