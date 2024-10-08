@@ -46,10 +46,9 @@ _**Notes by:**_ \
 * User Requirements (Bilge Kaan Güneyli)
 * Mobile Mockup (Talha Ordukaya)
 * System + Nonfunctional requirements (Batuhan Canlı)
-* Web Mockups
+* Web Mockup (Berat Yılmaz)
 * Diet Program Scenario (Zeynep Buse Aydın)
 * Exercise Program Scenario (Murat Can Kocakulak)
-* Chat Scenario (Nurullah Uçan
-* Web Mockup (Berat Yılmaz)
+* Chat Scenario (Nurullah Uçan)
 * Login and see a post scenario (Miraç Öztürk)
 * Leaderboard scenario (Ceyhun Soyürek)
