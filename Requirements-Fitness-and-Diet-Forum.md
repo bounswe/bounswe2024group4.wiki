@@ -17,12 +17,8 @@
 <details><summary>1.1.1.2 Account </summary>
 
 </details>
-<details><summary>1.1.1.3 User activities </summary>
+<details><summary>1.1.1.3 Member activities </summary>
 
-
-</details>
-
-<details><summary>1.1.1.4 Member activities </summary>
 
 </details>
 
