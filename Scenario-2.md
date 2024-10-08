@@ -8,11 +8,11 @@
 - **Background:** John has been passionate about fitness for years. He works out regularly and often plans his routines in his mind. He enjoys experimenting with different exercises and wants to share his fitness knowledge with others. Recently, he remembered he signed up for a web app that lets users create and share fitness programs, so he decides to give it a try.
 
 ### Scenario
-- One day, after a particularly great workout, X thinks about formalizing his fitness routine to make it more structured and saveable. He’s been helping his friends with workout tips, and now he wants to create a fitness program that others can use too. While pondering, he suddenly remembers that he signed up for a web app designed for fitness program creation and sharing.
+- One day, after a particularly great workout, John thinks about formalizing his fitness routine to make it more structured and saveable. He’s been helping his friends with workout tips, and now he wants to create a fitness program that others can use too. While pondering, he suddenly remembers that he signed up for a web app designed for fitness program creation and sharing.
 
 - Excited, John opens the web app and navigates to the homepage. There, he spots a "Make Fitness Program" button and clicks on it.
 
-- A menu pops up, allowing him to choose the components of his program. For each row that appears, he selects a body part—starting with the chest—and a list of available exercises for that body part is displayed. X carefully chooses exercises like bench presses and push-ups from the list.
+- A menu pops up, allowing him to choose the components of his program. For each row that appears, he selects a body part—starting with the chest—and a list of available exercises for that body part is displayed. John carefully chooses exercises like bench presses and push-ups from the list.
 
 - After adding all the necessary body parts and exercises, he clicks "Finish," and a user-friendly program UI appears on his screen. The program is neatly laid out and automatically saved to his profile, under a section labeled "My Programs."
 
