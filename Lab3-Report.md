@@ -4,7 +4,7 @@
 * User will construct the nutrition plan by chosing form a list that we display to it
 * User will be able to choose a muscle and see corresponding exercises to it
 
-**Team Distributions:**
+**Team Distributions Finalized:**
 
 Frontend
 * Zeynep Buse Aydın
