@@ -1,6 +1,6 @@
 Plans for the process:
 
-Additional notes on the project from the group:
+Additional notes taken on the project from the group:
 * User will construct the nutrition plan by chosing form a list that we display to it
 * User will be able to choose a muscle and see corresponding exercises to it
 
@@ -12,7 +12,7 @@ Additional notes on the project from the group:
 * Requirements should be completed until the end of milestone
 *Project should be initalized
 
-Additinonal comments from instructor:
+Additinonal comments taken from instructor:
 * Scenarios shouldn't be so similar
 * Guest isn't a necessity
 * Workout and Nutrition program should be detailed through the requirements
