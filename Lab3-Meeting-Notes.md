@@ -17,12 +17,26 @@ _**Notes by:**_ \
 * Zeynep Buse Aydin
 
 # Agenda
-* 
-* 
-* 
-* 
-* 
-* 
+
+*  A) Constructing 5 User Scenarios
+1. Exercise Plan Sharing and seeing post
+2. Nutrition Plan Sharing and seeing post
+3. Chatting with friend over his plan
+4. Ranking another user and viewing leaderboard
+5. Login and see a post
+
+* B) Requirements
+
+1. Functional requirements
+*  1.a User Requirements
+*  1.b System Requirements
+2. Nonfunctional requirements 
+
+* C) Mockups
+1. Mobile
+2. Web
+
+* D) Initializing the project
 
 # Action Items
 * 
