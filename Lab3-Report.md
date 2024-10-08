@@ -8,12 +8,20 @@
 
 Frontend
 * Zeynep Buse Aydın
+* Batuhan Canlı
+* Miraç Öztürk
+
 
 Backend
 * Bilge Kaan Güneyli
+* Talha Ordukaya (With Mobile Backup)
+* Murat Can Kocakulak
+
 
 Mobile
-* Berat Yılmaz
+* Berat Yılmaz (With Frontend Backup)
+* Nurullah Uçan
+* Ceyhun Soyürek
 
 **'Must's for the milestone:**
 * Database interactions
