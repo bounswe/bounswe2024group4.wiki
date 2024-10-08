@@ -25,8 +25,9 @@
 ### Diagrams
 
 ### Scenarios
-* [Scenario 3](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-3:-Posting-a-Diet-Program)
-* [Scenario 5](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-5:-Chatting-with-Another-User)
+* [Scenario 2: ]
+* [Scenario 3: Posting a Diet Program](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-3:-Posting-a-Diet-Program)
+* [Scenario 5: Chatting with Another User](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-5:-Chatting-with-Another-User)
 
 ## 📞 [Communication Plan](https://github.com/bounswe/bounswe2024group4/wiki/Communication-Plan)
 
