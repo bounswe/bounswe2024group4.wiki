@@ -39,11 +39,11 @@
 
 </details>
 
-<details><summary>1.2.2 Team pages </summary>
+<details><summary>1.2.2 Diet Program </summary>
 
 </details>
 
-<details><summary>1.2.3 Player pages </summary>
+<details><summary>1.2.3 Exercise Program </summary>
 
 </details>
 
