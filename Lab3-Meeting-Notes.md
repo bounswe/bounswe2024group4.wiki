@@ -33,4 +33,4 @@ _**Notes by:**_ \
 * Login and see a post scenario (Miraç Öztürk)
 * Leaderboard scenario (Ceyhun Soyürek)
 * Initilazing the code
-* Reopening reqirements etc pages
+* Reopening reqirements etc pages (Bilge Kaan Güneyli)
