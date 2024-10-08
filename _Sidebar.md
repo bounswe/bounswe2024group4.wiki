@@ -21,7 +21,8 @@
 * [CMPE 352 Work Done](https://github.com/bounswe/bounswe2024group4/wiki/352-Work-Done)
 
 ## 🏗️ Project
-
+### Requirements
+[Requirements]((https://github.com/bounswe/bounswe2024group4/wiki/Requirements-Fitness-and-Diet-Forum))
 ### Diagrams
 
 ### Scenarios
