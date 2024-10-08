@@ -18,7 +18,7 @@ _**Notes by:**_ \
 
 # Agenda
 
-* Tasks regarding the milestone will be distributed
+* Tasks regarding the milestone will be distributed and determined
 * Issues will be opened
 * Team setup (Frontend, Backend, Mobile) will be finalized
 
@@ -44,4 +44,11 @@ _**Notes by:**_ \
 
 # Action Items
 * User Requirements (Bilge Kaan Güneyli)
-* 
+* Mobile Mockup (Talha Ordukaya)
+* System + Nonfunctional requirements (Batuhan Canlı)
+* Web Mockups
+* Diet Program Scenario (Zeynep Buse Aydın)
+* Exercise Program Scenario (Murat Can Kocakulak)
+* Chat Scenario (Nurullah Uçan
+* Web Mockup (Berat Yılmaz)
+* Login and see a post scenario (Miraç Öztürk)
