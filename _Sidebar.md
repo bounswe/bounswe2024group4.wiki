@@ -22,7 +22,7 @@
 
 ## 🏗️ Project
 ### Requirements
-[Requirements]((https://github.com/bounswe/bounswe2024group4/wiki/Requirements-Fitness-and-Diet-Forum))
+[Requirements](https://github.com/bounswe/bounswe2024group4/wiki/Requirements-Fitness-and-Diet-Forum)
 ### Diagrams
 
 ### Scenarios
