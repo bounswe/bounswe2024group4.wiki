@@ -8,6 +8,7 @@ Additional notes on the project from the group:
 * Api response
 * Dockerize
 * Requirements should be completed until the end of milestone
+*Project should be initalized
 
 Additinonal comments from instructor:
 * Scenarios shouldn't be so similar
