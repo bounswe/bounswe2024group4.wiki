@@ -2,6 +2,8 @@ Plans for the process:
 
 Additional notes on the project from the group:
 * User will construct the nutrition plan by chosing form a list that we display to it
+* User will be able to choose a muscle and see corresponding exercises to it
+
 
 'Must's for the milestone:
 * Database interactions
