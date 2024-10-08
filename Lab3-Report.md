@@ -39,6 +39,10 @@ System is the stuff that happens except user: Password hashing: System
 Forgot my password: User
 * User types:
 Guest? Signed Up? Personal Trainer? These should be differentiated
+* Commits are more important in this term
+* Commits should be distributed to meaningful pieces eg: some parts of web sites
+* Don't commit all the stuff all of a sudden
+* Commit messages should be detailed
 
 **Tasks for the milestone are listed as follows:**
 *  A) Constructing 5 User Scenarios
