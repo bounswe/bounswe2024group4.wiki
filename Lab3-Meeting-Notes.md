@@ -32,3 +32,4 @@ _**Notes by:**_ \
 * Chat Scenario (Nurullah Uçan)
 * Login and see a post scenario (Miraç Öztürk)
 * Leaderboard scenario (Ceyhun Soyürek)
+* Initilazing the code
