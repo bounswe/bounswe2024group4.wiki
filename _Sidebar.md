@@ -27,7 +27,7 @@
 
 ### Scenarios
 * [Scenario 1: ]
-* [Scenario 2: Posting an Exercise Program] (https://github.com/bounswe/bounswe2024group4/wiki/Scenario-2)
+* [Scenario 2: Posting an Exercise Program](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-2)
 * [Scenario 3: Posting a Diet Program](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-3:-Posting-a-Diet-Program)
 * [Scenario 4: ]
 * [Scenario 5: Chatting with Another User](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-5:-Chatting-with-Another-User)
