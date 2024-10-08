@@ -1,4 +1,4 @@
-**Plans for the process:**
+* Necessary pages are created for start
 
 **Additional notes taken on the project from the group:**
 * User will construct the nutrition plan by chosing form a list that we display to it
