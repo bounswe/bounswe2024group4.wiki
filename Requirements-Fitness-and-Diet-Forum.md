@@ -7,7 +7,14 @@
 
 ### 1.1 User requirements
 
-#### 1.1.1 Member requirements
+#### 1.1.1 Guest requirements
+
+<details><summary>1.1.2.1 Guest activities </summary>
+
+</details>
+
+
+#### 1.1.2 Member requirements
 
 <details><summary>1.1.1.1 Authentication</summary>
 
@@ -19,12 +26,6 @@
 </details>
 <details><summary>1.1.1.3 Member activities </summary>
 
-
-</details>
-
-#### 1.1.2 Guest requirements
-
-<details><summary>1.1.2.1 Guest activities </summary>
 
 </details>
 
