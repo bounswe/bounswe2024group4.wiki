@@ -35,6 +35,7 @@ Hi, I'm Kaan, a senior computer engineering student. My main interest is on arti
 ## Personal effort
 <details>
 <summary>Cmpe 352 Efforts</summary>
+
 <details>
   <summary>Week 1</summary>
 
