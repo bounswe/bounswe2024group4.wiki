@@ -7,18 +7,18 @@
 
 ### 1.1 User requirements
 
-#### 1.1.1 Guest requirements
+#### 1.1.1 Guest Requirements
 
-<details><summary>1.1.2.1 Guest activities </summary>
-
+<details><summary>1.1.1.1 Guest Activities</summary>
+- Guests shall be able to see only the log-in and sign-up pages.
+- Guests shall be able to sign-up to the platform with an e-mail address, unique username and a password that contains at least 8 characters which includes at least 1 special character, 1 numerical figure, 1 uppercase letter and 1 lowercase letter.
 </details>
 
 
 #### 1.1.2 Member requirements
 
 <details><summary>1.1.1.1 Authentication</summary>
-
-
+-
 </details>
 
 <details><summary>1.1.1.2 Account </summary>
