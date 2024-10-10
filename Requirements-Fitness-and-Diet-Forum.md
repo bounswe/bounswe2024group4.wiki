@@ -42,6 +42,7 @@
 
 
 </details>
+
 ### 1.2 System requirements
 
 <details><summary>1.2.1 Main page </summary>
