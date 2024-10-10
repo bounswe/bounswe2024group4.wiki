@@ -53,6 +53,8 @@
 - 1.1.2.3.9 Members should be able to follow and unfollow other members.
 - 1.1.2.3.10 Members should be able to bookmark and unbookmark posts.
 
+- ... SEARCH ...
+
 </details>
 <details><summary>1.1.2.4 Super-member activities </summary>
 
