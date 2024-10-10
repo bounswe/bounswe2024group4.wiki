@@ -36,15 +36,28 @@
 <details><summary>1.1.2.2 Account </summary>
 
 - 1.1.2.2.1 Members shall be able to see and edit their account information (username, e-mail, password, profile picture, name, surname, biography, leaderboard ranking, leaderboard points etc.)
-- 1.1.2.2.2 Members should be able to block and unblock other users.
+- 1.1.2.2.2 Members should be able to block and unblock other members.
+- 1.1.2.2.3 Members should be able to make other members unfollow them.
 
 </details>
-<details><summary>1.1.1.3 Member activities </summary>
+<details><summary>1.1.2.3 Member activities </summary>
 
+- 1.1.2.3.1 Members shall be able to create posts that may contain text, images, links, diet programs and workout programs.
+- 1.1.2.3.2 Members shall be able to delete their posts.
+- 1.1.2.3.3 Members shall be able to create diet and workout and programs by combining options provided by the platform.
+- 1.1.2.3.4 Members shall be able to delete diet and workout which they have created.
+- 1.1.2.3.5 Members shall be able to view other members' posts.
+- 1.1.2.3.6 Members shall be able to comment on posts.
+- 1.1.2.3.7 Members shall be able to like and unlike posts.
+- 1.1.2.3.8 Members shall be able to create direct messaging sessions with other members.
+- 1.1.2.3.9 Members should be able to follow and unfollow other members.
+- 1.1.2.3.10 Members should be able to bookmark and unbookmark posts.
 
 </details>
-<details><summary>1.1.1.4 Super-member activities </summary>
+<details><summary>1.1.2.4 Super-member activities </summary>
 
+- 1.1.2.4.1 Super-members shall be subject to all the requirements related to other members.
+- 1.1.2.4.2 Super-members shall ...
 
 </details>
 
