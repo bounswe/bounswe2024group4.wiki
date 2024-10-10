@@ -33,6 +33,7 @@ Hi, I'm Kaan, a senior computer engineering student. My main interest is on arti
 ---
 
 ## Personal effort
+<details>Cmpe 352 Efforts
 <details>
   <summary>Week 1</summary>
 
@@ -188,3 +189,4 @@ Hi, I'm Kaan, a senior computer engineering student. My main interest is on arti
 | Update sequence diagrams | Deliverable | 1 hour |
 
 </details>
+<details>
