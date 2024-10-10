@@ -24,14 +24,19 @@
 - 1.1.2.1.1 Members shall be able to log-in to their account by providing their username and password.
 - 1.1.2.1.2 Members shall be able to reset their password by providing their username or e-mail address and proving that they have access to their e-mail account.
 - 1.1.2.1.3 Members shall be able to change their username to another untaken username when they are logged in.
-- 1.1.2.1.4 Members shall be able to change their password when they are logged in.
-- 1.1.2.1.5 Members shall be able to log-out from the platform.
-- 1.1.2.1.6 Members shall be able to delete their account.
+- 1.1.2.1.4 Members shall be able to change their e-mail address when they are logged in.
+- 1.1.2.1.5 Members shall be able to change their password when they are logged in.
+- 1.1.2.1.6 Members shall be able to log-out from the platform.
 - 1.1.2.1.7 Members shall get feedback that specifies the problem when they make unsuccessful log-in attempts.
+- 1.1.2.1.8 Members should be able to delete their account.
+
 
 </details>
 
-<details><summary>1.1.1.2 Account </summary>
+<details><summary>1.1.2.2 Account </summary>
+
+- 1.1.2.2.1 Members shall be able to see and edit their account information (username, e-mail, password, profile picture, name, surname, biography, leaderboard ranking, leaderboard points etc.)
+- 1.1.2.2.2 Members should be able to block and unblock other users.
 
 </details>
 <details><summary>1.1.1.3 Member activities </summary>
