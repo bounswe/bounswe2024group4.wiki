@@ -56,7 +56,7 @@
 </details>
 <details><summary>1.1.2.4 Super-member activities </summary>
 
-- 1.1.2.4.1 Super-members shall be subject to all the requirements related to other members.
+- 1.1.2.4.1 Super-members shall be subject to all the requirements related to members.
 - 1.1.2.4.2 Super-members shall ...
 
 </details>
