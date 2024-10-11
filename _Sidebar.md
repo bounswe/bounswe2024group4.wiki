@@ -47,6 +47,7 @@
 
 
 ## 🧪 Research
+* [W3C Standards](https://github.com/bounswe/bounswe2024group4/wiki/W3C-Standards)
 
 ## 📁 Templates
 * [Group Member Introduction Template](https://github.com/bounswe/bounswe2024group4/wiki/Group-Member-Introduction-Template)
