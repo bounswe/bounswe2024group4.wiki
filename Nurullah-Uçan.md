@@ -31,7 +31,7 @@ I am a senior computer engineering student at Bogazici University. Throughout my
 
 ## Personal effort
 
-<details>
+<details open>
 <summary>Cmpe 451 Efforts</summary>
 
 <details>
