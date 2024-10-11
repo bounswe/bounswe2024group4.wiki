@@ -96,30 +96,56 @@
 
 <details><summary>2.1 Accessibility & Availability </summary>
 
+- 2.1.1 The platform shall be available in English.
+- 2.1.2 The platform shall support UTF-8 character encoding to accommodate a wide range of characters and symbols.
+- 2.1.3 The web interface and the Android application shall offer identical functionality and user experience parity.
+
 </details>
 
 <details><summary>2.2 Performance & Reliability </summary>
 
+- 2.2.1 The platform shall support at least 150.000 user accounts without performance degradation.
+- 2.2.2 The system shall respond to user requests within at most 4 seconds under normal operating conditions.
+- 2.2.3 The platform shall perform a backup of the database every 24 hours, with the ability to restore data from any point within the last 5 days.
 
 </details>
 
 <details><summary>2.3 Privacy </summary>
 
+- 2.3.1 The platform shall adhere to data protection regulations defined by the General Data Protection Regulation (GDPR) and the Turkish Personal Data Protection Law (KVKK).
+- 2.3.2 Users must be presented with and actively accept the Privacy Policy and User Agreement before account creation or data processing.
+- 2.3.3 Users shall receive immediate notification through email when there are changes to data policies.
+
 </details>
 
 <details><summary>2.4 Security </summary>
+
+- 2.4.1 The platform shall exclusively use the HTTPS protocol for all data transmissions.
+- 2.4.2 The platform shall comply with modern Secure Sockets Layer (SSL) requirements, including obtaining SSL certificates from Let's Encrypt.
+- 2.4.3 All sensitive user data, including passwords and personal information, shall be encrypted at rest and in transit using AES-256.
 
 </details>
 
 <details><summary>2.5 Scalability </summary>
 
+- 2.5.1 The platform shall be designed to scale horizontally to handle increased load by adding more servers as needed without significant downtime.
+- 2.5.2 The database shall employ scalable structures and indexing strategies to facilitate quick data retrieval even as the dataset grows to 5 terabytes of data.
+- 2.5.3 The platform shall accommodate an increasing number of simultaneous user connections, targeting a growth of %50 users per year.
 
 </details>
 
 <details><summary>2.6 Maintainability </summary>
 
+- 2.6.1 The codebase shall adhere to coding standarts of the languages used to ensure readability and ease of maintenance.
+- 2.6.2 The platform shall be designed using a modular architecture to simplify updates and maintenance.
+- 2.6.3 Technical documentation shall be provided, detailing the system architecture, code, APIs, and third-party dependencies.
+
 </details>
 
 <details><summary>2.7 Compatibility </summary>
+
+- 2.7.1 The platform’s web interface shall be compatible with the latest versions of major browsers including Chrome, Firefox, Safari, and Edge.
+- 2.7.2 The Android application shall support Android 13.0 and above.
+- 2.7.3 The platform shall ensure API compatibility with at least the past two versions to support backward compatibility for third-party services and integrations.
 
 </details>
