@@ -30,6 +30,88 @@ I am a senior computer engineering student at Bogazici University. Throughout my
 ---
 
 ## Personal effort
+
+<details>
+<summary>Cmpe 451 Efforts</summary>
+
+<details>
+  <summary>Week 1</summary>
+
+| Description | Type | Estimation |Duration | Additional Info |
+|-------------|------|-------|-----------------|- |
+| |  |   |  | |
+
+
+</details>
+
+
+
+
+<details>
+  <summary>Week 2</summary>
+
+| Description | Type | Estimation |Duration | Additional Info |
+|-------------|------|-------|-----------------|- |
+| |  |   |  | |
+
+
+</details>
+
+
+
+<details>
+  <summary>Week 3</summary>
+
+| Description | Type | Estimation |Duration | Additional Info |
+|-------------|------|-------|-----------------|- |
+| |  |   |  | |
+
+
+</details>
+
+
+
+<details>
+  <summary>Week 4</summary>
+
+| Description | Type | Estimation |Duration | Additional Info |
+|-------------|------|-------|-----------------|- |
+| |  |   |  | |
+
+
+</details>
+
+
+
+<details>
+  <summary>Week 5</summary>
+
+| Description | Type | Estimation |Duration | Additional Info |
+|-------------|------|-------|-----------------|- |
+| |  |   |  | |
+
+
+</details>
+
+
+
+<details>
+  <summary>Week 6</summary>
+
+| Description | Type | Estimation |Duration | Additional Info |
+|-------------|------|-------|-----------------|- |
+| |  |   |  | |
+
+
+</details>
+
+
+
+</details>
+
+<details>
+<summary>Cmpe 352 Efforts</summary>
+
 <details>
   <summary>Week 1</summary>
 
@@ -189,3 +271,7 @@ I am a senior computer engineering student at Bogazici University. Throughout my
 | Create a user test on edit profile | Deliverable  | 30 minutes   |30 minutes  |  [Mobile TC005 ‐ Edit Profile](https://github.com/bounswe/bounswe2024group4/wiki/Mobile-TC005-%E2%80%90-Edit-Profile) |
 
 </details>
+
+</details>
+
+
