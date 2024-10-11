@@ -35,4 +35,4 @@ See how we plan to communicate [here](https://github.com/bounswe/bounswe2024grou
 ## 📝 Meeting Notes
 
 ## 🧪 Research
-
+* [W3C Standards](https://github.com/bounswe/bounswe2024group4/wiki/W3C-Standards)
