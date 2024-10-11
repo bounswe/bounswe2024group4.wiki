@@ -1,4 +1,4 @@
-## Scenario: Creating the Perfect Fitness Plan: John's Expertise
+## Scenario: Margaret’s Healthy Morning Routine: Logging In for Fitness and Nutrition Tips
 
 ### Persona:
 
@@ -14,9 +14,8 @@
 
 - The post opens by showing a series of simple and effective chair exercises perfect for her to do at home. Margaret is pleased to see easy-to-follow instructions and photos demonstrating each movement. She decides to try some of these exercises after her meal.
 
-- Before heading to the kitchen, she returns to the homepage and notices another post titled "Healthy and Easy Breakfast Ideas for Seniors". Margaret taps on it and discovers a recipe for oatmeal with fresh berries and nuts—just what she’s been looking for.
-
-- With her day off to a good start, Margaret gets up to prepare her breakfast, happy to know that the app helps her stay both healthy and active, all at her own pace and from the comfort of her home.
+- Before heading to the kitchen, she returns to the homepage and notices another post titled "Healthy and Easy Breakfast Ideas for Seniors." Margaret taps on it and discovers a recipe for oatmeal with fresh berries and nuts—just what she’s been looking for. She smiles and likes the post.
+- With her day off to a good start, Margaret gets up to prepare her breakfast. She is happy to know that the app helps her stay both healthy and active, all at her own pace and from the comfort of her home.
 
 ### Acceptance Criteria
 
