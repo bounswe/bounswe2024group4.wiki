@@ -20,3 +20,4 @@ Scenario: Alex is preparing to create a personalized diet plan for a new client 
 #### Web
 ***
 #### Mobile
+![Scenario 3](https://github.com/user-attachments/assets/4f25b1c4-a943-4ab5-a8ba-1485437fe722)
