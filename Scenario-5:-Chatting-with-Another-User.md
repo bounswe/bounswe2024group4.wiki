@@ -41,10 +41,4 @@
 
 ***
 #### Mobile
-1) 
-2) 
-3) 
-4) 
-
-
-
+![Scenario 5](https://github.com/user-attachments/assets/b8bfe9ea-72ed-4855-81b2-3732d8d3745d)
