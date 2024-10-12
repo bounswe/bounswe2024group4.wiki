@@ -1,4 +1,4 @@
-## Scenario: Exploring the Best Programs: Kadir Hoca Wants to Rate Exercise and Diet Plans
+## Exploring the Best Programs: Kadir Hoca Wants to Rate Exercise and Diet Plans
 
 ### Persona:
 
@@ -12,7 +12,7 @@
 
 - Kadir opens the Fitness and Diet Forum app.
 
-- On the home page, he navigates to the "Leaderboards" section, which shows the top users who have shared highly rated programs. Kadir taps on the leaderboard to view the profiles of the top-ranked users.
+- On the home page, he navigates to the "Leaderboard" section, which shows the top users who have shared highly rated programs. Kadir taps on the leaderboard to view the profiles of the top-ranked users.
 
 - The leaderboard displays the users ranked by the quality of their shared programs. Kadir clicks on the profile of the top user and begins exploring their shared content.
 
