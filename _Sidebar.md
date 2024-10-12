@@ -29,7 +29,7 @@
 * [Scenario 1: ]
 * [Scenario 2: Posting an Exercise Program](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-2)
 * [Scenario 3: Posting a Diet Program](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-3:-Posting-a-Diet-Program)
-* [Scenario 4: Rating Shared Programs of a User](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-4:-Rating-Shared-Programs-of-a-User)
+* [Scenario 4: Rating Another User's Programs](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-4:-Rating-Another-User's-Programs)
 * [Scenario 5: Chatting with Another User](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-5:-Chatting-with-Another-User)
 
 ## 📞 [Communication Plan](https://github.com/bounswe/bounswe2024group4/wiki/Communication-Plan)
