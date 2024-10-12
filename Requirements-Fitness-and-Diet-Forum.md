@@ -1,5 +1,18 @@
 ## Glossary
-
+- User: Individuals who interact with the platform.
+- Account: Personalized, secure profile created by users with authentication which gives them access to the platform.
+- Guest: Users that do not have an account on the platform.
+- Members: Users that have an account on the platform.
+- Super-members: Users that have some privileges based on some criteria.
+- Post: One kind of content that is created by the members which is text-focused but can also include images, workout and diet programs.
+- Workout program: User-generated workout routines by combining some exercises and providing repetition numbers.
+- Diet program: User-generated diets which may or not include multiple meals for different times of the day
+- Like: A feature that makes the members easily state that they have appreciated the relevant post.
+- Bookmark: A feature that makes the members able to store the post they want to revisit later.
+- Comment: Responses given by users to the posts on the platform.
+- Advanced Search: Search that includes filters to narrow the searchbase.
+- Leaderboard: A feature that ranks the users based on some pre-defined scoring system.
+- Follow: A feature that makes members able to see other user's new posts on their main page automatically.
 
 ---
 
@@ -30,7 +43,6 @@
 - 1.1.2.1.7 Members shall get feedback that specifies the problem when they make unsuccessful log-in attempts.
 - 1.1.2.1.8 Members should be able to delete their account.
 
-
 </details>
 
 <details><summary>1.1.2.2 Account</summary>
@@ -44,16 +56,18 @@
 
 - 1.1.2.3.1 Members shall be able to create posts that may contain text, images, links, diet programs and workout programs.
 - 1.1.2.3.2 Members shall be able to delete their posts.
-- 1.1.2.3.3 Members shall be able to create diet and workout and programs by combining options provided by the platform.
-- 1.1.2.3.4 Members shall be able to delete diet and workout which they have created.
+- 1.1.2.3.3 Members shall be able to create diet and workout programs by combining options provided by the platform.
+- 1.1.2.3.4 Members shall be able to delete diet and workout programs that they have created.
 - 1.1.2.3.5 Members shall be able to view other members' posts.
 - 1.1.2.3.6 Members shall be able to comment on posts.
 - 1.1.2.3.7 Members shall be able to like and unlike posts.
 - 1.1.2.3.8 Members shall be able to create direct messaging sessions with other members.
 - 1.1.2.3.9 Members shall be able to semantically search for posts, users, workout and diet programs.
-- 1.1.2.3.10 Members should be able to follow and unfollow other members.
-- 1.1.2.3.11 Members should be able to bookmark and unbookmark posts.
-- 1.1.2.3.12 Members should be able make advanced searches using filters provided by the platform.
+- 1.1.2.3.10 Members shall be able to rank other users for the leaderboard.
+- 1.1.2.3.11 Members shall be able to receive super-member privileges based on their leaderboard rankings.
+- 1.1.2.3.12 Members should be able to follow and unfollow other members.
+- 1.1.2.3.13 Members should be able to bookmark and unbookmark posts.
+- 1.1.2.3.14 Members should be able make advanced searches using filters provided by the platform.
 
 </details>
 <details><summary>1.1.2.4 Super-member activities</summary>
@@ -67,6 +81,9 @@
 
 <details><summary>1.2.1 Main page</summary>
 
+- 1.2.1.1 Main page shall display content created by the users followed.
+- 1.2.1.2 Main page shall be able to a be scrolled to display older content.
+- 1.2.1.3 Main page shall include relevant buttons to make users able to access other pages.
 
 </details>
 
