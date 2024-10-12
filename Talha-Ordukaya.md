@@ -11,7 +11,7 @@ Hi, I am Talha, a third-year computer engineering student. I am interested in mo
 - Swift
 - UI/UX Design
 - Python
-- Java
+- Flutter
 
 ---
 
@@ -33,6 +33,8 @@ Hi, I am Talha, a third-year computer engineering student. I am interested in mo
 ---
 
 ## Personal effort
+<details>
+ <summary>352</summary>
 <details>
   <summary>Week 1</summary>
 
@@ -163,6 +165,7 @@ Hi, I am Talha, a third-year computer engineering student. I am interested in mo
 | Generate APK | Deliverable | 2 hours | [issue #259](https://github.com/bounswe/bounswe2024group4/issues/259) |
 | Create user tests for mobile | Deliverable | 1 hour | [issue #314](https://github.com/bounswe/bounswe2024group4/issues/314) |
 
+</details>
 </details>
 
 
