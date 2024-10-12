@@ -2,7 +2,7 @@
 ---
 ## About
 
-Hi, I am Talha, a third-year computer engineering student. I am interested in mobile application development. 
+Hi, I am Talha, a fourth-year computer engineering student. I am interested in mobile application development. 
 
 ---
 
