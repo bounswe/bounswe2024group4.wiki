@@ -90,12 +90,18 @@
 <details><summary>1.2.2 Diet Program</summary>
 
 - 1.2.2.1 Members shall be provided some options that are retrieved from Wikidata to create meals.
-- 1.2.2.2 The platform should return the nutritional values of the meal prepared by the user using Nutrition Analysis API.
-- 1.2.2.3 Diet programs should be portable in the database so that
+- 1.2.2.2 Diet programs shall be held portable in the database so that they can be displayed on  different pages.
+- 1.2.2.3 The platform should return the nutritional values of the meal prepared by the user.
+- 1.2.2.4 Super-members should be able to add new food options to the platform.
 
 </details>
 
 <details><summary>1.2.3 Workout Program</summary>
+
+- 1.2.2.1 Members shall be provided options to create workout programs.
+- 1.2.2.2 Super-members shall be able to add new exercises to the platform
+- 1.2.2.3 Workout programs shall be held portable in the database so that they can be displayed on different pages.
+
 
 </details>
 
