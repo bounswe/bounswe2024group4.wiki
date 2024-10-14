@@ -168,5 +168,20 @@ Hi, I am Talha, a fourth-year computer engineering student. I am interested in m
 </details>
 </details>
 
+<details>
+  <summary>Week 1</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| - | - | - | - |
+</details>
+
+<details>
+  <summary>Week 2</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Created mockups (mobile) for scenarios | Deliverable | 4 Hours | [Issue #336](https://github.com/bounswe/bounswe2024group4/issues/336) |
+</details>
 
 </details>
