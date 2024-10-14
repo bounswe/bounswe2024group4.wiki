@@ -192,3 +192,11 @@ Hi, I'm Kaan, a senior computer engineering student. My main interest is on arti
 
 </details>
 <details>
+<details>
+  <summary>Week 1</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Attend weekly lab | Communication | 2 hours | - |
+
+</details>
