@@ -202,3 +202,34 @@ Hi, I'm Kaan, a senior computer engineering student. My main interest is on arti
 | Attend weekly lab | Communication | 2 hours | - |
 
 </details>
+
+<details>
+  <summary>Week 2</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Attend weekly lab | Communication | 2 hours | - |
+
+</details>
+
+<details>
+  <summary>Week 3</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Attend weekly lab | Communication | 2 hours | - |
+| Create user requirements and glossary | Documentation | 1 hour | - |
+| Create page related system requirements | Documentation | 30 mins | - |
+
+</details>
+
+<details>
+  <summary>Week 4</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Initialize backend of the project | Implementation | 45 mins | - |
+| Attend weekly lab | Communication | 2 hours | - |
+
+
+</details>
