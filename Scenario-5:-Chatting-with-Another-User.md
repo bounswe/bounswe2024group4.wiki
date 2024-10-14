@@ -28,16 +28,11 @@
 
 
 ### Acceptance Criteria
-* 1.1.2.1.1 
-* 
-* 
 * 
 
 ### Mockups
 #### Web
-1) 
 
-2) 
 
 ***
 #### Mobile
