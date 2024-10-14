@@ -9,9 +9,11 @@
 
 ### Scenario
 
-- After a productive workout, Mesut Süre thinks about how he can connect with others in the fitness community. He remembers that he recently signed up for a fitness app that includes a chat feature, which would allow him to share tips and advice with other users.
+- After a productive workout, Mesut Süre feels the urge to connect with others in the fitness community and share his progress. He remembers that the fitness app he recently signed up for includes a chat feature where users can exchange tips and advice.
 
-- Feeling motivated, Mesut opens the app and navigates to the chat section. As he scans through his contacts, he spots Fazlı Polat, a fellow fitness enthusiast. Excited to exchange ideas, he taps on Fazlı's name to open the chat window.
+- Feeling motivated, Mesut opens the app and navigates to the search bar. He types "Fazlı Polat" into the search field and quickly finds Fazlı’s profile, a fellow fitness enthusiast he follows. Mesut taps on Fazlı's profile, which displays details about his fitness journey, including recent meal plans and workout routines.
+
+- Impressed by what he sees, Mesut taps the “Message” button on Fazlı’s profile to start a chat.
 
 <pre> Mesut: "Hey Fazlı! I just finished an amazing workout! How about you?" <br>
 -Fazlı: "Hey Mesut! I just tried a new workout and I'm feeling exhausted!" <br>
