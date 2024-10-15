@@ -124,8 +124,8 @@
 
 <details><summary>1.2.6 Profile Page</summary>
 
-- 1.2.6.1 Each user shall have a profile page.
-- 1.2.6.2 Each user shall be able to view other people's profile pages as well as his/her own including their profile information: that user's profile photo, biography, number of followers, point and previous posts. 
+- 1.2.6.1 Each member shall have a profile page.
+- 1.2.6.2 Each member shall be able to view other members’ profile pages as well as his/her own including their profile information: that member's profile photo, biography, number of followers, point and previous posts. 
 
 </details>
 
