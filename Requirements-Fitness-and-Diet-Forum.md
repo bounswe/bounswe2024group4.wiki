@@ -101,6 +101,7 @@
 - 1.2.2.1 Members shall be provided options to create workout programs.
 - 1.2.2.2 Super-members shall be able to add new exercises to the platform
 - 1.2.2.3 Workout programs shall be held portable in the database so that they can be displayed on different pages.
+- 1.2.2.4 Workout program page shall show the results from Exercises API when the user selects the muscle group
 
 
 </details>
