@@ -22,6 +22,8 @@
 
 ### Acceptance Criteria
 
+1.2.2.1 Members shall be provided some options that are retrieved from Api to create exercise programs. 1.2.2.3 The platform should return the corresponding movements of the body part prepared by the user. 1.2.2.4 Super-members should be able to add body movements to the platform.
+
 ### Mockups
 #### Web
 ![image](https://github.com/user-attachments/assets/000484c3-d039-42a4-af70-6544f4e93ff9)
