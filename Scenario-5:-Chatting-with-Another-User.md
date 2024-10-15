@@ -34,7 +34,7 @@
 
 ### Mockups
 #### Web
-
+![image](https://github.com/user-attachments/assets/c98ada5e-8108-425a-a004-b18c016de451)
 
 ***
 #### Mobile
