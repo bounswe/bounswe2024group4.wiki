@@ -18,6 +18,11 @@ Scenario: Alex wants to create a personalized diet plan for a new client who wan
 
 ### Mockups
 #### Web
+![image](https://github.com/user-attachments/assets/a2d8d6f5-d840-4507-a104-5cfcd19f4626)
+![image](https://github.com/user-attachments/assets/9d7d14c7-0194-4760-a20b-6a0c9b402f88)
+![image](https://github.com/user-attachments/assets/d4fa2bc1-a6cc-4fa9-b57a-0e29a020f0f4)
+![image](https://github.com/user-attachments/assets/8776c292-b7bc-4321-9aac-ef917cd7e17c)
+
 ***
 #### Mobile
 ![Scenario 3](https://github.com/user-attachments/assets/4f25b1c4-a943-4ab5-a8ba-1485437fe722)
