@@ -34,6 +34,7 @@
 ### Diagrams
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2024group4/wiki/Sequence-Diagrams:-Fitness-and-Diet-Forum)
 * [Class Diagram](https://github.com/bounswe/bounswe2024group4/wiki/Fitness-App-Class-Diagram)
+* [Use Case Diagrams](https://github.com/bounswe/bounswe2024group4/wiki/Use-Case-Diagrams:-Fitness-and-Diet-Forum)
 
 ## 📞 [Communication Plan](https://github.com/bounswe/bounswe2024group4/wiki/Communication-Plan)
 
