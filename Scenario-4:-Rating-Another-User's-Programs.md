@@ -26,6 +26,9 @@
 
 ### Mockups
 #### Web
+![image](https://github.com/user-attachments/assets/3f3a5606-c55e-4b2e-b2b6-a31e6aaafc74)
+![image](https://github.com/user-attachments/assets/df7636e8-b455-4914-9bec-0a1388ab21a7)
+
 ***
 #### Mobile
 ![JPEG image-41AA-8641-7E-0](https://github.com/user-attachments/assets/32ac6dc4-47a7-42c0-8dd0-8042f7ca0107)
