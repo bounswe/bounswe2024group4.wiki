@@ -107,20 +107,24 @@
 
 <details><summary>1.2.4 Search constraints</summary>
 
+- 1.2.4.1 Search shall return several results for each query.
+- 1.2.4.2 Search should return the possible similar results if cannot achieve to find a successful result.
+
+
 </details>
 
 <details><summary>1.2.5 Posts</summary>
 
 
-- 1.2.5.1 Posts shall support having text, images,diet programs,fitness programs and videos and contain user-curated content.
-- 
+- 1.2.5.1 Posts shall support having text, images,diet programs,fitness programs and contain user-curated content.
+- 1.2.5.2 Posts should have redirections to profile pages of the users who shared the posts.
 
 </details>
 
 <details><summary>1.2.6 Profile Page</summary>
 
 - 1.2.6.1 Each user shall have a profile page.
-- 1.2.6.2 Each user shall be able to view other people's profile pages as well as his/her own including their profile information: that user's profile photo, biography, number of followers and previous posts. 
+- 1.2.6.2 Each user shall be able to view other people's profile pages as well as his/her own including their profile information: that user's profile photo, biography, number of followers, point and previous posts. 
 
 </details>
 
