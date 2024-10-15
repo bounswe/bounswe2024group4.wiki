@@ -13,7 +13,7 @@ sequenceDiagram
 
   alt Success
     Database-->>UserInterface: Success.
-    UserInterface-->>User: Post created successfully.
+    UserInterface-->>User: <successMessage>
   else Failure
     Database-->>UserInterface: <ERR_CODE>
     UserInterface-->>User: <ERR_CODE, errorMessage>
@@ -32,7 +32,7 @@ sequenceDiagram
 
   alt Success
     Database-->>UserInterface: Success.
-    UserInterface-->>User: Post created successfully.
+    UserInterface-->>User: <successMessage>
   else Failure
     Database-->>UserInterface: <ERR_CODE>
     UserInterface-->>User: <ERR_CODE, errorMessage>
