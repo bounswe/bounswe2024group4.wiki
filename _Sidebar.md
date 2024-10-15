@@ -42,7 +42,7 @@
 * [Lab1 Meeting Notes](https://github.com/bounswe/bounswe2024group4/wiki/24.09.2024-%E2%80%90-Lab1-Meeting-Notes)
 * [Lab2 Meeting Notes](https://github.com/bounswe/bounswe2024group4/wiki/01.10.2024-%E2%80%90-Lab2-Meeting-Notes)
 * [Lab3 Meeting Notes](https://github.com/bounswe/bounswe2024group4/wiki/Lab3-Meeting-Notes)
-* [Lab 4 Meeting Notes](https://github.com/bounswe/bounswe2024group4/wiki/Lab-4-Meeting-Notes)
+* [Lab4 Meeting Notes](https://github.com/bounswe/bounswe2024group4/wiki/Lab-4-Meeting-Notes)
 * [General Meeting Notes #1](https://github.com/bounswe/bounswe2024group4/wiki/14.10.2024-%E2%80%90-General-Meeting-Notes-%231)
 
 ## 📝 Lab Reports
