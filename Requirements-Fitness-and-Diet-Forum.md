@@ -112,10 +112,15 @@
 <details><summary>1.2.5 Posts</summary>
 
 
+- 1.2.5.1 Posts shall support having text, images,diet programs,fitness programs and videos and contain user-curated content.
+- 
+
 </details>
 
 <details><summary>1.2.6 Profile Page</summary>
 
+- 1.2.6.1 Each user shall have a profile page.
+- 1.2.6.2 Each user shall be able to view other people's profile pages as well as his/her own including their profile information: that user's profile photo, biography, number of followers and previous posts. 
 
 </details>
 
