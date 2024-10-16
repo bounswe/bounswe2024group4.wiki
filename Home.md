@@ -20,7 +20,11 @@
 ## 🏗️ Project
 ### Requirements
 The requirements of our project Fitness and Diet Forum can be found [here](https://github.com/bounswe/bounswe2024group4/wiki/Requirements-Fitness-and-Diet-Forum)
+
 ### Diagrams
+* [Sequence Diagrams](https://github.com/bounswe/bounswe2024group4/wiki/Sequence-Diagrams:-Fitness-and-Diet-Forum)
+* [Class Diagram](https://github.com/bounswe/bounswe2024group4/wiki/Fitness-App-Class-Diagram)
+* [Use Case Diagrams](https://github.com/bounswe/bounswe2024group4/wiki/Use-Case-Diagrams:-Fitness-and-Diet-Forum)
 
 ### Scenarios
 * [Scenario 1: Login and See a Post](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-1)
