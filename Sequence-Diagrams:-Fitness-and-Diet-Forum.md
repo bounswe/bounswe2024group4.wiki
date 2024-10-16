@@ -116,28 +116,98 @@ sequenceDiagram
 ```mermaid
     sequenceDiagram
     actor U as User
-    
-    U->>+Profile: getProfile(userID)
-    Profile->>Database: getUsername(userID)
-    Database-->> Profile: username
-    Profile->>Database: getEmailAddress(userID)
-    Database-->> Profile: emailAddress
-    Profile->>Database: getProfilePicture(userID)
-    Database-->> Profile: profilePicture
-    Profile->>Database: getBio(userID)
-    Database-->> Profile: bio
+    U->>+UserInterface: getProfile(username)
+    UserInterface->>+Database: getUsername(username)
+    UserInterface->>Database: getEmailAddress(username)
+    UserInterface->>Database: getProfilePicture(username)
+    UserInterface->>Database: getBio(username)
     UserInterface->>Database: getFollowerCount(username)
-    Database-->> UserInterface: followerCount
     UserInterface->>Database: getFollowedCount(username)
-    Database-->> UserInterface: followedCount
     UserInterface->>Database: getFollowers(username)
-    Database-->> UserInterface: followerCount
     UserInterface->>Database: getFollowedUsers(username)
-    Database-->> UserInterface: followedUsers
     UserInterface->>Database: getPosts(username)
-    Database-->> UserInterface: posts
-    Profile-->>U: displayProfile(profileInformation)
+    alt Success
+       Database-->>UserInterface: <OK, data>
+       UserInterface-->>U: displayProfile(data)
+    else Error
+        Database-->>UserInterface: <ERR_CODE, data>
+        UserInterface-->> U: displayProfileWithErr(ERR_CODE, data)
+    end
 ```
-Not done..
 
-## Edit Profile
+## Edit Email Address
+```mermaid
+sequenceDiagram
+    actor U as User
+    U->>+UserInterface: changeEmailAddress(username, newEmailAddress)
+    alt email address is valid
+       UserInterface->>Database: setEmailAddress(username, newEmailAddress)
+       alt Success
+          Database-->>UserInterface: <OK>
+          UserInterface-->>U: <OK, successMessage>
+       else Error
+          Database-->>UserInterface: <ERR_CODE>
+          UserInterface-->>U: <ERR_CODE, failed to update email address>
+       end
+    else email address is invalid
+       UserInterface-->>U: <ERR_CODE, invalid email address format>
+    end
+```
+
+## Edit Profile Picture
+```mermaid
+sequenceDiagram
+    actor U as User
+    U->>+UserInterface: changeProfilePicture(username, newProfilePicture)
+    alt profile picture is valid
+       UserInterface->>Database: setProfilePicture(username, newProfilePicture)
+       alt Success
+          Database-->>UserInterface: <OK>
+          UserInterface-->>U: <OK, profile picture updated successfully>
+       else Error
+          Database-->>UserInterface: <ERR_CODE>
+          UserInterface-->>U: <ERR_CODE, failed to update profile picture>
+       end
+    else profile picture is invalid
+       UserInterface-->>U: <ERR_CODE, invalid profile picture format>
+    end
+```
+
+## Edit Bio
+```mermaid
+sequenceDiagram
+    actor U as User
+    U->>+UserInterface: changeBio(username, newBio)
+    alt bio is valid
+       UserInterface->>Database: setBio(username, newBio)
+       alt Success
+          Database-->>UserInterface: <OK>
+          UserInterface-->>U: <OK, bio updated successfully>
+       else Error
+          Database-->>UserInterface: <ERR_CODE>
+          UserInterface-->>U: <ERR_CODE, failed to update bio>
+       end
+    else bio is invalid
+       UserInterface-->>U: <ERR_CODE, invalid bio format>
+    end
+```
+
+## Edit Password
+```mermaid
+sequenceDiagram
+    actor U as User
+    U->>+UserInterface: changePassword(username, newPassword)
+    alt password is valid
+       UserInterface->>Database: setPassword(username, newPassword)
+       alt Success
+          Database-->>UserInterface: <OK>
+          UserInterface-->>U: <OK, password changed successfully>
+       else Error
+          Database-->>UserInterface: <ERR_CODE>
+          UserInterface-->>U: <ERR_CODE, failed to change password>
+       end
+    else password is invalid
+       UserInterface-->>U: <ERR_CODE, invalid password format>
+    end
+```
+
