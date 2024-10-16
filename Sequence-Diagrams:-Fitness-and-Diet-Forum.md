@@ -477,3 +477,32 @@ sequenceDiagram
         UserInterface-->>User: <ERR_CODE, errorMessage>
     end
  ```
+
+
+
+
+
+ ```mermaid
+sequenceDiagram
+  actor User
+  participant UserInterface
+  participant Database
+  participant NutritionAPI
+
+  User->>+UserInterface: createMeal(foods)
+  UserInterface->>Database: meal(username, foods)
+  alt Success
+    Database-->>UserInterface: Success.
+    UserInterface->>NutritionAPI: nutritional_values(foods)
+    alt Success
+      NutritionAPI-->>UserInterface: Success
+      UserInterface-->>User: <successMessage>
+    else Failure
+      NutritionAPI-->>UserInterface: <ERR_CODE>
+      UserInterface-->>User: <ERR_CODE, errorMessage>
+    end
+  else Failure
+    Database-->>UserInterface: <ERR_CODE>
+    UserInterface-->>User: <ERR_CODE, errorMessage>
+  end
+```
