@@ -390,3 +390,31 @@ sequenceDiagram
 ```
 
 ## Advanced Search
+
+```mermaid
+sequenceDiagram
+    actor User
+    participant UserInterface
+    participant Database
+    participant Filter
+
+    User->>+UserInterface: search(query, filters)
+
+    UserInterface->>Database: search(query)
+    UserInterface->>Filter: apply(filters)  
+    
+    alt Success
+        Database->>Filter:filter(resuls)
+    else Failure
+        Database-->>UserInterface: <ERR_CODE>
+        UserInterface-->>User: <ERR_CODE, errorMessage>
+    end
+
+    alt Success
+        Filter-->>UserInterface: <OK, results>
+        UserInterface-->>User:<results>
+    else Failure
+        Filter-->>UserInterface: <ERR_CODE>
+        UserInterface-->>User: <ERR_CODE, errorMessage>
+    end
+ ```
