@@ -369,6 +369,8 @@ sequenceDiagram
 ```
 
 # Searching
+
+## Default Search
 ```mermaid
 sequenceDiagram
     actor User
@@ -387,3 +389,4 @@ sequenceDiagram
     end
 ```
 
+## Advanced Search
