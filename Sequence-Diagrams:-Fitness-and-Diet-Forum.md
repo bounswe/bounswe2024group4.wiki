@@ -369,5 +369,7 @@ sequenceDiagram
 ```
 
 # Searching
+```mermaid
 
-# Workout Plan
+```
+
