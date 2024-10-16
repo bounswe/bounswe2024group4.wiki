@@ -111,6 +111,74 @@ sequenceDiagram
     end
 ```
 
+
+# Post Interactions
+## Like or Unlike a Post
+```mermaid
+    sequenceDiagram
+    actor User
+    participant Platform
+    participant Post
+    participant Database
+
+    User->>Platform: Log in
+    Platform->>Post: Retrieve post details
+    User->>Platform: Click 'Like' or 'Unlike'
+
+    alt Post is liked
+        Platform->>Post: Add like
+        Post->>Database: Update post with new like count
+        Platform->>User: Show updated like count
+    else Post is unliked
+        Platform->>Post: Remove like
+        Post->>Database: Update post with new like count
+        Platform->>User: Show updated like count
+    end
+```
+## Bookmark or Remove Bookmark from a Post
+```mermaid
+    sequenceDiagram
+    actor User
+    participant Platform
+    participant BookmarkService
+    participant Database
+
+    User->>Platform: Log in
+    Platform->>BookmarkService: Retrieve post details
+    User->>Platform: Click 'Bookmark' or 'Remove Bookmark'
+
+    alt Post is bookmarked
+        Platform->>BookmarkService: Add post to bookmarks
+        BookmarkService->>Database: Update user's bookmark list
+        Platform->>User: Confirm post added to bookmarks
+    else Post is unbookmarked
+        Platform->>BookmarkService: Remove post from bookmarks
+        BookmarkService->>Database: Update user's bookmark list
+        Platform->>User: Confirm post removed from bookmarks
+    end
+
+```
+## Create a Comment
+```mermaid
+    sequenceDiagram
+    actor User
+    participant Platform
+    participant CommentService
+    participant Database
+
+    User->>Platform: Log in
+    Platform->>Post: Retrieve post details
+    User->>Platform: Enter comment text
+    User->>Platform: Click 'Submit Comment'
+    
+    Platform->>CommentService: Validate and store comment
+    CommentService->>Database: Save comment and associate with post
+    Database->>Platform: Confirm comment saved
+    Platform->>User: Show comment under post
+
+```
+
+
 # Account
 ## View Own Profile
 ```mermaid
