@@ -39,6 +39,26 @@ sequenceDiagram
   end
 ```
 
+## Create an Exercise Program
+```mermaid
+
+sequenceDiagram
+  actor User
+  participant UserInterface
+  participant Database
+
+  User->>+UserInterface: createExercise(exercises)
+  UserInterface->>Database: meal(username, exercises)
+
+  alt Success
+    Database-->>UserInterface: Success.
+    UserInterface-->>User: <successMessage>
+  else Failure
+    Database-->>UserInterface: <ERR_CODE>
+    UserInterface-->>User: <ERR_CODE, errorMessage>
+  end
+```
+
 ## Create Food
 !!! not finished yet !!!
 ```mermaid
