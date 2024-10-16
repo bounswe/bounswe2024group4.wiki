@@ -147,10 +147,10 @@ sequenceDiagram
           UserInterface-->>U: <OK, successMessage>
        else Error
           Database-->>UserInterface: <ERR_CODE>
-          UserInterface-->>U: <ERR_CODE, failed to update email address>
+          UserInterface-->>U: <ERR_CODE, "failed to update email address">
        end
     else email address is invalid
-       UserInterface-->>U: <ERR_CODE, invalid email address format>
+       UserInterface-->>U: <ERR_CODE, "invalid email address format">
     end
 ```
 
@@ -163,13 +163,13 @@ sequenceDiagram
        UserInterface->>Database: setProfilePicture(username, newProfilePicture)
        alt Success
           Database-->>UserInterface: <OK>
-          UserInterface-->>U: <OK, profile picture updated successfully>
+          UserInterface-->>U: <OK, successMessage>
        else Error
           Database-->>UserInterface: <ERR_CODE>
-          UserInterface-->>U: <ERR_CODE, failed to update profile picture>
+          UserInterface-->>U: <ERR_CODE, "failed to update profile picture">
        end
     else profile picture is invalid
-       UserInterface-->>U: <ERR_CODE, invalid profile picture format>
+       UserInterface-->>U: <ERR_CODE, "invalid profile picture format">
     end
 ```
 
@@ -182,13 +182,13 @@ sequenceDiagram
        UserInterface->>Database: setBio(username, newBio)
        alt Success
           Database-->>UserInterface: <OK>
-          UserInterface-->>U: <OK, bio updated successfully>
+          UserInterface-->>U: <OK, successMessage>
        else Error
           Database-->>UserInterface: <ERR_CODE>
-          UserInterface-->>U: <ERR_CODE, failed to update bio>
+          UserInterface-->>U: <ERR_CODE, "failed to update bio">
        end
     else bio is invalid
-       UserInterface-->>U: <ERR_CODE, invalid bio format>
+       UserInterface-->>U: <ERR_CODE, "invalid bio format">
     end
 ```
 
@@ -201,13 +201,13 @@ sequenceDiagram
        UserInterface->>Database: setPassword(username, newPassword)
        alt Success
           Database-->>UserInterface: <OK>
-          UserInterface-->>U: <OK, password changed successfully>
+          UserInterface-->>U: <OK, successMessage>
        else Error
           Database-->>UserInterface: <ERR_CODE>
-          UserInterface-->>U: <ERR_CODE, failed to change password>
+          UserInterface-->>U: <ERR_CODE, "failed to change password">
        end
     else password is invalid
-       UserInterface-->>U: <ERR_CODE, invalid password format>
+       UserInterface-->>U: <ERR_CODE, "invalid password format">
     end
 ```
 
