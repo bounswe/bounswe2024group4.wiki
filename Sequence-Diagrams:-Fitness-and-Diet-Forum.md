@@ -90,6 +90,95 @@ sequenceDiagram
   end
 
 ```
+# Deletion Actions
+## Delete a Post
+
+```mermaid
+
+sequenceDiagram
+  actor User
+  participant UserInterface
+  participant Database
+
+  User->>+UserInterface: deletePost(postID)
+  UserInterface->>Database: deletePost(username, postID)
+
+  alt Success
+    Database-->>UserInterface: Post deleted successfully.
+    UserInterface-->>User: <successMessage>
+  else Failure
+    Database-->>UserInterface: <ERR_CODE>
+    UserInterface-->>User: <ERR_CODE, errorMessage>
+  end
+
+```
+
+## Delete a Exercise Program
+
+```mermaid
+
+sequenceDiagram
+  actor User
+  participant UserInterface
+  participant Database
+
+  User->>+UserInterface: deleteExerciseProgram(exerciseProgramID)
+  UserInterface->>Database: deleteExerciseProgram(username, exerciseProgramID)
+
+  alt Success
+    Database-->>UserInterface: Exercise program deleted successfully.
+    UserInterface-->>User: <successMessage>
+  else Failure
+    Database-->>UserInterface: <ERR_CODE>
+    UserInterface-->>User: <ERR_CODE, errorMessage>
+  end
+
+
+```
+
+## Delete a Diet Program 
+
+```mermaid
+
+sequenceDiagram
+  actor User
+  participant UserInterface
+  participant Database
+
+  User->>+UserInterface: deleteDietProgram(dietProgramID)
+  UserInterface->>Database: deleteDietProgram(username, dietProgramID)
+
+  alt Success
+    Database-->>UserInterface: Diet program deleted successfully.
+    UserInterface-->>User: <successMessage>
+  else Failure
+    Database-->>UserInterface: <ERR_CODE>
+    UserInterface-->>User: <ERR_CODE, errorMessage>
+  end
+
+
+```
+
+## Delete a Comment
+
+```mermaid
+sequenceDiagram
+  actor User
+  participant UserInterface
+  participant Database
+
+  User->>+UserInterface: deleteComment(postID, commentID)
+  UserInterface->>Database: deleteComment(username, postID, commentID)
+
+  alt Success
+    Database-->>UserInterface: Comment deleted successfully.
+    UserInterface-->>User: <successMessage>
+  else Failure
+    Database-->>UserInterface: <ERR_CODE>
+    UserInterface-->>User: <ERR_CODE, errorMessage>
+  end
+
+```
 
 
 # User Interactions
