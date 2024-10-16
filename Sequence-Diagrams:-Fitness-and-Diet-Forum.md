@@ -72,3 +72,54 @@ sequenceDiagram
 ```
 
 ## Create an Exercise Program
+
+
+# User Interactions
+## View Profiles
+
+
+## Follow or Unfollow Other Users
+```mermaid
+sequenceDiagram
+    actor User
+    User->>+UserInterface: followUnfollowUser(username)
+    UserInterface->>+ Database: followUnfollowUser(username)
+    alt Success
+       Database-->>UserInterface: <OK, follower_count>
+       UserInterface-->> User: updateFollowers(username, updated_follower_count)
+    else Failure
+        Database-->>UserInterface: <ERR_CODE>
+        UserInterface-->> User: displayErrorMessage(ERR_CODE, errorMessage)
+    end
+```
+
+# Account
+## View Own Profile
+```mermaid
+    sequenceDiagram
+    actor U as User
+    
+    U->>+Profile: getProfile(userID)
+    Profile->>Database: getUsername(userID)
+    Database-->> Profile: username
+    Profile->>Database: getEmailAddress(userID)
+    Database-->> Profile: emailAddress
+    Profile->>Database: getProfilePicture(userID)
+    Database-->> Profile: profilePicture
+    Profile->>Database: getBio(userID)
+    Database-->> Profile: bio
+    UserInterface->>Database: getFollowerCount(username)
+    Database-->> UserInterface: followerCount
+    UserInterface->>Database: getFollowedCount(username)
+    Database-->> UserInterface: followedCount
+    UserInterface->>Database: getFollowers(username)
+    Database-->> UserInterface: followerCount
+    UserInterface->>Database: getFollowedUsers(username)
+    Database-->> UserInterface: followedUsers
+    UserInterface->>Database: getPosts(username)
+    Database-->> UserInterface: posts
+    Profile-->>U: displayProfile(profileInformation)
+```
+Not done..
+
+## Edit Profile
