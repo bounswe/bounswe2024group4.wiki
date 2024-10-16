@@ -370,6 +370,20 @@ sequenceDiagram
 
 # Searching
 ```mermaid
+sequenceDiagram
+    actor User
+    participant UserInterface
+    participant Database
 
+    User->>+UserInterface: search(query)
+    UserInterface->>Database: search(query)
+
+    alt Success
+        Database-->>UserInterface: <OK, results>
+        UserInterface-->>User: <results>
+    else Failure
+        Database-->>UserInterface: <ERR_CODE>
+        UserInterface-->>User: <ERR_CODE, errorMessage>
+    end
 ```
 
