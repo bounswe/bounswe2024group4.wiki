@@ -91,8 +91,6 @@ sequenceDiagram
 
 ```
 
-## Create an Exercise Program
-
 
 # User Interactions
 ## View Profiles
