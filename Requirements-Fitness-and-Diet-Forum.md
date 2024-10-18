@@ -74,6 +74,7 @@
 
 - 1.1.2.4.1 Super-members shall be subject to all the requirements related to members.
 - 1.1.2.4.2 Super-members shall be able to provide exercises to the workout database of the platform.
+- 1.1.2.4.3 Super-members should be able to add new food options to the platform.
 
 </details>
 
@@ -92,16 +93,15 @@
 - 1.2.2.1 Members shall be provided some options that are retrieved from Wikidata to create meals.
 - 1.2.2.2 Diet programs shall be held portable in the database so that they can be displayed on  different pages.
 - 1.2.2.3 The platform should return the nutritional values of the meal prepared by the user.
-- 1.2.2.4 Super-members should be able to add new food options to the platform.
+
 
 </details>
 
 <details><summary>1.2.3 Workout Program</summary>
 
 - 1.2.2.1 Members shall be provided options to create workout programs.
-- 1.2.2.2 Super-members shall be able to add new exercises to the platform
-- 1.2.2.3 Workout programs shall be held portable in the database so that they can be displayed on different pages.
-- 1.2.2.4 Workout program page shall show the results from Exercises API when the user selects the muscle group
+- 1.2.2.2 Workout programs shall be held portable in the database so that they can be displayed on different pages.
+- 1.2.2.3 Workout program page shall show the results from Exercises API when the user selects the muscle group
 
 
 </details>
@@ -125,7 +125,7 @@
 <details><summary>1.2.6 Profile Page</summary>
 
 - 1.2.6.1 Each member shall have a profile page.
-- 1.2.6.2 Each member shall be able to view other members’ profile pages as well as his/her own including their profile information: that member's profile photo, biography, number of followers, point and previous posts. 
+- 1.2.6.2 Each member shall be able to view other members’ profile pages as well as his/her own including their profile information: that member's profile photo, biography, number of followers, rating and previous posts. 
 
 </details>
 
