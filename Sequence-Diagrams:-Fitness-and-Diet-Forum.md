@@ -110,9 +110,10 @@ sequenceDiagram
   else Member 
     UserInterface->>User: <ERR_CODE, errorMessage>
   end
+```
+
 # Deletion Actions
 ## Delete a Post
-```
 
 ```mermaid
 
