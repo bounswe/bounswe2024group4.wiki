@@ -39,6 +39,27 @@ sequenceDiagram
   end
 ```
 
+## Get Exercise List
+
+```mermaid
+sequenceDiagram
+  actor User
+  participant UserInterface
+  participant Database
+  participant ExercisesAPI
+
+  User->>+UserInterface: getExercises(muscles)
+  UserInterface->>ExercisesAPI: getExercises(muscles)
+  
+  alt Success
+    ExercisesAPI->>UserInterface: <OK, exercises>
+    UserInterface->>User: <successMessage>
+  else Failure
+    ExercisesAPI->>UserInterface: <ERR_CODE>
+    UserInterface->>User: <ERR_CODE, errorMessage>
+  end
+```
+
 ## Create an Exercise Program
 ```mermaid
 
@@ -545,5 +566,4 @@ sequenceDiagram
     ExercisesAPI->>UserInterface: <ERR_CODE>
     UserInterface->>User: <ERR_CODE, errorMessage>
   end
-
 ```
