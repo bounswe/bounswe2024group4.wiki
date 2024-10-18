@@ -50,7 +50,6 @@ sequenceDiagram
 
   User->>+UserInterface: getExercises(muscles)
   UserInterface->>Database: getExercises(muscles)
-  UserInterface->>ExercisesAPI: getExercises(muscles)
 
   alt Success
     Database->>UserInterface: <OK, results>
@@ -60,6 +59,7 @@ sequenceDiagram
     UserInterface->>User: <ERR_CODE, errorMessage>
   end
 
+  UserInterface->>ExercisesAPI: getExercises(muscles)
   alt Success
     ExercisesAPI->>UserInterface: <OK, exercises>
     UserInterface->>User: <exercises>
