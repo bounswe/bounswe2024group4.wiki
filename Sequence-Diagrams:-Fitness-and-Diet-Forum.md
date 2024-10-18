@@ -88,10 +88,31 @@ sequenceDiagram
       end
     end
   end
-
 ```
+
+## Create an Exercise
+
+```mermaid
+sequenceDiagram
+  actor User
+  participant UserInterface
+  participant Database
+  User->>+UserInterface: createExercise(exerciseInfo)
+  alt SuperMember
+    UserInterface->>Database: write(exerciseInfo)
+      alt Success
+        Database->>UserInterface: <OK>
+        UserInterface->>User: <successMessage>
+      else Failure
+        Database->>UserInterface: <ERR_CODE>
+        UserInterface->>User: <ERR_CODE, errorMessage>
+      end
+  else Member 
+    UserInterface->>User: <ERR_CODE, errorMessage>
+  end
 # Deletion Actions
 ## Delete a Post
+```
 
 ```mermaid
 
