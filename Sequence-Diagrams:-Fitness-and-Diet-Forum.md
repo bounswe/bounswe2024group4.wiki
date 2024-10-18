@@ -119,16 +119,13 @@ sequenceDiagram
   participant UserInterface
   participant Database
   User->>+UserInterface: createExercise(exerciseInfo)
-  alt SuperMember
-    UserInterface->>Database: write(exerciseInfo)
-      alt Success
-        Database->>UserInterface: <OK>
-        UserInterface->>User: <successMessage>
-      else Failure
-        Database->>UserInterface: <ERR_CODE>
-        UserInterface->>User: <ERR_CODE, errorMessage>
-      end
-  else Member 
+  UserInterface->>Database: write(exerciseInfo)
+
+  alt Success
+    Database->>UserInterface: <OK>
+    UserInterface->>User: <successMessage>
+  else Failure
+    Database->>UserInterface: <ERR_CODE>
     UserInterface->>User: <ERR_CODE, errorMessage>
   end
 ```
