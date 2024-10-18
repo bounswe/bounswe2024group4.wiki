@@ -49,11 +49,20 @@ sequenceDiagram
   participant ExercisesAPI
 
   User->>+UserInterface: getExercises(muscles)
+  UserInterface->>Database: getExercises(muscles)
   UserInterface->>ExercisesAPI: getExercises(muscles)
-  
+
+  alt Success
+    Database->>UserInterface: <OK, results>
+    UserInterface->>User: <results>
+  else Failure
+    Database->>UserInterface: <ERR_CODE>
+    UserInterface->>User: <ERR_CODE, errorMessage>
+  end
+
   alt Success
     ExercisesAPI->>UserInterface: <OK, exercises>
-    UserInterface->>User: <successMessage>
+    UserInterface->>User: <exercises>
   else Failure
     ExercisesAPI->>UserInterface: <ERR_CODE>
     UserInterface->>User: <ERR_CODE, errorMessage>
