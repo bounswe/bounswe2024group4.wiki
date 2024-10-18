@@ -518,7 +518,10 @@ sequenceDiagram
   
   alt Success
     ExercisesAPI->>UserInterface: <OK, exercise_lists>
+    UserInterface->>User: <successMessage>
   else Failure
     ExercisesAPI->>UserInterface: <ERR_CODE>
+    UserInterface->>User: <ERR_CODE, errorMessage>
   end
+
 ```
