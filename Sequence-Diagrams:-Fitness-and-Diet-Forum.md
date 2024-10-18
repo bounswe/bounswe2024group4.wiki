@@ -521,15 +521,4 @@ sequenceDiagram
   else Failure
     ExercisesAPI->>UserInterface: <ERR_CODE>
   end
-
-  User->>+UserInterface: createExercise(exercises)
-  UserInterface->>Database: workout(username, exercises)
-
-  alt Success
-    Database-->>UserInterface: Success.
-    UserInterface-->>User: <successMessage>
-  else Failure
-    Database-->>UserInterface: <ERR_CODE>
-    UserInterface-->>User: <ERR_CODE, errorMessage>
-  end
 ```
