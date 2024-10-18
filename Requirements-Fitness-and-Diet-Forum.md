@@ -47,7 +47,7 @@
 
 <details><summary>1.1.2.2 Account</summary>
 
-- 1.1.2.2.1 Members shall be able to see and edit their account information (username, e-mail, password, profile picture, name, surname, biography, leaderboard ranking, leaderboard points etc.)
+- 1.1.2.2.1 Members shall be able to see and edit their account information (username, e-mail, password, profile picture, name, surname, biography etc.)
 - 1.1.2.2.2 Members should be able to block and unblock other members.
 - 1.1.2.2.3 Members should be able to make other members unfollow them.
 
