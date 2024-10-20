@@ -184,4 +184,14 @@ Hi, I am Talha, a fourth-year computer engineering student. I am interested in m
 | Created mockups (mobile) for scenarios | Deliverable | 4 Hours | [Issue #336](https://github.com/bounswe/bounswe2024group4/issues/336) |
 </details>
 
+<details>
+  <summary>Week 3</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Attended weekly meeting | Meeting | 1.5 Hours | - |
+| Searched about Django and reviewed the backend part of last year's project  | Research | 2.5 Hours | - |
+| Implemented sign-up, login and sign-out functionalities | Implementation | 4 Hours | - |
+</details>
+
 </details>
