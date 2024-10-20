@@ -78,7 +78,7 @@ sequenceDiagram
   participant Database
 
   User->>+UserInterface: createExercise(exercises)
-  UserInterface->>Database: meal(username, exercises)
+  UserInterface->>Database: exercise(username, exercises)
 
   alt Success
     Database-->>UserInterface: Success.
@@ -105,8 +105,8 @@ sequenceDiagram
     Database-->>UserInterface: <ERR_CODE, errorMessage>.
     UserInterface->>WikidataAPI: requestFood(foodName)
     alt Failure
-      WikidataAPI-->>User: <ERR_CODE, foodNotFoundMessage>
-      UserInterface-->>UserInterface: <ERR_CODE, foodNotFoundMessage>
+      WikidataAPI-->>UserInterface: <ERR_CODE, foodNotFoundMessage>
+      UserInterface-->>User: <ERR_CODE, foodNotFoundMessage>
       User->>UserInterface: uploadFoodPhoto(foodName, image)
       UserInterface->>Database: uploadFoodPhoto(foodName, image)
       alt Failure
@@ -116,6 +116,42 @@ sequenceDiagram
         Database-->>UserInterface: <successMessage>
         UserInterface-->>User: <successMessage>
       end
+    else Success
+      WikidataAPI-->>UserInterface: <foodName, image>
+      UserInterface-->>User: <foodName, image>
+      UserInterface->>Database: saveFoodPhoto(foodName, image)
+      alt Failure
+        Database-->>UserInterface: <ERR_CODE, errorMessage>
+        UserInterface-->>User: <errorMessage>
+      else Success
+        Database-->>UserInterface: <successMessage>
+        UserInterface-->>User: <successMessage>
+      end
+    end
+    UserInterface->>Edamam Nutrition API: requestFood(foodName)
+    alt Failure
+      Edamam Nutrition API-->>UserInterface: <ERR_CODE, foodNotFoundMessage>
+      UserInterface-->>User: <ERR_CODE, foodNotFoundMessage>
+      User->>UserInterface: uploadFoodInfo(foodName, recipeLink, ingredients, nutritionInfo)
+      UserInterface->>Database: uploadFoodInfo(foodName, recipeLink, ingredients, nutritionInfo)
+      alt Failure
+        Database-->>UserInterface: <ERR_CODE, errorMessage>
+        UserInterface-->>User: <errorMessage>
+      else Success
+        Database-->>UserInterface: <successMessage>
+        UserInterface-->>User: <successMessage>
+      end
+    else Success
+      Edamam Nutrition API-->>UserInterface: <foodName, recipeLink, ingredients, nutritionInfo>
+      UserInterface-->>User: <foodName, recipeLink, ingredients, nutritionInfo>
+      UserInterface->>Database: saveFoodInfo(foodName, recipeLink, ingredients, nutritionInfo)
+        alt Failure
+          Database-->>UserInterface: <ERR_CODE, errorMessage>
+          UserInterface-->>User: <errorMessage>
+        else Success
+          Database-->>UserInterface: <successMessage>
+          UserInterface-->>User: <successMessage>
+        end
     end
   end
 ```
