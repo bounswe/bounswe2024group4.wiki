@@ -89,8 +89,7 @@ sequenceDiagram
   end
 ```
 
-## Create Food
-!!! not finished yet !!!
+## Create Food in a Meal
 ```mermaid
 
 sequenceDiagram
@@ -106,7 +105,8 @@ sequenceDiagram
     Database-->>UserInterface: <ERR_CODE, errorMessage>.
     UserInterface->>WikidataAPI: requestFood(foodName)
     alt Failure
-      UserInterface-->>User: <ERR_CODE, foodNotFoundMessage>
+      WikidataAPI-->>User: <ERR_CODE, foodNotFoundMessage>
+      UserInterface-->>UserInterface: <ERR_CODE, foodNotFoundMessage>
       User->>UserInterface: uploadFoodPhoto(foodName, image)
       UserInterface->>Database: uploadFoodPhoto(foodName, image)
       alt Failure
