@@ -2,7 +2,7 @@
 _**Where?**_ \
 &nbsp;&nbsp;&nbsp; Zoom\
 _**When?**_ \
-&nbsp;&nbsp;&nbsp; 21.10.2024 19.00 - 19.45-- \
+&nbsp;&nbsp;&nbsp; 21.10.2024 19.00 - 19.45 \
 _**Notes by:**_ \
 &nbsp;&nbsp;&nbsp; Zeynep Buse Aydin
 ## Attendees
