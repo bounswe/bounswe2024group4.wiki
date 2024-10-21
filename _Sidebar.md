@@ -39,17 +39,18 @@
 ## 📞 [Communication Plan](https://github.com/bounswe/bounswe2024group4/wiki/Communication-Plan)
 
 ## 📝 Meeting Notes
-* [Lab1 Meeting Notes](https://github.com/bounswe/bounswe2024group4/wiki/24.09.2024-%E2%80%90-Lab1-Meeting-Notes)
-* [Lab2 Meeting Notes](https://github.com/bounswe/bounswe2024group4/wiki/01.10.2024-%E2%80%90-Lab2-Meeting-Notes)
-* [Lab3 Meeting Notes](https://github.com/bounswe/bounswe2024group4/wiki/Lab3-Meeting-Notes)
+* [General Meeting Notes #2](https://github.com/bounswe/bounswe2024group4/wiki/General-Meeting-Notes-%232)
 * [Lab4 Meeting Notes](https://github.com/bounswe/bounswe2024group4/wiki/Lab-4-Meeting-Notes)
 * [General Meeting Notes #1](https://github.com/bounswe/bounswe2024group4/wiki/14.10.2024-%E2%80%90-General-Meeting-Notes-%231)
+* [Lab3 Meeting Notes](https://github.com/bounswe/bounswe2024group4/wiki/Lab3-Meeting-Notes)
+* [Lab2 Meeting Notes](https://github.com/bounswe/bounswe2024group4/wiki/01.10.2024-%E2%80%90-Lab2-Meeting-Notes)
+* [Lab1 Meeting Notes](https://github.com/bounswe/bounswe2024group4/wiki/24.09.2024-%E2%80%90-Lab1-Meeting-Notes)
 
 ## 📝 Lab Reports
-* [Lab1 Report](https://github.com/bounswe/bounswe2024group4/wiki/Lab1-Report)
-* [Lab2 Report](https://github.com/bounswe/bounswe2024group4/wiki/Lab2-Report)
-* [Lab3 Report](https://github.com/bounswe/bounswe2024group4/wiki/Lab3-Report)
 * [Lab4 Report](https://github.com/bounswe/bounswe2024group4/wiki/Lab-4-Report)
+* [Lab3 Report](https://github.com/bounswe/bounswe2024group4/wiki/Lab3-Report)
+* [Lab2 Report](https://github.com/bounswe/bounswe2024group4/wiki/Lab2-Report)
+* [Lab1 Report](https://github.com/bounswe/bounswe2024group4/wiki/Lab1-Report)
 
 
 
