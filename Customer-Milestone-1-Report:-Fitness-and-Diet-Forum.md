@@ -46,33 +46,50 @@ The table below displays these requirements regarding on which department the re
 <details><summary>1.1.2.1 Authentication</summary>
 
 - 1.1.2.1.1 Members shall be able to log-in to their account by providing their username and password.
+
+</details>
+
+<details><summary>1.1.2.3 Member activities</summary>
 - 1.1.2.3.3 Members shall be able to create diet and workout programs by combining options provided by the platform.
 - 1.1.2.3.5 Members shall be able to view other members' posts.
 - 1.1.2.3.6 Members shall be able to comment on posts.
 - 1.1.2.3.7 Members shall be able to like and unlike posts.
 - 1.1.2.3.13 Members shall be able to bookmark and unbookmark content.
-
 </details>
 
+<details><summary>1.1.2.4 Super-member activities</summary>
 - 1.1.2.4.1 Super-members shall be subject to all the requirements which are related to members.
 - 1.1.2.4.3 Super-members should be able to provide new food options to the food database of the platform.
+</details>
 
+<details><summary>1.2.1 Main page</summary>
 - 1.2.1.1 Main page shall display the latests contents created by the users followed.
 - 1.2.1.2 Main page shall be able to be scrolled to display older content.
+</details>
 
+<details><summary>1.2.2 Diet program/Meal</summary>
 - 1.2.2.3 The platform shall return the nutritional values of foods which shall be retrieved from the Edamam Nutrition API.
 - 1.2.2.4 The platform shall provide links to recipes of foods which shall be retrieved from the Edamam Nutrition API.
+</details>
 
+<details><summary>1.2.3 Workout program</summary>
 - 1.2.3.1 Members shall be provided muscle options to combine in their workout program.
 - 1.2.3.2 Members shall be provided exercise options for the muscles they have chosen which shall be retrieved from the Ninjas Exercises API and platform database to create exercise programs.
+</details>
 
+<details><summary>1.2.5 Posts</summary>
 - 1.2.5.1 Posts shall support having text, images, diet programs, workout programs and contain user-curated content.
+</details>
 
+<details><summary>2.1 Accessibility & Availability</summary>
 - 2.1.1 The platform shall be available in English.
 - 2.1.2 The platform shall support UTF-8 character encoding to accommodate a wide range of characters and symbols.
+</details>
 
+<details><summary>2.7 Compatibility</summary>
 - 2.7.1 The platform’s web interface shall be compatible with the latest versions of major browsers including Chrome, Firefox, Safari, and Edge.
 - 2.7.2 The Android application shall support Android 13.0 and above.
+</details>
 
 | Backend   | Web   | Mobile   |
 |-----------|-----------|-----------|
