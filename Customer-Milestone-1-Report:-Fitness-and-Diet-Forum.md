@@ -1,17 +1,18 @@
+## Deliverables
 
-### Software Requirements Specification
+* [Software Requirements Specification](https://github.com/bounswe/bounswe2024group4/wiki/Requirements-Fitness-and-Diet-Forum)
 
-### Software Design (UML diagrams)
+* Software Design (UML diagrams)
 
-### Scenarios and Mockups
+* Scenarios and Mockups
 
-### Project Plan 
+* Project Plan 
 
-### Communication Plan
+* Communication Plan
 
-### Responsibility Assignment Matrix
+* Responsibility Assignment Matrix
 
-### Weekly reports and any additional meeting notes
+* Weekly reports and any additional meeting notes
 
 
 ## Milestone Review
