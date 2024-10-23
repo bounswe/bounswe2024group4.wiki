@@ -36,8 +36,14 @@
 The requirements addressed in the milestone are listed below.
 The table below displays these requirements regarding on which department the relevant requirement is met.
 
+<details><summary>1.1.1.1 Guest activities</summary>
+
 - 1.1.1.1.1 Guests shall be able to see only the log-in and sign-up pages.
 - 1.1.1.1.2 Guests shall be able to sign-up to the platform with an e-mail address, unique username and a password that contains at least 8 characters which includes at least 1 special character, 1 numerical figure, 1 uppercase letter and 1 lowercase letter.
+
+<details>
+
+<details><summary>1.1.2.1 Authentication</summary>
 
 - 1.1.2.1.1 Members shall be able to log-in to their account by providing their username and password.
 - 1.1.2.3.3 Members shall be able to create diet and workout programs by combining options provided by the platform.
@@ -46,6 +52,7 @@ The table below displays these requirements regarding on which department the re
 - 1.1.2.3.7 Members shall be able to like and unlike posts.
 - 1.1.2.3.13 Members shall be able to bookmark and unbookmark content.
 
+<details>
 - 1.1.2.4.1 Super-members shall be subject to all the requirements which are related to members.
 - 1.1.2.4.3 Super-members should be able to provide new food options to the food database of the platform.
 
