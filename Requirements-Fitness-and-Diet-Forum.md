@@ -6,7 +6,9 @@
 - Super-members: Users that have some privileges based on some criteria.
 - Post: One kind of content that is created by the members which is text-focused but can also include images, workout and diet programs.
 - Workout program: User-generated workout routines by combining some exercises and providing repetition numbers.
-- Diet program: User-generated diets which may or not include multiple meals for different times of the day
+- Diet program: User-generated diets which may or not include multiple meals for different times of the day.
+- Meal: Combination of food which are planned to be eaten together at once
+- Food: Single foods which have to combined to create meals.
 - Like: A feature that makes the members easily state that they have appreciated the relevant post.
 - Bookmark: A feature that makes the members able to store the post they want to revisit later.
 - Comment: Responses given by users to the posts on the platform.
