@@ -22,7 +22,7 @@
 
 #### 1.1.1 Guest Requirements
 
-<details><summary>1.1.1.1 Guest Activities</summary>
+<details><summary>1.1.1.1 Guest activities</summary>
 
 - 1.1.1.1.1 Guests shall be able to see only the log-in and sign-up pages.
 - 1.1.1.1.2 Guests shall be able to sign-up to the platform with an e-mail address, unique username and a password that contains at least 8 characters which includes at least 1 special character, 1 numerical figure, 1 uppercase letter and 1 lowercase letter.
@@ -47,9 +47,10 @@
 
 <details><summary>1.1.2.2 Account</summary>
 
-- 1.1.2.2.1 Members shall be able to see and edit their account information (username, e-mail, password, profile picture, name, surname, biography etc.)
+- 1.1.2.2.1 Members shall be able to see and edit their account information (username, e-mail, password, profile picture, name, surname, biography)
 - 1.1.2.2.2 Members should be able to block and unblock other members.
 - 1.1.2.2.3 Members should be able to make other members unfollow them.
+- 1.1.2.2.4 Members should be able to keep their body measurements privately in their profiles.
 
 </details>
 <details><summary>1.1.2.3 Member activities</summary>
@@ -68,13 +69,16 @@
 - 1.1.2.3.12 Members shall be able to follow and unfollow other members.
 - 1.1.2.3.13 Members shall be able to bookmark and unbookmark content.
 - 1.1.2.3.14 Members shall be able make advanced searches using filters provided by the platform.
+- 1.1.2.3.15 Members should be provided statistics like BMI
+- 1.1.2.3.15 Members should be able to track of the change in their body measurements from the platform.
+- 1.1.2.3.16 Members should be able to track their gym progress from the platform.
 
 </details>
 <details><summary>1.1.2.4 Super-member activities</summary>
 
-- 1.1.2.4.1 Super-members shall be subject to all the requirements related to members.
-- 1.1.2.4.2 Super-members shall be able to provide exercises to the workout database of the platform.
-- 1.1.2.4.3 Super-members should be able to add new food options to the platform.
+- 1.1.2.4.1 Super-members shall be subject to all the requirements which are related to members.
+- 1.1.2.4.2 Super-members shall be able to provide exercise options to the workout database of the platform.
+- 1.1.2.4.3 Super-members should be able to provide new food options to the food database of the platform.
 
 </details>
 
@@ -82,56 +86,59 @@
 
 <details><summary>1.2.1 Main page</summary>
 
-- 1.2.1.1 Main page shall display content created by the users followed.
-- 1.2.1.2 Main page shall be able to a be scrolled to display older content.
+- 1.2.1.1 Main page shall display the latests contents created by the users followed.
+- 1.2.1.2 Main page shall be able to be scrolled to display older content.
 - 1.2.1.3 Main page shall include relevant buttons to make users able to access other pages.
 
 </details>
 
-<details><summary>1.2.2 Diet Program</summary>
+<details><summary>1.2.2 Diet program/Meal</summary>
 
-- 1.2.2.1 Members shall be provided some options that are retrieved from Wikidata to create meals.
+- 1.2.2.1 Members shall be provided food options which shall be retrieved from the Edamam Nutrition API and platform database to create diet programs.
 - 1.2.2.2 Diet programs shall be held portable in the database so that they can be displayed on  different pages.
-- 1.2.2.3 The platform should return the nutritional values of the meal prepared by the user.
-
+- 1.2.2.3 The platform shall return the nutritional values of foods which shall be retrieved from the Edamam Nutrition API.
+- 1.2.2.4 The platform shall provide links to recipes of foods which shall be retrieved from the Edamam Nutrition API.
+- 1.2.2.5 The platform shall display images of foods which shall be retrieved from the Wikidata API.
+- 1.2.2.6 The platform database of foods shall include the food options provided by the super-members.
 
 </details>
 
-<details><summary>1.2.3 Workout Program</summary>
+<details><summary>1.2.3 Workout program</summary>
 
-- 1.2.2.1 Members shall be provided options to create workout programs.
-- 1.2.2.2 Workout programs shall be held portable in the database so that they can be displayed on different pages.
-- 1.2.2.3 Workout program page shall show the results from Exercises API when the user selects the muscle group
-
+- 1.2.3.1 Members shall be provided muscle options to combine in their workout program.
+- 1.2.3.2 Members shall be provided exercise options for the muscles they have chosen which shall be retrieved from the Ninjas Exercises API and platform database to create exercise programs.
+- 1.2.3.3 Members shall be provided with the difficulty level and instructions of the exercise options which shall be retrieved from the Ninjas Exercises API and platform database to create exercise programs.
+- 1.2.3.4 Workout programs shall be held portable in the database so that they can be displayed on different pages.
+- 1.2.3.5 The platform database of exercises shall include the exercise options provided by the super-members.
 
 </details>
 
 <details><summary>1.2.4 Search constraints</summary>
 
 - 1.2.4.1 Search shall return several results for each query.
-- 1.2.4.2 Search should return the possible similar results if cannot achieve to find a successful result.
-
+- 1.2.4.2 Search shall return posts, workout programs, meals and users.
+- 1.2.4.3 Search shall provide users filters to narrow their search domain down.
+- 1.2.4.4 Search should return the possible similar results.
 
 </details>
 
 <details><summary>1.2.5 Posts</summary>
 
-
-- 1.2.5.1 Posts shall support having text, images,diet programs,fitness programs and contain user-curated content.
+- 1.2.5.1 Posts shall support having text, images, diet programs, workout programs and contain user-curated content.
 - 1.2.5.2 Posts should have redirections to profile pages of the users who shared the posts.
 
 </details>
 
-<details><summary>1.2.6 Profile Page</summary>
+<details><summary>1.2.6 Profile page</summary>
 
 - 1.2.6.1 Each member shall have a profile page.
-- 1.2.6.2 Each member shall be able to view other members’ profile pages as well as his/her own including their profile information: that member's profile photo, biography, number of followers, rating and previous posts. 
+- 1.2.6.2 Each member shall be able to view other members’ profile pages as well as his/her own including their profile information: that member's profile photo, biography, number of followers, rating, previous posts, workout and diet programs. 
 
 </details>
 
 ## 2. Non-functional requirements
 
-<details><summary>2.1 Accessibility & Availability </summary>
+<details><summary>2.1 Accessibility & Availability</summary>
 
 - 2.1.1 The platform shall be available in English.
 - 2.1.2 The platform shall support UTF-8 character encoding to accommodate a wide range of characters and symbols.
@@ -139,7 +146,7 @@
 
 </details>
 
-<details><summary>2.2 Performance & Reliability </summary>
+<details><summary>2.2 Performance & Reliability</summary>
 
 - 2.2.1 The platform shall support at least 150.000 user accounts without performance degradation.
 - 2.2.2 The system shall respond to user requests within at most 4 seconds under normal operating conditions.
@@ -147,7 +154,7 @@
 
 </details>
 
-<details><summary>2.3 Privacy </summary>
+<details><summary>2.3 Privacy</summary>
 
 - 2.3.1 The platform shall adhere to data protection regulations defined by the General Data Protection Regulation (GDPR) and the Turkish Personal Data Protection Law (KVKK).
 - 2.3.2 Users must be presented with and actively accept the Privacy Policy and User Agreement before account creation or data processing.
@@ -155,7 +162,7 @@
 
 </details>
 
-<details><summary>2.4 Security </summary>
+<details><summary>2.4 Security</summary>
 
 - 2.4.1 The platform shall exclusively use the HTTPS protocol for all data transmissions.
 - 2.4.2 The platform shall comply with modern Secure Sockets Layer (SSL) requirements, including obtaining SSL certificates from Let's Encrypt.
@@ -163,7 +170,7 @@
 
 </details>
 
-<details><summary>2.5 Scalability </summary>
+<details><summary>2.5 Scalability</summary>
 
 - 2.5.1 The platform shall be designed to scale horizontally to handle increased load by adding more servers as needed without significant downtime.
 - 2.5.2 The database shall employ scalable structures and indexing strategies to facilitate quick data retrieval even as the dataset grows to 5 terabytes of data.
@@ -171,7 +178,7 @@
 
 </details>
 
-<details><summary>2.6 Maintainability </summary>
+<details><summary>2.6 Maintainability</summary>
 
 - 2.6.1 The codebase shall adhere to coding standarts of the languages used to ensure readability and ease of maintenance.
 - 2.6.2 The platform shall be designed using a modular architecture to simplify updates and maintenance.
@@ -179,7 +186,7 @@
 
 </details>
 
-<details><summary>2.7 Compatibility </summary>
+<details><summary>2.7 Compatibility</summary>
 
 - 2.7.1 The platform’s web interface shall be compatible with the latest versions of major browsers including Chrome, Firefox, Safari, and Edge.
 - 2.7.2 The Android application shall support Android 13.0 and above.
