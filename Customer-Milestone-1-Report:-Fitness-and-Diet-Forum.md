@@ -34,5 +34,51 @@
 
 ### The requirements addressed in this milestone.
 
+The requirements addressed in the milestone are listed below.
+The table below displays these requirements regarding on which department the relevant requirement is met.
+
+- 1.1.1.1.1 Guests shall be able to see only the log-in and sign-up pages.
+- 1.1.1.1.2 Guests shall be able to sign-up to the platform with an e-mail address, unique username and a password that contains at least 8 characters which includes at least 1 special character, 1 numerical figure, 1 uppercase letter and 1 lowercase letter.
+
+- 1.1.2.1.1 Members shall be able to log-in to their account by providing their username and password.
+- 1.1.2.3.3 Members shall be able to create diet and workout programs by combining options provided by the platform.
+- 1.1.2.3.5 Members shall be able to view other members' posts.
+- 1.1.2.3.6 Members shall be able to comment on posts.
+- 1.1.2.3.7 Members shall be able to like and unlike posts.
+- 1.1.2.3.13 Members shall be able to bookmark and unbookmark content.
+
+- 1.1.2.4.1 Super-members shall be subject to all the requirements which are related to members.
+- 1.1.2.4.3 Super-members should be able to provide new food options to the food database of the platform.
+
+- 1.2.1.1 Main page shall display the latests contents created by the users followed.
+- 1.2.1.2 Main page shall be able to be scrolled to display older content.
+
+- 1.2.2.3 The platform shall return the nutritional values of foods which shall be retrieved from the Edamam Nutrition API.
+- 1.2.2.4 The platform shall provide links to recipes of foods which shall be retrieved from the Edamam Nutrition API.
+
+- 1.2.3.1 Members shall be provided muscle options to combine in their workout program.
+- 1.2.3.2 Members shall be provided exercise options for the muscles they have chosen which shall be retrieved from the Ninjas Exercises API and platform database to create exercise programs.
+
+- 1.2.5.1 Posts shall support having text, images, diet programs, workout programs and contain user-curated content.
+
+- 2.1.1 The platform shall be available in English.
+- 2.1.2 The platform shall support UTF-8 character encoding to accommodate a wide range of characters and symbols.
+
+- 2.7.1 The platform’s web interface shall be compatible with the latest versions of major browsers including Chrome, Firefox, Safari, and Edge.
+- 2.7.2 The Android application shall support Android 13.0 and above.
+
+| Backend   | Web   | Mobile   |
+|------------|------------|------------|
+| Row 1 Col 1| Row 1 Col 2| Row 1 Col 3|
+| Row 2 Col 1| Row 2 Col 2| Row 2 Col 3|
+| Row 3 Col 1| Row 3 Col 2| Row 3 Col 3|
+| Row 4 Col 1| Row 4 Col 2| Row 4 Col 3|
+| Row 5 Col 1| Row 5 Col 2| Row 5 Col 3|
+| Row 6 Col 1| Row 6 Col 2| Row 6 Col 3|
+| Row 7 Col 1| Row 7 Col 2| Row 7 Col 3|
+| Row 8 Col 1| Row 8 Col 2| Row 8 Col 3|
+| Row 9 Col 1| Row 9 Col 2| Row 9 Col 3|
+| Row 10 Col 1| Row 10 Col 2| Row 10 Col 3|
+
 ### Individual contributions.
 
