@@ -65,9 +65,9 @@
 - 1.1.2.3.9 Members shall be able to semantically search for posts, users, workout and diet programs.
 - 1.1.2.3.10 Members shall be able to rank other users for the leaderboard.
 - 1.1.2.3.11 Members shall be able to receive super-member privileges based on their leaderboard rankings.
-- 1.1.2.3.12 Members should be able to follow and unfollow other members.
-- 1.1.2.3.13 Members should be able to bookmark and unbookmark posts.
-- 1.1.2.3.14 Members should be able make advanced searches using filters provided by the platform.
+- 1.1.2.3.12 Members shall be able to follow and unfollow other members.
+- 1.1.2.3.13 Members shall be able to bookmark and unbookmark content.
+- 1.1.2.3.14 Members shall be able make advanced searches using filters provided by the platform.
 
 </details>
 <details><summary>1.1.2.4 Super-member activities</summary>
