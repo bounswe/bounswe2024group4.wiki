@@ -35,12 +35,12 @@
 <details><summary>1.1.2.1 Authentication</summary>
 
 - 1.1.2.1.1 Members shall be able to log-in to their account by providing their username and password.
-- 1.1.2.1.2 Members shall be able to reset their password by providing their username or e-mail address and proving that they have access to their e-mail account.
-- 1.1.2.1.3 Members shall be able to change their username to another untaken username when they are logged in.
-- 1.1.2.1.4 Members shall be able to change their e-mail address when they are logged in.
-- 1.1.2.1.5 Members shall be able to change their password when they are logged in.
-- 1.1.2.1.6 Members shall be able to log-out from the platform.
-- 1.1.2.1.7 Members shall get feedback that specifies the problem when they make unsuccessful log-in attempts.
+- 1.1.2.1.2 Members shall be able to change their username to another untaken username when they are logged in.
+- 1.1.2.1.3 Members shall be able to change their e-mail address when they are logged in.
+- 1.1.2.1.4 Members shall be able to change their password when they are logged in.
+- 1.1.2.1.5 Members shall be able to log-out from the platform.
+- 1.1.2.1.6 Members shall get feedback that specifies the problem when they make unsuccessful log-in attempts.
+- 1.1.2.1.7 Members should be able to reset their password by providing their username or e-mail address and proving that they have access to their e-mail account.
 - 1.1.2.1.8 Members should be able to delete their account.
 
 </details>
