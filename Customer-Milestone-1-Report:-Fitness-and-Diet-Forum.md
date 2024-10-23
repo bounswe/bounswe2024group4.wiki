@@ -4,7 +4,6 @@
 
 * Software Design (UML diagrams)
 
-
 * Scenarios and Mockups
 
 * Project Plan 
@@ -68,17 +67,22 @@ The table below displays these requirements regarding on which department the re
 - 2.7.2 The Android application shall support Android 13.0 and above.
 
 | Backend   | Web   | Mobile   |
-|------------|------------|------------|
-| Row 1 Col 1| Row 1 Col 2| Row 1 Col 3|
-| Row 2 Col 1| Row 2 Col 2| Row 2 Col 3|
-| Row 3 Col 1| Row 3 Col 2| Row 3 Col 3|
-| Row 4 Col 1| Row 4 Col 2| Row 4 Col 3|
-| Row 5 Col 1| Row 5 Col 2| Row 5 Col 3|
-| Row 6 Col 1| Row 6 Col 2| Row 6 Col 3|
-| Row 7 Col 1| Row 7 Col 2| Row 7 Col 3|
-| Row 8 Col 1| Row 8 Col 2| Row 8 Col 3|
-| Row 9 Col 1| Row 9 Col 2| Row 9 Col 3|
-| Row 10 Col 1| Row 10 Col 2| Row 10 Col 3|
+|-----------|-----------|-----------|
+| 1.1.1.1.1 | 1.1.2.3.3* | 1.1.2.3.3* |
+| 1.1.1.1.2 | 1.1.2.3.5 | 1.1.2.3.5 |
+| 1.1.2.1.1 | 1.1.2.3.6 | 1.1.2.4.1 |
+| 1.1.2.3.3* | 1.1.2.3.7 | 1.2.1.1 |
+| 1.1.2.4.1 | 1.1.2.3.13 | 1.2.3.1 |
+| 1.2.3.1 | 1.1.2.4.1 | 1.2.3.2 |
+| 1.2.3.2 | 1.1.2.4.3 | 1.2.5.1 |
+| 2.1.1 | 1.2.1.1 | 2.1.1 |
+| 2.1.2 | 1.2.1.2 | 2.1.2 |
+|  | 1.2.2.3 | 2.7.2 |
+|  | 1.2.2.4 |  |
+|  | 1.2.5.1 |  |
+|  | 2.1.1 |  |
+|  | 2.1.2 |  |
+|  | 2.7.1 |  |
 
 ### Individual contributions.
 
