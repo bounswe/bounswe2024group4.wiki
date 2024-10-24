@@ -44,6 +44,9 @@
 ### A pre-release version of your software (see section below)
 
 ### A summary of the project status and any changes that are planned for moving forward.
+We are developing a fitness and diet forum targeting fitness enthusiasts. So far, we have created scenarios and mockups, defined our requirements, and in the design phase, we have developed sequence diagrams, class diagrams, and use case diagrams. In the implementation phase, we have initialized our frontend, backend and mobile parts. Then, we have successfully implemented our distinguishing features—meal creation and exercise program creation—meal creation on the web and exercise program creation on mobile.
+
+Next, we will implement standard forum features such as login and profile functionalities. Following that, we’ll integrate APIs to assist with meal and exercise program creation. We plan to expand our exercise pool with more comprehensive exercises like cardio. We’re also considering adding a tracking mechanism for both exercises and meals, a feature to demonstrate or explain how exercises are performed, and improvements to make the meal-adding process easier for super users.
 
 ### A summary of the customer feedback and reflections.
 
