@@ -8,8 +8,7 @@
 - [Use Case Diagrams](https://github.com/bounswe/bounswe2024group4/wiki/Use-Case-Diagrams:-Fitness-and-Diet-Forum)
 - [Class Diagram](https://github.com/bounswe/bounswe2024group4/wiki/Fitness-App-Class-Diagram)
 
-
-### Scenarios and Mockups
+### Scenarios and Mockups
 
 - [Scenario 1: Logging in and Seeing Posts](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-1)
 - [Scenario 2: Posting an Exercise Program](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-2)
