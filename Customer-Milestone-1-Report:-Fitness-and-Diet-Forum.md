@@ -16,7 +16,7 @@
 - [Scenario 4: Rating Another User's Programs](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-4:-Rating-Another-User's-Programs)
 - [Scenario 5: Chatting with Another User](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-5:-Chatting-with-Another-User)
 
-### Project Plan 
+### [Project Plan](https://github.com/orgs/bounswe/projects/76/views/4)
 
 ### [Communication Plan](https://github.com/bounswe/bounswe2024group4/wiki/Communication-Plan)
 
