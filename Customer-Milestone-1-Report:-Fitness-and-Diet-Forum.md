@@ -48,7 +48,14 @@ We are developing a fitness and diet forum targeting fitness enthusiasts. So far
 
 Next, we will implement standard forum features such as login and profile functionalities. Following that, we’ll integrate APIs to assist with meal and exercise program creation. We plan to expand our exercise pool with more comprehensive exercises like cardio. We’re also considering adding a tracking mechanism for both exercises and meals, a feature to demonstrate or explain how exercises are performed, and improvements to make the meal-adding process easier for super users.
 
-### A summary of the customer feedback and reflections.
+### Customer Feedback and Reflections
+#### A summary of the customer feedback and reflections from demo
+* We should include both macronutrients and micronutrients of the food in the nutrients tab.
+* Cardio exercises can be added to the exercises list, they do not necessarily just weight exercises for one specific muscle group.
+* Nutrients are scaled (they are all in grams), it would be better if we also scale ingredients as well so that they will have the same unit.
+* There should be a mechanism for keeping track of the meals just like the exercises. Users should be able to keep track of what they ate, how many grams of which nutrient and how many calories they got from a meal.
+* We should add a "how to" part inside of exercises so that the users will know how to do that exercise, what not to do and what to be careful about.
+* Users should be able to keep track of each exercise, not the whole exercise program as a package.
 
 ### List and status of deliverables.
 
