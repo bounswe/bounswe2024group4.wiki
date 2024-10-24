@@ -195,16 +195,92 @@ The table below displays these requirements regarding on which department the re
 |  | 2.1.2 |  |
 |  | 2.7.1 |  |
 
-### Individual contributions.
+## Individual contributions.
 
-- Berat Yılmaz
-- Bilge Kaan Güneyli
-- Murat Can Kocakulak
-- Zeynep Buse Aydın
-- Nurullah Uçan
-- Ceyhun Sonyürek
-- Ahmet Batuhan Canlı
-- Talha Ordukaya
-- Miraç Öztürk
+<details>
+<summary>Member: Berat Yılmaz</summary>
+
+</details>
+
+<details>
+<summary>Member: Bilge Kaan Güneyli</summary>
+
+</details>
+
+<details>
+<summary>Member: Murat Can Kocakulak</summary>
+
+</details>
+
+<details>
+<summary>Member: Zeynep Buse Aydın</summary>
+
+</details>
+
+<details>
+<summary>Member: Nurullah Uçan</summary>
+
+</details>
+
+<details>
+<summary>Member: Ceyhun Sonyürek</summary>
+
+</details>
+
+<details>
+<summary>Member: Ahmet Batuhan Canlı</summary>
+
+</details>
+
+<details>
+<summary>Member: Talha Ordukaya</summary>
+
+</details>
+
+<details>
+<summary>Member: Miraç Öztürk</summary>
+
+Responsibilities
+- Attended all labs and meetings to stay updated with the project’s progress.
+- Actively worked on completing assigned tasks within the team.
+- Took on responsibilities in frontend development.
+- Adapted to group dynamics and fostered effective communication.
+
+Main Contributions
+- As a new member, I focused on integrating myself into the team.
+- Participated in frontend development tasks.
+- Successfully completed my assigned responsibilities.
+- Developed a user scenario and contributed to the creation of a sequence diagram.
+- Created and enhanced a post component for the frontend, ensuring thorough testing.
+
+Code-related Significant Issues
+- **Resolved Issue [#364](https://github.com/bounswe/bounswe2024group4/issues/364):** Create post component 
+  - In PR [#387](https://github.com/bounswe/bounswe2024group4/pull/387), I successfully developed the post component and ensured it was properly integrated into the application flow.
+- **Resolved Issue [#364](https://github.com/bounswe/bounswe2024group4/issues/364):** Implement like and comment features for posts 
+  - In PR [#395](https://github.com/bounswe/bounswe2024group4/pull/395), I added the functionality for users to like and comment on posts.
+  - Utilized diverse static data, sourced from real-world examples, to effectively showcase the features of the component I developed.
+
+Non-code-related Significant Issues
+- **Resolved Issue [#329](https://github.com/bounswe/bounswe2024group4/issues/329):** Update pages as a newcomer to the team 
+  - I created the "About Me" page and included my information as a new team member.
+- **Resolved Issue [#334](https://github.com/bounswe/bounswe2024group4/issues/334):** Create a scenario for logging in and interacting with a post 
+  - Successfully developed a scenario outlining user login, post serving, and liking functionalities.
+- **Resolved Issue [#349](https://github.com/bounswe/bounswe2024group4/issues/349):** Create sequence diagrams for like, bookmark, and comment features 
+  - Prepared a sequence diagram illustrating all three functionalities simultaneously.
+- **Resolved Issue [#409](https://github.com/bounswe/bounswe2024group4/issues/409):** Writing Evaluation of tools and processes used to manage the team project for milestone report 
+  - Composed a comprehensive and informative chapter summarizing the evaluation.
+- **Resolved Issue [#410](https://github.com/bounswe/bounswe2024group4/issues/410):** Create Milestone 1 Individual Contributions 
+  - Authored my individual contributions for the milestone report.
+
+Pull Requests
+- **PR [#387](https://github.com/bounswe/bounswe2024group4/pull/387):** 
+  - Encountered conflicts during the development process, which I resolved by carefully reviewing requirements to ensure a seamless integration without errors.
+- **PR [#395](https://github.com/bounswe/bounswe2024group4/pull/395):** 
+
+Additional Information
+- Participated in all labs and meetings to ensure active engagement and collaboration within the team.
+
+</details>
+
 
 
