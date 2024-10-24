@@ -23,6 +23,9 @@
 - Having rated both the fitness program and the diet plan, Kadir feels confident about adapting them for his future sessions and upcoming video content.
 
 ### Acceptance Criteria
+1.1.2.3.10 Members shall be able to rank other users for the leaderboard.
+1.2.3.4 Workout programs shall be held portable in the database so that they can be displayed on different pages.
+1.2.6.2 Each member shall be able to view other members’ profile pages as well as his/her own including their profile information: that member's profile photo, biography, number of followers, rating, previous posts, workout and diet programs.
 
 ### Mockups
 #### Web
