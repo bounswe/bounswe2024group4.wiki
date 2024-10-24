@@ -229,6 +229,32 @@ The table below displays these requirements regarding on which department the re
 
 <details>
 <summary>Member: Ahmet Batuhan Canlı</summary>
+Responsibilities: My responsibilities were writing system requirements and non-functional requirements and also reviewing user requirements.For the design part creating use case diagram.For the development part creating topbar and navbar, dockerizing frontend, initializing tailwindcss were my responsibilites.
+
+Main contributions: About our project domain and which API’s we can use I communicated with my team and we share our ideas.I wrote system requirements part with Kaan and I wrote non-functional system requirements.I also created our project’s use case diagram.I created topbar and left-sidebar for our frontend part.I also dockerized frontend part of our project.
+
+Code-related significant issues: 
+- [#362](https://github.com/bounswe/bounswe2024group4/issues/362) – I dockerized frontend part by creating a dockerfile and testing it on docker [PR]( https://github.com/bounswe/bounswe2024group4/pull/382)
+- [#360](https://github.com/bounswe/bounswe2024group4/issues/360) – I created topbar and left-sidebar of our project [PR]( https://github.com/bounswe/bounswe2024group4/pull/381)
+- [#341](https://github.com/bounswe/bounswe2024group4/issues/341) – I contributed initializing process with reviewing and initializing tailwind css [PR]( https://github.com/bounswe/bounswe2024group4/pull/378)
+- [#364](https://github.com/bounswe/bounswe2024group4/issues/364) – I reviewed the post component
+- [#365](https://github.com/bounswe/bounswe2024group4/issues/365) – I reviewed the meals page
+- [#392](https://github.com/bounswe/bounswe2024group4/issues/392) – I reviewed the create meal UI
+Non-code-related significant issues: 
+- [#333](https://github.com/bounswe/bounswe2024group4/issues/333) – I created our system requirements with Kaan.We also reviewed each other’s parts. [Requirements]( https://github.com/bounswe/bounswe2024group4/wiki/Requirements-Fitness-and-Diet-Forum)
+- [#338](https://github.com/bounswe/bounswe2024group4/issues/338) – I created our non-functional [Requirements]( https://github.com/bounswe/bounswe2024group4/wiki/Requirements-Fitness-and-Diet-Forum)
+- [#359](https://github.com/bounswe/bounswe2024group4/issues/359) – I created the [Use case diagram](https://github.com/bounswe/bounswe2024group4/wiki/Use-Case-Diagrams:-Fitness-and-Diet-Forum)
+
+
+
+Pull requests :
+- [PR-378](https://github.com/bounswe/bounswe2024group4/pull/378) – I added the tailwind css to our project. I created the pr
+- [PR-381](https://github.com/bounswe/bounswe2024group4/pull/381https://github.com/bounswe/bounswe2024group4/pull/381) – I created the sidebar and the topbar for our frontend.I created the pr and merged.
+- [PR-382](https://github.com/bounswe/bounswe2024group4/pull/382) – I created the dockerfile of our frontend. I created the pr and merged.
+- [PR-379](https://github.com/bounswe/bounswe2024group4/pull/379) – I reviewed meals feature created by Buse.
+I have not encountered any conflict issues.
+
+Additional information: I controlled the computer when we show our frontend part in our demo, We worked on a scenerio for it. Also I communicate with my team via whatsapp to exchange ideas.
 
 </details>
 
