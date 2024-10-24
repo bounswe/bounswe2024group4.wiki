@@ -4,15 +4,36 @@
 
 * Software Design (UML diagrams)
 
+- [Sequence Diagrams](https://github.com/bounswe/bounswe2024group4/wiki/Sequence-Diagrams:-Fitness-and-Diet-Forum)
+- [Use Case Diagrams](https://github.com/bounswe/bounswe2024group4/wiki/Use-Case-Diagrams:-Fitness-and-Diet-Forum)
+- [Class Diagram](https://github.com/bounswe/bounswe2024group4/wiki/Fitness-App-Class-Diagram)
+
 * Scenarios and Mockups
+- [Scenario 1: Logging in and Seeing Posts](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-1)
+- [Scenario 2: Posting an Exercise Program](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-2)
+- [Scenario 3: Posting a Diet Program](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-3:-Posting-a-Diet-Program)
+- [Scenario 4: Rating Another User's Programs](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-4:-Rating-Another-User's-Programs)
+- [Scenario 5: Chatting with Another User](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-5:-Chatting-with-Another-User)
 
 * Project Plan 
 
-* Communication Plan
+* [Communication Plan](https://github.com/bounswe/bounswe2024group4/wiki/Communication-Plan)
 
 * Responsibility Assignment Matrix
 
 * Weekly reports and any additional meeting notes
+
+* [General Meeting Notes #2](https://github.com/bounswe/bounswe2024group4/wiki/General-Meeting-Notes-%232)
+* [General Meeting Notes #1](https://github.com/bounswe/bounswe2024group4/wiki/14.10.2024-%E2%80%90-General-Meeting-Notes-%231)
+
+* [Lab4 Report](https://github.com/bounswe/bounswe2024group4/wiki/Lab-4-Report)
+* [Lab4 Meeting Notes](https://github.com/bounswe/bounswe2024group4/wiki/Lab-4-Meeting-Notes)
+* [Lab3 Report](https://github.com/bounswe/bounswe2024group4/wiki/Lab3-Report)
+* [Lab3 Meeting Notes](https://github.com/bounswe/bounswe2024group4/wiki/Lab3-Meeting-Notes)
+* [Lab2 Report](https://github.com/bounswe/bounswe2024group4/wiki/Lab2-Report)
+* [Lab2 Meeting Notes](https://github.com/bounswe/bounswe2024group4/wiki/01.10.2024-%E2%80%90-Lab2-Meeting-Notes)
+* [Lab1 Report](https://github.com/bounswe/bounswe2024group4/wiki/Lab1-Report)
+* [Lab1 Meeting Notes](https://github.com/bounswe/bounswe2024group4/wiki/24.09.2024-%E2%80%90-Lab1-Meeting-Notes)
 
 
 ## Milestone Review
