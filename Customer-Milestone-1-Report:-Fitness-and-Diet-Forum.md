@@ -222,16 +222,36 @@ The table below displays these requirements regarding on which department the re
 <details>
 <summary>Member: Zeynep Buse Aydın</summary>
 Responsibilities:
+
+
 Main contributions:
+
+
 Code-related significant issues:
--
+- [#341](https://github.com/bounswe/bounswe2024group4/issues/341) I initialized the frontend project. [PR#347](https://github.com/bounswe/bounswe2024group4/pull/347)
+- [#360](https://github.com/bounswe/bounswe2024group4/issues/360) I reviewed the sidebar and navbar in frontend. [PR#381](https://github.com/bounswe/bounswe2024group4/pull/381)
+- [#364](https://github.com/bounswe/bounswe2024group4/issues/364) I reviewed post component in frontend.
+- [#365](https://github.com/bounswe/bounswe2024group4/issues/365) I implemented the "Meals" page in frontend with displayable data. [PR#379](https://github.com/bounswe/bounswe2024group4/pull/379) [PR#386](https://github.com/bounswe/bounswe2024group4/pull/386)
+- [#392](https://github.com/bounswe/bounswe2024group4/issues/392) I implemented the create a meal part in frontend with also creating and adding food to the meal functionality. [PR#393](https://github.com/bounswe/bounswe2024group4/pull/393)
+
+
 Non-code-related significant issues:
-- https://github.com/bounswe/bounswe2024group4/issues/330 I create the [scenario](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-3:-Posting-a-Diet-Program) for creating and sharing a diet program.
-- https://github.com/bounswe/bounswe2024group4/issues/348 I created the [sequence diagrams of creation actions](https://github.com/bounswe/bounswe2024group4/wiki/Sequence-Diagrams:-Fitness-and-Diet-Forum#creation-actions): Create Post, Create Exercise Program, Create Diet Program
-- https://github.com/bounswe/bounswe2024group4/issues/356 I created the [sequence diagram of creating new food options](https://github.com/bounswe/bounswe2024group4/wiki/Sequence-Diagrams:-Fitness-and-Diet-Forum#create-food-in-a-meal) (covers Wikidata and Nutrition Analysis API integration).
-- https://github.com/bounswe/bounswe2024group4/issues/396 I created readme file of frontend which includes the instructions on how to run the project.
-- https://github.com/bounswe/bounswe2024group4/issues/411 I added the summary of the customer feedback and reflections from the demo session to the milestone report.
+- [#330](https://github.com/bounswe/bounswe2024group4/issues/330) I created the [scenario](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-3:-Posting-a-Diet-Program) for creating and sharing a diet program.
+- [#348](https://github.com/bounswe/bounswe2024group4/issues/348) I created the [sequence diagrams of creation actions](https://github.com/bounswe/bounswe2024group4/wiki/Sequence-Diagrams:-Fitness-and-Diet-Forum#creation-actions): Create Post, Create Exercise Program, Create Diet Program
+- [#356](https://github.com/bounswe/bounswe2024group4/issues/356) I created the [sequence diagram of creating new food options](https://github.com/bounswe/bounswe2024group4/wiki/Sequence-Diagrams:-Fitness-and-Diet-Forum#create-food-in-a-meal) (covers Wikidata and Nutrition Analysis API integration).
+- [#357](https://github.com/bounswe/bounswe2024group4/issues/357) I reviewed the sequence diagram of Exercises API integration
+- [#396](https://github.com/bounswe/bounswe2024group4/issues/396) I created readme file of frontend which includes the instructions on how to run the project. [PR#402](https://github.com/bounswe/bounswe2024group4/pull/402)
+- [#411](https://github.com/bounswe/bounswe2024group4/issues/411) I added the summary of the customer feedback and reflections from the demo session to the milestone report.
+
 Pull requests that you have created, merged, and reviewed:
+- [#347](https://github.com/bounswe/bounswe2024group4/pull/347) I initialized frontend project.
+- [#378](https://github.com/bounswe/bounswe2024group4/pull/378) I reviewed tailwind css initialization.
+- [#379](https://github.com/bounswe/bounswe2024group4/pull/379) I implemented the "Meals" page in frontend with displayable data. There was a small conflict in tailwind config file which I solved basically just getting the most recent file in this [commit](https://github.com/bounswe/bounswe2024group4/pull/379/commits/bda6d988e2928e8e9904606f200f7dd14517de12).
+- [#381](https://github.com/bounswe/bounswe2024group4/pull/381) I reviewed the sidebar and navbar in frontend.
+- [#386](https://github.com/bounswe/bounswe2024group4/pull/386) I implemented the MealList component.
+- [#387](https://github.com/bounswe/bounswe2024group4/pull/387) [#395](https://github.com/bounswe/bounswe2024group4/pull/395) I reviewed the post component and its like/unlike, comment displays in frontend.
+- [#393](https://github.com/bounswe/bounswe2024group4/pull/393) I implemented creating a meal (including creating and adding food to the meal), and deleting a meal.
+- [#401](https://github.com/bounswe/bounswe2024group4/pull/401) I reviewed general readme.
 
 </details>
 
