@@ -221,6 +221,17 @@ The table below displays these requirements regarding on which department the re
 
 <details>
 <summary>Member: Zeynep Buse Aydın</summary>
+Responsibilities:
+Main contributions:
+Code-related significant issues:
+-
+Non-code-related significant issues:
+- https://github.com/bounswe/bounswe2024group4/issues/330 I create the [scenario](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-3:-Posting-a-Diet-Program) for creating and sharing a diet program.
+- https://github.com/bounswe/bounswe2024group4/issues/348 I created the [sequence diagrams of creation actions](https://github.com/bounswe/bounswe2024group4/wiki/Sequence-Diagrams:-Fitness-and-Diet-Forum#creation-actions): Create Post, Create Exercise Program, Create Diet Program
+- https://github.com/bounswe/bounswe2024group4/issues/356 I created the [sequence diagram of creating new food options](https://github.com/bounswe/bounswe2024group4/wiki/Sequence-Diagrams:-Fitness-and-Diet-Forum#create-food-in-a-meal) (covers Wikidata and Nutrition Analysis API integration).
+- https://github.com/bounswe/bounswe2024group4/issues/396 I created readme file of frontend which includes the instructions on how to run the project.
+- https://github.com/bounswe/bounswe2024group4/issues/411 I added the summary of the customer feedback and reflections from the demo session to the milestone report.
+Pull requests that you have created, merged, and reviewed:
 
 </details>
 
