@@ -197,14 +197,14 @@ The table below displays these requirements regarding on which department the re
 
 ### Individual contributions.
 
-- [Berat Yılmaz]()
-- [Bilge Kaan Güneyli]()
-- [Murat Can Kocakulak]()
-- [Zeynep Buse Aydın]()
-- [Nurullah Uçan]()
-- [Ceyhun Sonyürek]()
-- [Ahmet Batuhan Canlı]()
-- [Talha Ordukaya]()
-- [Miraç Öztürk]()
+- Berat Yılmaz
+- Bilge Kaan Güneyli
+- Murat Can Kocakulak
+- Zeynep Buse Aydın
+- Nurullah Uçan
+- Ceyhun Sonyürek
+- Ahmet Batuhan Canlı
+- Talha Ordukaya
+- Miraç Öztürk
 
 
