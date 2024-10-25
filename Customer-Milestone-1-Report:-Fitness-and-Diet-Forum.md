@@ -371,6 +371,24 @@ I presented the customer demo. I designed the presentation (the scenario) with m
 <details>
 <summary>Member: Nurullah Uçan</summary>
 
+#### Responsibilities:
+
+
+#### Main contributions:
+
+
+
+#### Code-related significant issues:
+- 
+
+
+#### Non-code-related significant issues:
+- 
+
+#### Pull requests that you have created, merged, and reviewed:
+
+#### Additional information:
+
 </details>
 
 <details>
