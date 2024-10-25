@@ -309,10 +309,18 @@ Reviewed or merged:
 <details>
 <summary>Member: Bilge Kaan Güneyli</summary>
 Responsibilities: 
+One of my responsibilities in the project were creating the user requirements with Batuhan and system requirements by myself and also reviewing all the requirements. I was also responsible for the sequence diagrams of searching features and API integrations, in this task we had to cooperate with Buse because our tasks were highly related. In the coding side of the project, I was responsible for initializing the backend, creating the endpoints related to workout plans, dockerizing the backend in which I got help from Can and creating a general readme.
+
 Main contributions: 
+One of my main contributions in the project was communicating with my friends (mainly Buse) to decide the integration of Edamam API and diet program features. I also contributed to creation of most of the requirements for the project.
+
+My code related contributions were initializing the backend, creating workout related endpoints. Creating the Dockerfile and creating a draft of docker-compose file for Can to finalize. I also reviewed some of the PRs related to the backend part.
+
 Code-related significant issues: 
 - 
 
+Non-code-related significant issues:
+- 
 
 Pull requests :
 - 
