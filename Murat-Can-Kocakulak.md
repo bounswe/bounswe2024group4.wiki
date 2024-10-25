@@ -46,6 +46,7 @@ Hello, I am Murat Can Kocakulak, senior computer engineering student in Bogazici
 | Description | Type | Duration | Additional Info |
 |-------------|------|-------|-----------------|
 | Attend weekly lab | Communication | 2 hours | - |
+| Create exercise program creation scenario | Documentation | 1 hour | - |
 
 </details>
 
@@ -55,7 +56,7 @@ Hello, I am Murat Can Kocakulak, senior computer engineering student in Bogazici
 | Description | Type | Duration | Additional Info |
 |-------------|------|-------|-----------------|
 | Attend weekly lab | Communication | 2 hours | - |
-| Create exercise program creation scenario | Documentation | 1 hour | - |
+| Create class diagram of the project | Documentation | 1 hour | - |
 
 </details>
 
@@ -66,6 +67,7 @@ Hello, I am Murat Can Kocakulak, senior computer engineering student in Bogazici
 |-------------|------|-------|-----------------|
 | Initialize backend app structures of the project | Implementation | 1 hour | - |
 | Attend weekly lab | Communication | 2 hours | - |
+| Dockerize the project | Implementation | 1 hour | - |
 
 
 </details>
