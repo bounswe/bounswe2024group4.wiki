@@ -438,6 +438,36 @@ Additional information: I controlled the computer when we show our frontend part
 <details>
 <summary>Member: Talha Ordukaya</summary>
 
+#### Responsibilities:
+I was responsible for creating mockups for all five user scenarios, reviewing the backend initialization, creating sequence diagrams for key user actions (viewing a post with its comments, viewing the following feed, and viewing profiles), and implementing authentication in the backend for sign-up, login, and logout functionalities. Additionally, I added an evaluation of the status of deliverables and its impact on our project plan.
+
+#### Main contributions:
+- Mockups: Designed detailed mockups for all five user scenarios outlined in our project wiki, enhancing the team’s understanding of the user interface and user experience.
+- Sequence Diagrams: Developed sequence diagrams for critical user actions, providing clear visual representations of system interactions for viewing posts, following feeds, and profiles.
+- Backend Authentication: Implemented authentication endpoints in the backend, enabling users to securely sign up, log in, and log out.
+- Project Evaluation: Evaluated the status of our deliverables, analyzed their impact on the project plan, and provided reflections to guide future development.
+
+#### Code-related significant issues:
+- [#342](https://github.com/bounswe/bounswe2024group4/issues/342) I reviewed initializing backend.
+- [#385](https://github.com/bounswe/bounswe2024group4/issues/385) I implemented authentication in the backend.
+
+#### Non-code-related significant issues:
+- [#336](https://github.com/bounswe/bounswe2024group4/issues/336) I created mockups (mobile) for scenarios.
+- [#351](https://github.com/bounswe/bounswe2024group4/issues/351) I created sequence diagrams of view actions.
+- [#415](https://github.com/bounswe/bounswe2024group4/issues/415) I added evaluation of the status of deliverables for Milestone 1.
+
+#### Pull requests that you have created, merged, and reviewed:
+- [#388](https://github.com/bounswe/bounswe2024group4/pull/388) I added sign up, login and log out functionalities.
+- [#345](https://github.com/bounswe/bounswe2024group4/pull/345) I reviewed initializing backend.
+- [#376](https://github.com/bounswe/bounswe2024group4/pull/376) I reviewed Can init backend to main.
+- [#376](https://github.com/bounswe/bounswe2024group4/pull/376) I reviewed creating workout programs and exercises.
+- [#377](https://github.com/bounswe/bounswe2024group4/pull/377) I reviewed implementing workout program and dockerized backend.
+- [#389](https://github.com/bounswe/bounswe2024group4/pull/389) I reviewed Can final urls structure.
+- [#400](https://github.com/bounswe/bounswe2024group4/pull/400) I reviewed creating README.md for backend.
+
+#### Additional information:
+Throughout the project, I actively participated in team meetings and collaborated closely with my teammates to ensure alignment between frontend and backend development. I took the initiative to address critical tasks like backend authentication, balancing design and implementation responsibilities. By reflecting on the project’s progress, I helped re-prioritize tasks to meet milestones and proposed workflow improvements. I expanded my technical skills in both design and backend development. Additionally, I contributed to documentation by ensuring that diagrams and mockups were accessible and up-to-date, and assisted in maintaining clarity for the team’s benefit.
+
 </details>
 
 <details>
