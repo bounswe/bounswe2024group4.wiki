@@ -386,6 +386,7 @@ I was responsible for creating exercise program scenario, reviewing the backend 
 #### Code-related significant issues:
 - [#342](https://github.com/bounswe/bounswe2024group4/issues/342) I reviewed initializing of the backend and created the app file structure.
 - [#361](https://github.com/bounswe/bounswe2024group4/issues/361) I finalized the dockerization of backend
+- [#375](https://github.com/bounswe/bounswe2024group4/issues/375) I created the ReadMe of backend stating which prompts to write on the terminal in order to start the backend
 
 #### Non-code-related significant issues:
 - [#375](https://github.com/bounswe/bounswe2024group4/issues/375) I created Readme for Backend
