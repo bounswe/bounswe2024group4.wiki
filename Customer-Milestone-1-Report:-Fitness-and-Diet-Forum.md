@@ -119,6 +119,17 @@ Next, we will implement standard forum features such as login and profile functi
 ### List and status of deliverables.
 
 ### Evaluation of the status of deliverables and its impact on your project plan (reflection).
+* #### Software Requirements Specification: 
+This document set clear expectations early, reducing ambiguity and aiding prioritization of tasks. By aligning requirements with the project plan, we minimized the need for mid-project revisions and were able to schedule tasks more effectively.
+* #### Software Design (UML Diagrams): 
+Completing UML diagrams before development provided a visual roadmap, enabling efficient task assignment and reducing potential bottlenecks. These diagrams aligned technical and non-technical team members on the system’s structure, fostering a shared understanding and smoothing the transition into coding.
+* #### Scenarios and Mockups: 
+Detailed scenarios gave us a user-focused view, while mockups provided a reference point for frontend development, aligning functionality and design. Their early completion reduced rework and facilitated a smooth start to implementation.
+* #### Project Plan and RAM: 
+The project plan and RAM offered an organized structure for managing tasks and responsibilities, supporting balanced workloads across sub-teams. Minor adjustments are expected as task demands evolve, but these tools have promoted a structured and collaborative environment, essential for maintaining momentum.
+* #### Weekly Reports and Meeting Notes: 
+Consistent documentation of meetings and reports has strengthened internal communication, providing a reliable reference for decisions and action items. This regular review process has kept the team aligned with project goals and facilitated accountability.
+
 
 ### Evaluation of tools and processes you have used to manage your team project.
 * #### Task Management and Collaboration Tools
