@@ -80,7 +80,7 @@ Create scenario for creating and sharing diet program | -- | :large_blue_circle:
 | Evaluation of tools | -- | -- | 🔴  | -- | -- | -- | -- | -- | -- |
 | Summary of the customer feedback and reflections | -- | -- | -- | -- | :red_circle: | -- | -- | -- | -- |
 | ⁠Add evaluation of the status of deliverables | -- | -- | -- | -- | -- | -- | -- | -- | :red_circle: |
-|  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Project Plan| -- | -- | -- | -- | -- | :red_circle: | -- | -- | -- |
 |  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 
 
