@@ -265,6 +265,44 @@ The table below displays these requirements regarding on which department the re
 <details>
 <summary>Member: Berat Yılmaz</summary>
 
+Responsibilities:  My responsibilities were creating the web mockups and contributing to mobile development. 
+
+Main contributions: I created the web mockups, implemented exercise selection and creation UI in mobile app, and deployed our frontend and backend to DigitalOcean.
+
+Code-related significant issues: 
+
+- [#367](https://github.com/bounswe/bounswe2024group4/issues/367) Implemented mobile tab bar 
+
+- [#368](https://github.com/bounswe/bounswe2024group4/issues/367) Implement exercise selection UI in mobile
+
+Non-code-related significant issues: 
+
+- [#337](https://github.com/bounswe/bounswe2024group4/issues/337) Create web mockups
+
+Pull requests that you have created, merged, and reviewed:
+
+- [#366](https://github.com/bounswe/bounswe2024group4/pull/366) Add tab bar to mobile
+
+ - [#383](https://github.com/bounswe/bounswe2024group4/pull/383) Partially implement exercise creation UI
+
+ - [#391](https://github.com/bounswe/bounswe2024group4/pull/391) Finish exercise selection UI
+
+ - [#398](https://github.com/bounswe/bounswe2024group4/pull/398) Add frontend to docker compose
+
+ - [#399](https://github.com/bounswe/bounswe2024group4/pull/399) Use backend to get exercises
+
+ - [#404](https://github.com/bounswe/bounswe2024group4/pull/404) Fix exercise selection UI
+
+Reviewed or merged:
+
+ - [#372](https://github.com/bounswe/bounswe2024group4/pull/372) Add Post Component and Integrate into Home Feed
+
+ - [#373](https://github.com/bounswe/bounswe2024group4/pull/373) Workout program component added to mobile 
+
+- [#384](https://github.com/bounswe/bounswe2024group4/pull/384) Styling fix for workout programs 
+
+- [#390](https://github.com/bounswe/bounswe2024group4/pull/390) A widget for workout programs to edit them
+
 </details>
 
 <details>
