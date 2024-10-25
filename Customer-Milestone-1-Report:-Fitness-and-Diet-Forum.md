@@ -374,7 +374,8 @@ We created the presentation scenario with my friends. I participated in all the 
 
 <details>
 <summary>Member: Murat Can Kocakulak</summary>
-****Responsibilities:
+
+Responsibilities:
 I was responsible for creating exercise program scenario, reviewing the backend initialization, creating the app structure inside backend folder, creating class diagram and reviewing authentication in the backend for sign-up, login, and logout functionalities and creating exercise program. Additionally, i added the ReadMe file for backend 
 
 #### Main contributions:
