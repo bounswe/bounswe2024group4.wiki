@@ -36,7 +36,7 @@ Create scenario for creating and sharing diet program | -- | -- | -- | -- | :red
 | Create system requirements | -- | :red_circle: | -- | -- | -- | -- | -- | -- | -- |
 | Create non-functional requirements | -- | :large_blue_circle: | -- | -- | -- | -- | -- | -- | -- |
 | Create mockups (mobile) for scenarios | -- | -- | -- | -- | -- | -- | -- | -- | :red_circle: |
-| Create mockups (web) for scenarios | -- | :large_blue_circle: | -- | -- | :large_blue_circle: | -- | -- | -- | :large_blue_circle: |
+| Create mockups (web) for scenarios | :red_circle: | :large_blue_circle: | -- | -- | :large_blue_circle: | -- | -- | -- | :large_blue_circle: |
 | Create sequence diagrams of creation actions | -- | :red_circle: | -- | -- | :red_circle: | -- | -- | -- | :large_blue_circle: |
 | Create sequence diagrams of deletion actions | -- | -- | -- | -- | -- | -- | -- | -- | :large_blue_circle: |
 | Create sequence diagrams of view actions | -- | -- | -- | -- | -- | -- | -- | -- | :red_circle: |
@@ -49,11 +49,11 @@ Create scenario for creating and sharing diet program | -- | -- | -- | -- | :red
 | Create the class diagram of the "Fitness and Diet Forum" project | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create the use case diagram of the "Fitness and Diet Forum" project | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **Mobile Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Initialize | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Implement tab bar | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Implement exercise selection UI | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Implement exercise program widget | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Implement feed (home) page and post object | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Initialize | :large_blue_circle: | -- | -- | -- | -- | -- | -- | -- | -- |
+| Implement tab bar | :red_circle: | -- | -- | -- | -- | -- | -- | -- | -- |
+| Implement exercise selection UI | :red_circle: | -- | -- | -- | -- | -- | -- | -- | -- |
+| Implement exercise program widget | :large_blue_circle: | -- | -- | -- | -- | -- | -- | -- | -- |
+| Implement feed (home) page and post object | :large_blue_circle: | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create readme | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **Research** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Research W3C | -- | -- | -- | -- | -- | -- | -- | -- | -- |
@@ -73,7 +73,7 @@ Create scenario for creating and sharing diet program | -- | -- | -- | -- | :red
 | Create general README | -- | :red_circle: | -- | -- | :large_blue_circle: | -- | -- | -- | :large_blue_circle: |
 | Dockerize | -- | :red_circle: | -- | -- | -- | -- | -- | -- | :large_blue_circle: |
 | **Report** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Create RAM for Milestone | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create RAM for Milestone | :red_circle: | -- | -- | -- | -- | -- | -- | -- | -- |
 | Requirements addressed | -- | :red_circle: | -- | -- | -- | -- | -- | -- | -- |
 | Summary of the project| -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Evaluation of tools | -- | -- | -- | -- | -- | -- | -- | -- | -- |
