@@ -410,22 +410,31 @@ I presented the customer demo. I designed the presentation (the scenario) with m
 <summary>Member: Nurullah Uçan</summary>
 
 #### Responsibilities:
-
+My responsibilities included developing key features for the mobile application, particularly focusing on the implementation of the feed (home) page, which displays user posts. I also created scenarios for the chatting with another user feature to enhance user interaction. On the documentation side, I researched and documented W3C standards, created sequence diagrams for deletion actions, and contributed to the project roadmap to guide our development process.
 
 #### Main contributions:
-
+I contributed significantly to the development of the feed (home) page UI and outlined scenarios for the chatting feature to improve user interaction. I researched and documented W3C standards, providing valuable insights that will aid in future development. Additionally, I helped shape the project roadmap by prioritizing key features.
 
 
 #### Code-related significant issues:
-- 
+- [#370](https://github.com/bounswe/bounswe2024group4/issues/370) Implement feed (home) page and post object in mobile
 
 
 #### Non-code-related significant issues:
-- 
+- [#335](https://github.com/bounswe/bounswe2024group4/issues/335) Create scenario for [chatting with another user](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-5:-Chatting-with-Another-User)
+- [#344](https://github.com/bounswe/bounswe2024group4/issues/344) Research and document [W3C Standards](https://github.com/bounswe/bounswe2024group4/wiki/W3C-Standards)
+- [#350](https://github.com/bounswe/bounswe2024group4/issues/350) Create sequence diagrams of [deletion actions](https://github.com/bounswe/bounswe2024group4/wiki/Sequence-Diagrams:-Fitness-and-Diet-Forum#deletion-actions)
+- [#413](https://github.com/bounswe/bounswe2024group4/issues/413) Create the project plan on the roadmap
 
 #### Pull requests that you have created, merged, and reviewed:
+- [#372](https://github.com/bounswe/bounswe2024group4/pull/372) Add Post Component and Integrate into Home Feed
+- [#366](https://github.com/bounswe/bounswe2024group4/pull/366) Add tab bar to mobile (Reviewed)
+- [#373](https://github.com/bounswe/bounswe2024group4/pull/373) Workout program component added to mobile (Reviewed)
+- [#383](https://github.com/bounswe/bounswe2024group4/pull/383) Partially implement exercise creation UI (Reviewed)
+- [#390](https://github.com/bounswe/bounswe2024group4/pull/390) A widget for workout programs to edit them (Reviewed)
 
-#### Additional information:
+#### Additional information: 
+Before this milestone, the HomeScreen, Signup, and Login components were created in my own branch; however, they were not connected to the backend, so we decided not to present them in the customer milestone to provide a better overall demonstration.
 
 </details>
 
