@@ -200,4 +200,45 @@ Hey, I'm Berat! I'm a senior computer engineering student. In the times I'm not 
 | Deploy NBA Forum.| Devops | 1 hour | - |
 
 </details>
+</details>
+
+
+<details>
+  <summary>Week 1</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Attend weekly lab | Communication | 2 hours | - |
+
+</details>
+
+<details>
+  <summary>Week 2</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Attend weekly lab | Communication | 2 hours | - |
+
+</details>
+
+<details>
+  <summary>Week 3</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Attend weekly lab | Communication | 2 hours | - |
+| Create web mockups | Deliverable | 6 hours | - |
+
+</details>
+
+<details>
+  <summary>Week 4</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Implement tab bar in mobile | Implementation | 3 hours | - |
+| Implement exercise selection UI | Implementation | 6 hours | - |
+| Attend weekly lab | Communication | 2 hours | - |
+
+</details>
 
