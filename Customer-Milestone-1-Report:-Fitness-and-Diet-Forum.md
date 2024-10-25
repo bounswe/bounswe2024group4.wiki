@@ -67,7 +67,7 @@ Create scenario for creating and sharing diet program | -- | -- | -- | -- | -- |
 | Initialize | -- | :red_circle: | -- | -- | -- | -- | -- | -- | -- |
 | Implement Workout Program Creation | -- | :red_circle: | -- | -- | -- | -- | -- | -- | -- |
 | Implement Authentication in Backend | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Create README for Backend | -- | -- | :large_blue_circle: | -- | -- | -- | -- | -- | -- |
+| Create README for Backend | -- | :large_blue_circle: | -- | -- | -- | -- | -- | -- | -- |
 | Create general README | -- | :red_circle: | -- | -- | -- | -- | -- | -- | -- |
 | Dockerize | -- | :red_circle: | -- | -- | -- | -- | -- | -- | -- |
 | **Report** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
