@@ -283,6 +283,9 @@ Responsibilities:
 I was responsible for several key aspects of the project, including the design part and focusing on frontend on the code part. My responsibilities included creating sequence diagrams of creating meal (and food) and exercise programs, designing scenarios for creating and sharing diet, and diet API integration, implementing features in frontend and reviewing the frontend PRs.
 
 Main contributions:
+I took on both technical and organizational responsibilities in the project. On the technical side, I initialized the frontend project, implemented the "Meals" page, and added functionality for creating and managing meals and food items. I reviewed all the frontend PRs including the implementing sidebar, navbar, and post features to ensure a consistent user interface.
+
+On the organizational side, I designed scenarios for diet program creation, created sequence diagrams for diet program, food and exercise creation including the Nutrients API integration. I also wrote a readme file for running the frontend, and summarized customer feedback for the milestone report.
 
 
 Code-related significant issues:
@@ -310,6 +313,9 @@ Pull requests that you have created, merged, and reviewed:
 - [#387](https://github.com/bounswe/bounswe2024group4/pull/387) [#395](https://github.com/bounswe/bounswe2024group4/pull/395) I reviewed the post component and its like/unlike, comment displays in frontend.
 - [#393](https://github.com/bounswe/bounswe2024group4/pull/393) I implemented creating a meal (including creating and adding food to the meal), and deleting a meal.
 - [#401](https://github.com/bounswe/bounswe2024group4/pull/401) I reviewed general readme.
+
+Additional information:
+I presented the customer demo. I designed the presentation (the scenario) with my teammates.
 
 </details>
 
