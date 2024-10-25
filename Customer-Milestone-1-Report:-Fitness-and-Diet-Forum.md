@@ -372,7 +372,7 @@ I was responsible for several key aspects of the project, including the design p
 #### Main contributions:
 I took on both technical and organizational responsibilities in the project. On the technical side, I initialized the frontend project, implemented the "Meals" page, and added functionality for creating and managing meals and food items. I reviewed all the frontend PRs including the implementing sidebar, navbar, and post features to ensure a consistent user interface.
 
-On the organizational side, I designed scenarios for diet program creation, created sequence diagrams for diet program, food and exercise creation including the Nutrients API integration. I also wrote a readme file for running the frontend, and summarized customer feedback for the milestone report.
+On the organizational side, I put so much effort on communicating with Kaan to decide the integration of Edamam API and diet program features. I designed scenarios for diet program creation, created sequence diagrams for diet program, food and exercise creation including the Nutrients API integration. I also wrote a readme file for running the frontend, and summarized customer feedback for the milestone report.
 
 
 #### Code-related significant issues:
