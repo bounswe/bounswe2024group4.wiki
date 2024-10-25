@@ -30,7 +30,7 @@ empty cell -> None
 Create scenario for creating and sharing diet program | -- | -- | -- | -- | :red_circle: | -- | -- | -- | -- |
 | Create scenario for rating shared exercises and diet programs | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create scenario for logging in and interacting with a post | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Create scenario for chatting with another user | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create scenario for chatting with another user | -- | -- | -- | -- | -- |:red_circle:| -- | -- | -- |
 | Create scenario for creating and sharing exercise program | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create user requirements | -- | :red_circle: | -- | -- | :large_blue_circle: | -- | -- | -- | -- |
 | Create system requirements | -- | :red_circle: | -- | -- | -- | -- | -- | -- | -- |
@@ -38,7 +38,7 @@ Create scenario for creating and sharing diet program | -- | -- | -- | -- | :red
 | Create mockups (mobile) for scenarios | -- | -- | -- | -- | -- | -- | -- | -- | :red_circle: |
 | Create mockups (web) for scenarios | :red_circle: | :large_blue_circle: | -- | -- | :large_blue_circle: | -- | -- | -- | :large_blue_circle: |
 | Create sequence diagrams of creation actions | -- | :red_circle: | -- | -- | :red_circle: | -- | -- | -- | :large_blue_circle: |
-| Create sequence diagrams of deletion actions | -- | -- | -- | -- | -- | -- | -- | -- | :large_blue_circle: |
+| Create sequence diagrams of deletion actions | -- | -- | -- | -- | -- | :red_circle: | -- | -- | :large_blue_circle: |
 | Create sequence diagrams of view actions | -- | -- | -- | -- | -- | -- | -- | -- | :red_circle: |
 | Create sequence diagrams of rating a program and supermember actions | -- | -- | -- | -- | -- | -- | -- | -- | :large_blue_circle: |
 | Create sequence diagram of searching | -- | :red_circle: | -- | -- | -- | -- | -- | -- | :large_blue_circle: |
@@ -53,10 +53,10 @@ Create scenario for creating and sharing diet program | -- | -- | -- | -- | :red
 | Implement tab bar | :red_circle: | -- | -- | -- | -- | -- | -- | -- | -- |
 | Implement exercise selection UI | :red_circle: | -- | -- | -- | -- | -- | -- | -- | -- |
 | Implement exercise program widget | :large_blue_circle: | -- | -- | -- | -- | -- | -- | -- | -- |
-| Implement feed (home) page and post object | :large_blue_circle: | -- | -- | -- | -- | -- | -- | -- | -- |
+| Implement feed (home) page and post object | :large_blue_circle: | -- | -- | -- | -- | :red_circle:| -- | -- | -- |
 | Create readme | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **Research** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Research W3C | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Research W3C | -- | -- | -- | -- | -- |:red_circle: | -- | -- | -- |
 | **Frontend Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Initialize | -- | -- | -- | -- | :red_circle: | -- | -- | -- | -- |
 | Dockerize | -- | -- | -- | -- | -- | -- | -- | -- | -- |
