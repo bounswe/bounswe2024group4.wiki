@@ -328,13 +328,28 @@ One of my main contributions in the project was communicating with my friends (m
 My code related contributions were initializing the backend, creating workout related endpoints. Creating the Dockerfile and creating a draft of docker-compose file for Can to finalize. I also reviewed some of the PRs related to the backend part.
 
 Code-related significant issues: 
-- 
+
+- [Initialize backend](https://github.com/bounswe/bounswe2024group4/issues/342)
+- [Dockerize backend](https://github.com/bounswe/bounswe2024group4/issues/361)
+- [Create docker compose](https://github.com/bounswe/bounswe2024group4/issues/363)
+- [Implement workout program creation in backend](https://github.com/bounswe/bounswe2024group4/issues/374)
+- [Create general readme](https://github.com/bounswe/bounswe2024group4/issues/403)
 
 Non-code-related significant issues:
-- 
+
+- [#331](https://github.com/bounswe/bounswe2024group4/issues/331) - created user requirements
+- [#333](https://github.com/bounswe/bounswe2024group4/issues/333) - created and reviewed system requirements
+- [#353](https://github.com/bounswe/bounswe2024group4/issues/353) - created sequence diagram of searching
+- [#355](https://github.com/bounswe/bounswe2024group4/issues/355) - created sequence diagram of adding exercise to database
+- [#357](https://github.com/bounswe/bounswe2024group4/issues/357) - created sequence diagram of Exercises API integration
+- [#405](https://github.com/bounswe/bounswe2024group4/issues/405) - updated requirements
 
 Pull requests :
-- 
+- [#345](https://github.com/bounswe/bounswe2024group4/pull/345) - Initialized backend
+- [#377](https://github.com/bounswe/bounswe2024group4/pull/377) - Implemented the workout program endpoints and dockerized backend
+- [#401](https://github.com/bounswe/bounswe2024group4/pull/401) - Created general readme
+- [#389](https://github.com/bounswe/bounswe2024group4/pull/389) - Reviewed the file structure of backend
+- [#400](https://github.com/bounswe/bounswe2024group4/pull/400) - Reviewed backend readme
 
 Additional information: 
 </details>
