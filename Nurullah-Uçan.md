@@ -39,7 +39,7 @@ I am a senior computer engineering student at Bogazici University. Throughout my
 
 | Description | Type | Estimation |Duration | Additional Info |
 |-------------|------|-------|-----------------|- |
-| |  |   |  | |
+|Attend Weekly Lab | Communication |  2 hours  | 2 hours   | |
 
 
 </details>
@@ -52,7 +52,7 @@ I am a senior computer engineering student at Bogazici University. Throughout my
 
 | Description | Type | Estimation |Duration | Additional Info |
 |-------------|------|-------|-----------------|- |
-| |  |   |  | |
+|Attend Weekly Lab | Communication |  2 hours  | 2 hours   | |
 
 
 </details>
@@ -64,8 +64,9 @@ I am a senior computer engineering student at Bogazici University. Throughout my
 
 | Description | Type | Estimation |Duration | Additional Info |
 |-------------|------|-------|-----------------|- |
-| |  |   |  | |
-
+|Attend Weekly Lab | Communication |  2 hours  | 2 hours   | |
+|Create scenario for chatting with another user | Documentation |  1 hours  | 1 hours   | |
+|Research and document W3C Standards | Research |  1.5 hours  | 1.5 hours   | |
 
 </details>
 
@@ -76,7 +77,11 @@ I am a senior computer engineering student at Bogazici University. Throughout my
 
 | Description | Type | Estimation |Duration | Additional Info |
 |-------------|------|-------|-----------------|- |
-| |  |   |  | |
+|Attend Weekly Lab | Communication |  2 hours  | 2 hours   | |
+|Create sequence diagrams of deletion actions| Documentation  |  1 hours  | 1 hours   | |
+|Implement feed (home) page and post object in mobile | Implementation  |  5 hours  | 5 hours   | |
+|Implement UI for login and signup pages in mobile| Implementation  |  4 hours  | 4 hours   | |
+
 
 
 </details>
@@ -88,7 +93,7 @@ I am a senior computer engineering student at Bogazici University. Throughout my
 
 | Description | Type | Estimation |Duration | Additional Info |
 |-------------|------|-------|-----------------|- |
-| |  |   |  | |
+| Create the project plan on the roadmap|  Documentation  | 45 min  | 1 hour | |
 
 
 </details>
