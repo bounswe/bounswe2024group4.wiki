@@ -55,6 +55,8 @@ Create scenario for creating and sharing diet program | -- | -- | -- | -- | -- |
 | Implement exercise program widget | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Implement feed (home) page and post object | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create readme | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| **Research** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Research W3C | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **Frontend Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Initialize | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Dockerize | -- | -- | -- | -- | -- | -- | -- | -- | -- |
