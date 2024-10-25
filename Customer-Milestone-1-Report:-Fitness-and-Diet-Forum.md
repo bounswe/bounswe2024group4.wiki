@@ -96,7 +96,7 @@ Create scenario for creating and sharing diet program | -- | -- | -- | -- | -- |
 
 ## Milestone Review
 
-### A pre-release version of your software (see section below)
+### [Pre-release version of the software](https://github.com/bounswe/bounswe2024group4/releases/tag/customer-milestone-1)
 
 ### A summary of the project status and any changes that are planned for moving forward.
 We are developing a fitness and diet forum targeting fitness enthusiasts. So far, we have created scenarios and mockups, defined our requirements, and in the design phase, we have developed sequence diagrams, class diagrams, and use case diagrams. In the implementation phase, we have initialized our frontend, backend and mobile parts. Then, we have successfully implemented our distinguishing features—meal creation and exercise program creation—meal creation on the web and exercise program creation on mobile.
