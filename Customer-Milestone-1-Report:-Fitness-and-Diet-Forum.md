@@ -455,6 +455,38 @@ Before this milestone, the HomeScreen, Signup, and Login components were created
 <details>
 <summary>Member: Ceyhun Sonyürek</summary>
 
+#### Responsibilities:
+I contributed to the project design by creating scenarios and preparing sequence diagrams. On the implementation side, I was part of the mobile team, where I helped initialize the mobile setup, developed the exercise program widget, worked on UI design, and reviewed other team members' work, providing feedback and suggestions.
+
+#### Main contributions:
+- Created scenario for rating shared exercises and diet programs.
+- Created sequence diagrams of follow actions and account features.
+- Initialized mobile and reviewed all mobile PR's.
+- Developed the exercise program widget.
+- Attended all labs and shared ideas and supported every team decision.
+
+#### Code-related significant issues:
+- [#343](https://github.com/bounswe/bounswe2024group4/issues/343) Initialize mobile
+- [#369](https://github.com/bounswe/bounswe2024group4/issues/369) Implement exercise program widget in mobile
+
+
+#### Non-code-related significant issues:
+- [#332](https://github.com/bounswe/bounswe2024group4/issues/332) Create scenario for rating shared exercises and diet programs
+- [#354](https://github.com/bounswe/bounswe2024group4/issues/354) Create sequence diagrams of follow actions and account features
+- [#416](https://github.com/bounswe/bounswe2024group4/issues/416) Add list and status of deliverables to milestone report
+
+#### Pull requests that you have created, merged, and reviewed:
+- [#346](https://github.com/bounswe/bounswe2024group4/pull/346) Initialize mobile
+- [#366](https://github.com/bounswe/bounswe2024group4/pull/366) Add tab bar to mobile (Reviewed)
+- [#372](https://github.com/bounswe/bounswe2024group4/pull/372) Add Post Component and Integrate into Home Feed (Reviewed)
+- [#373](https://github.com/bounswe/bounswe2024group4/pull/373) Workout program component added to mobile
+- [#383](https://github.com/bounswe/bounswe2024group4/pull/383) Partially implement exercise creation UI (Reviewed)
+- [#390](https://github.com/bounswe/bounswe2024group4/pull/390) A widget for workout programs to edit them
+- [#391](https://github.com/bounswe/bounswe2024group4/pull/391) Finish exercise selection UI
+
+#### Additional information: 
+Attended all labs, worked hard, implemented lots of codes and contributed to our strong teamwork.
+
 </details>
 
 <details>
