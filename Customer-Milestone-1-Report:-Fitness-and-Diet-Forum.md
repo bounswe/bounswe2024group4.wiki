@@ -96,8 +96,6 @@ Create scenario for creating and sharing diet program | -- | -- | -- | -- | -- |
 
 ## Milestone Review
 
-### Individual Contributions (see section below)
-
 ### A pre-release version of your software (see section below)
 
 ### A summary of the project status and any changes that are planned for moving forward.
