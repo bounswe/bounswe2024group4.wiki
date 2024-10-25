@@ -269,7 +269,16 @@ The table below displays these requirements regarding on which department the re
 
 <details>
 <summary>Member: Bilge Kaan Güneyli</summary>
+Responsibilities: 
+Main contributions: 
+Code-related significant issues: 
+- 
 
+
+Pull requests :
+- 
+
+Additional information: 
 </details>
 
 <details>
