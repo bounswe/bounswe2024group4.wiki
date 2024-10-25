@@ -380,7 +380,7 @@ I was responsible for creating exercise program scenario, reviewing the backend 
 
 #### Main contributions:
 - Create the general structure of Backend: In order to be able to work on it together without potential conflicts, I have separated the backend apps like use_auth, exercise_program, diet_program etc
--DockerFile: Finalized the Docker File, getting it ready for deployment
+- DockerFile: Finalized the Docker File, getting it ready for deployment
 - Project Evaluation: Evaluated the status of our deliverables, analyzed their impact on the project plan, and provided reflections to guide future development.
 
 #### Code-related significant issues:
