@@ -119,6 +119,18 @@ Next, we will implement standard forum features such as login and profile functi
 
 ### List and status of deliverables.
 
+| Deliverable | Status     | Due Date   | Related Link |
+|-------------|-------------|-------------|------------|
+| Software Requirements Specification | Delivered on time | 25 Oct 2024 at 17:00 | [Requirements](https://github.com/bounswe/bounswe2024group4/wiki/Requirements-Fitness-and-Diet-Forum) |
+| Class Diagram | Delivered on time | 25 Oct 2024 at 17:00 | [Class Diagram](https://github.com/bounswe/bounswe2024group4/wiki/Fitness-App-Class-Diagram) |
+| Use Case Diagrams | Delivered on time | 25 Oct 2024 at 17:00 | [Use Case Diagrams](https://github.com/bounswe/bounswe2024group4/wiki/Use-Case-Diagrams:-Fitness-and-Diet-Forum) |
+| Sequence Diagrams | Delivered on time | 25 Oct 2024 at 17:00 | [Sequence Diagrams](https://github.com/bounswe/bounswe2024group4/wiki/Sequence-Diagrams:-Fitness-and-Diet-Forum) |
+| Updated Project Plan | Delivered on time | 25 Oct 2024 at 17:00 |[Github Roadmap](https://github.com/orgs/bounswe/projects/76)|
+| Responsibility Assignment Matrix | Delivered on time | 25 Oct 2024 at 17:00 | [RAM](https://github.com/bounswe/bounswe2024group4/wiki/Customer-Milestone-1-Report:-Fitness-and-Diet-Forum#responsibility-assignment-matrix)|
+| Weekly reports and any additional meeting notes | Delivered on time | 25 Oct 2024 at 17:00 | [General Meeting Notes #2](https://github.com/bounswe/bounswe2024group4/wiki/General-Meeting-Notes-%232), [Lab4 Meeting Notes](https://github.com/bounswe/bounswe2024group4/wiki/Lab-4-Meeting-Notes), [General Meeting Notes #1](https://github.com/bounswe/bounswe2024group4/wiki/14.10.2024-%E2%80%90-General-Meeting-Notes-%231), [Lab3 Meeting Notes](https://github.com/bounswe/bounswe2024group4/wiki/Lab3-Meeting-Notes), [Lab2 Meeting Notes](https://github.com/bounswe/bounswe2024group4/wiki/01.10.2024-%E2%80%90-Lab2-Meeting-Notes), [Lab1 Meeting Notes](https://github.com/bounswe/bounswe2024group4/wiki/24.09.2024-%E2%80%90-Lab1-Meeting-Notes) |
+| Customer Milestone 1 Report | On progress | 25 Oct 2024 at 17:00 | [Milestone Report](https://github.com/bounswe/bounswe2024group4/wiki/Customer-Milestone-1-Report:-Fitness-and-Diet-Forum) |
+| A pre-release version of your software | Delivered on time | 22 Oct 2024 at 08:00 | [Release 0.1.0](https://github.com/bounswe/bounswe2024group4/releases/tag/customer-milestone-1) |
+
 ### Evaluation of the status of deliverables and its impact on your project plan (reflection).
 * #### Software Requirements Specification: 
 This document set clear expectations early, reducing ambiguity and aiding prioritization of tasks. By aligning requirements with the project plan, we minimized the need for mid-project revisions and were able to schedule tasks more effectively.
