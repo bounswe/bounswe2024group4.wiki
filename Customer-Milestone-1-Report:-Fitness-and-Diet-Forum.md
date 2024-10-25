@@ -27,7 +27,7 @@ empty cell -> None
 | | Berat Yılmaz | Bilge Kaan Güneyli | Miraç Öztürk | Murat Can Kocakulak | Zeynep Buse Aydın | Nurullah Uçan | Ceyhun Sonyürek | Ahmet Batuhan Canlı | Talha Ordukaya |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 **Design**| -- | -- | -- | -- | -- | -- | -- | -- | -- |
-Create scenario for creating and sharing diet program | -- | :large_blue_circle: | -- | -- | :red_circle: | -- | -- | -- | -- |
+Create scenario for creating and sharing diet program | -- | :large_blue_circle: | -- | :red_circle: | :red_circle: | -- | -- | -- | -- |
 | Create scenario for rating shared exercises and diet programs | -- | -- | -- | -- | -- | -- | :red_circle: | -- | -- |
 | Create scenario for logging in and interacting with a post | -- | -- | 🔴  | -- | -- | -- | -- | -- | -- |
 | Create scenario for chatting with another user | -- | -- | -- | -- | -- |:red_circle:| -- | -- | -- |
@@ -47,7 +47,7 @@ Create scenario for creating and sharing diet program | -- | :large_blue_circle:
 | Create sequence diagram for Wikidata and Nutrition Analysis API Integration | -- | :large_blue_circle: | -- | -- | :red_circle: | -- | -- | -- | :large_blue_circle: |
 | Create sequence diagram of Exercises API integration | -- | :red_circle: | -- | -- | :large_blue_circle: | -- | -- | -- | :large_blue_circle: |
 | Create sequence diagram of post interactions | -- | -- | 🔴  | -- | -- | -- | -- | -- | -- |
-| Create the class diagram of the "Fitness and Diet Forum" project | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create the class diagram of the "Fitness and Diet Forum" project | -- | -- | -- | :red_circle: | -- | -- | -- | -- | -- |
 | Create the use case diagram of the "Fitness and Diet Forum" project | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **Mobile Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Initialize | :large_blue_circle: | -- | -- | -- | -- | :large_blue_circle: | :red_circle: | -- | -- |
