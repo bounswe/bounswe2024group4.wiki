@@ -70,7 +70,7 @@ Create scenario for creating and sharing diet program | -- | -- | -- | -- | :red
 | Implement Workout Program Creation | -- | :red_circle: | -- | -- | -- | -- | -- | -- | -- |
 | Implement Authentication in Backend | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create README for Backend | -- | :large_blue_circle: | -- | -- | -- | -- | -- | -- | -- |
-| Create general README | -- | :red_circle: | -- | -- | -- | -- | -- | -- | -- |
+| Create general README | -- | :red_circle: | -- | -- | :large_blue_circle: | -- | -- | -- | -- |
 | Dockerize | -- | :red_circle: | -- | -- | -- | -- | -- | -- | -- |
 | **Report** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create RAM for Milestone | -- | -- | -- | -- | -- | -- | -- | -- | -- |
