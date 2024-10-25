@@ -482,7 +482,7 @@ I contributed to the project design by creating scenarios and preparing sequence
 - [#373](https://github.com/bounswe/bounswe2024group4/pull/373) Workout program component added to mobile
 - [#383](https://github.com/bounswe/bounswe2024group4/pull/383) Partially implement exercise creation UI (Reviewed)
 - [#390](https://github.com/bounswe/bounswe2024group4/pull/390) A widget for workout programs to edit them
-- [#391](https://github.com/bounswe/bounswe2024group4/pull/391) Finish exercise selection UI
+- [#391](https://github.com/bounswe/bounswe2024group4/pull/391) Finish exercise selection UI (Reviewed)
 
 #### Additional information: 
 Attended all labs, worked hard, implemented lots of codes and contributed to our strong teamwork.
