@@ -438,7 +438,7 @@ I contributed significantly to the development of the feed (home) page UI and ou
 - [#335](https://github.com/bounswe/bounswe2024group4/issues/335) Create scenario for [chatting with another user](https://github.com/bounswe/bounswe2024group4/wiki/Scenario-5:-Chatting-with-Another-User)
 - [#344](https://github.com/bounswe/bounswe2024group4/issues/344) Research and document [W3C Standards](https://github.com/bounswe/bounswe2024group4/wiki/W3C-Standards)
 - [#350](https://github.com/bounswe/bounswe2024group4/issues/350) Create sequence diagrams of [deletion actions](https://github.com/bounswe/bounswe2024group4/wiki/Sequence-Diagrams:-Fitness-and-Diet-Forum#deletion-actions)
-- [#413](https://github.com/bounswe/bounswe2024group4/issues/413) Create the project plan on the roadmap
+- [#413](https://github.com/bounswe/bounswe2024group4/issues/413) Create the project plan on the [roadmap](https://github.com/orgs/bounswe/projects/47/views/4)
 
 #### Pull requests that you have created, merged, and reviewed:
 - [#372](https://github.com/bounswe/bounswe2024group4/pull/372) Add Post Component and Integrate into Home Feed
