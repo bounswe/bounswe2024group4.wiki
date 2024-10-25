@@ -280,7 +280,7 @@ The table below displays these requirements regarding on which department the re
 <details>
 <summary>Member: Zeynep Buse Aydın</summary>
 Responsibilities:
-
+I was responsible for several key aspects of the project, including the design part and focusing on frontend on the code part. My responsibilities included creating sequence diagrams of creating meal (and food) and exercise programs, designing scenarios for creating and sharing diet, and diet API integration, implementing features in frontend and reviewing the frontend PRs.
 
 Main contributions:
 
