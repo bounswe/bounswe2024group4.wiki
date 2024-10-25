@@ -343,8 +343,10 @@ Non-code-related significant issues:
 - [#355](https://github.com/bounswe/bounswe2024group4/issues/355) - created sequence diagram of adding exercise to database
 - [#357](https://github.com/bounswe/bounswe2024group4/issues/357) - created sequence diagram of Exercises API integration
 - [#405](https://github.com/bounswe/bounswe2024group4/issues/405) - updated requirements
+- [#356](https://github.com/bounswe/bounswe2024group4/issues/356) - reviewed sequence diagram of Wikidata and Edamam API integration 
+- [#375](https://github.com/bounswe/bounswe2024group4/issues/375) - reviewed backend readme
 
-Pull requests :
+Pull requests:
 - [#345](https://github.com/bounswe/bounswe2024group4/pull/345) - Initialized backend
 - [#377](https://github.com/bounswe/bounswe2024group4/pull/377) - Implemented the workout program endpoints and dockerized backend
 - [#401](https://github.com/bounswe/bounswe2024group4/pull/401) - Created general readme
@@ -352,6 +354,7 @@ Pull requests :
 - [#400](https://github.com/bounswe/bounswe2024group4/pull/400) - Reviewed backend readme
 
 Additional information: 
+We created the presentation scenario with my friends. I participated in all the meetings and as addition, I made a lot of communication on Whatsapp in order to decide certain aspects of the project. 
 </details>
 
 <details>
@@ -457,7 +460,7 @@ Pull requests :
 - [PR-379](https://github.com/bounswe/bounswe2024group4/pull/379) – I reviewed meals feature created by Buse.
 I have not encountered any conflict issues.
 
-Additional information: I controlled the computer when we show our frontend part in our demo, We worked on a scenerio for it. Also I communicate with my team via whatsapp to exchange ideas.
+Additional information: I controlled the computer when we show our frontend part in our demo, We worked on a scenario for it. Also I communicate with my team via whatsapp to exchange ideas.
 
 </details>
 
