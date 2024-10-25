@@ -49,10 +49,10 @@ Create scenario for creating and sharing diet program | -- | -- | -- | -- | :red
 | Create the class diagram of the "Fitness and Diet Forum" project | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create the use case diagram of the "Fitness and Diet Forum" project | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **Mobile Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Initialize | :large_blue_circle: | -- | -- | -- | -- | -- | -- | -- | -- |
-| Implement tab bar | :red_circle: | -- | -- | -- | -- | -- | -- | -- | -- |
-| Implement exercise selection UI | :red_circle: | -- | -- | -- | -- | -- | -- | -- | -- |
-| Implement exercise program widget | :large_blue_circle: | -- | -- | -- | -- | -- | -- | -- | -- |
+| Initialize | :large_blue_circle: | -- | -- | -- | -- | :large_blue_circle: | -- | -- | -- |
+| Implement tab bar | :red_circle: | -- | -- | -- | -- | :large_blue_circle: | -- | -- | -- |
+| Implement exercise selection UI | :red_circle: | -- | -- | -- | -- | :large_blue_circle: | -- | -- | -- |
+| Implement exercise program widget | :large_blue_circle: | -- | -- | -- | -- | :large_blue_circle: | -- | -- | -- |
 | Implement feed (home) page and post object | :large_blue_circle: | -- | -- | -- | -- | :red_circle:| -- | -- | -- |
 | Create readme | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **Research** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
