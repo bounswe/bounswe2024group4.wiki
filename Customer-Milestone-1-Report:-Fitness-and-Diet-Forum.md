@@ -29,7 +29,7 @@ empty cell -> None
 **Design**| -- | -- | -- | -- | -- | -- | -- | -- | -- |
 Create scenario for creating and sharing diet program | -- | -- | -- | -- | :red_circle: | -- | -- | -- | -- |
 | Create scenario for rating shared exercises and diet programs | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Create scenario for logging in and interacting with a post | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create scenario for logging in and interacting with a post | -- | -- | 🔴  | -- | -- | -- | -- | -- | -- |
 | Create scenario for chatting with another user | -- | -- | -- | -- | -- |:red_circle:| -- | -- | -- |
 | Create scenario for creating and sharing exercise program | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create user requirements | -- | :red_circle: | -- | -- | :large_blue_circle: | -- | -- | -- | -- |
@@ -46,6 +46,7 @@ Create scenario for creating and sharing diet program | -- | -- | -- | -- | :red
 | Create sequence diagram of adding exercise to database | -- | :red_circle: | -- | -- | :large_blue_circle:| -- | -- | -- | :large_blue_circle: |
 | Create sequence diagram for Wikidata and Nutrition Analysis API Integration | -- | :large_blue_circle: | -- | -- | :red_circle: | -- | -- | -- | :large_blue_circle: |
 | Create sequence diagram of Exercises API integration | -- | :red_circle: | -- | -- | :large_blue_circle: | -- | -- | -- | :large_blue_circle: |
+| Create sequence diagram of post interactions | -- | -- | 🔴  | -- | -- | -- | -- | -- | -- |
 | Create the class diagram of the "Fitness and Diet Forum" project | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create the use case diagram of the "Fitness and Diet Forum" project | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **Mobile Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
@@ -58,11 +59,11 @@ Create scenario for creating and sharing diet program | -- | -- | -- | -- | :red
 | **Research** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Research W3C | -- | -- | -- | -- | -- |:red_circle: | -- | -- | -- |
 | **Frontend Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Initialize | -- | -- | -- | -- | :red_circle: | -- | -- | -- | -- |
+| Initialize | -- | -- | 🔵  | -- | :red_circle: | -- | -- | -- | -- |
 | Dockerize | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Create the home page and dashboard | -- | -- | -- | -- | :large_blue_circle: | -- | -- | -- | -- |
-| Create post component | -- | -- | -- | -- | :large_blue_circle: | -- | -- | -- | -- |
-| Implement My Meals page | -- | -- | -- | -- | :red_circle: | -- | -- | -- | -- |
+| Create the home page and dashboard | -- | -- | 🔵  | -- | :large_blue_circle: | -- | -- | -- | -- |
+| Create post component | -- | -- | 🔴  | -- | :large_blue_circle: | -- | -- | -- | -- |
+| Implement My Meals page | -- | -- | 🔵  | -- | :red_circle: | -- | -- | -- | -- |
 | implement create a meal UI | -- | -- | -- | -- | :red_circle: | -- | -- | -- | -- |
 | Create readme for frontend | -- | -- | -- | -- | :red_circle: | -- | -- | -- | -- |
 | **Backend Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
@@ -76,7 +77,7 @@ Create scenario for creating and sharing diet program | -- | -- | -- | -- | :red
 | Create RAM for Milestone | :red_circle: | -- | -- | -- | -- | -- | -- | -- | -- |
 | Requirements addressed | -- | :red_circle: | -- | -- | -- | -- | -- | -- | -- |
 | Summary of the project| -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Evaluation of tools | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Evaluation of tools | -- | -- | 🔴  | -- | -- | -- | -- | -- | -- |
 | Summary of the customer feedback and reflections | -- | -- | -- | -- | :red_circle: | -- | -- | -- | -- |
 | ⁠Add evaluation of the status of deliverables | -- | -- | -- | -- | -- | -- | -- | -- | :red_circle: |
 |  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
