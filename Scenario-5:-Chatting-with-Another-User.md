@@ -30,7 +30,9 @@
 
 
 ### Acceptance Criteria
-* 
+* 1.2.4.1 Search shall return several results for each query.
+* 1.2.6.2 Each member shall be able to view other members’ profile pages as well as his/her own including their profile information: that member's profile photo, biography, number of followers, rating, previous posts, workout and diet programs.
+* 1.1.2.3.8 Members shall be able to create direct messaging sessions with other members.
 
 ### Mockups
 #### Web
