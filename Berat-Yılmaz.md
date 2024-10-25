@@ -38,6 +38,10 @@ Hey, I'm Berat! I'm a senior computer engineering student. In the times I'm not 
 ---
 
 ## Personal effort
+
+<details>
+<summary>Cmpe 352 Efforts</summary>
+
 <details>
   <summary>Week 1</summary>
 
@@ -184,8 +188,6 @@ Hey, I'm Berat! I'm a senior computer engineering student. In the times I'm not 
 
 </details>
 
-</details>
-
 <details>
   <summary>Week 14 </summary>
 
@@ -198,5 +200,4 @@ Hey, I'm Berat! I'm a senior computer engineering student. In the times I'm not 
 | Deploy NBA Forum.| Devops | 1 hour | - |
 
 </details>
-
 
