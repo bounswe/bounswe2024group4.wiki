@@ -32,20 +32,20 @@ Create scenario for creating and sharing diet program | -- | -- | -- | -- | -- |
 | Create scenario for logging in and interacting with a post | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create scenario for chatting with another user | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create scenario for creating and sharing exercise program | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Create user requirements | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Create system requirements | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Create non-functional requirements | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create user requirements | -- | :red_circle: | -- | -- | -- | -- | -- | -- | -- |
+| Create system requirements | -- | :red_circle: | -- | -- | -- | -- | -- | -- | -- |
+| Create non-functional requirements | -- | :large_blue_circle: | -- | -- | -- | -- | -- | -- | -- |
 | Create mockups (mobile) for scenarios | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Create mockups (web) for scenarios | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Create sequence diagrams of creation actions | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create mockups (web) for scenarios | -- | :large_blue_circle: | -- | -- | -- | -- | -- | -- | -- |
+| Create sequence diagrams of creation actions | -- | :red_circle: | -- | -- | -- | -- | -- | -- | -- |
 | Create sequence diagrams of deletion actions | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create sequence diagrams of view actions | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create sequence diagrams of rating a program and supermember actions | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Create sequence diagram of searching | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create sequence diagram of searching | -- | :red_circle: | -- | -- | -- | -- | -- | -- | -- |
 | Create sequence diagrams of follow actions and account features | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Create sequence diagram of adding exercise to database | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Create sequence diagram for Wikidata and Nutrition Analysis API Integration | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Create sequence diagram of Exercises API integration | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create sequence diagram of adding exercise to database | -- | :red_circle: | -- | -- | -- | -- | -- | -- | -- |
+| Create sequence diagram for Wikidata and Nutrition Analysis API Integration | -- | :large_blue_circle: | -- | -- | -- | -- | -- | -- | -- |
+| Create sequence diagram of Exercises API integration | -- | :red_circle: | -- | -- | -- | -- | -- | -- | -- |
 | Create the class diagram of the "Fitness and Diet Forum" project | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create the use case diagram of the "Fitness and Diet Forum" project | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **Mobile Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
@@ -64,14 +64,15 @@ Create scenario for creating and sharing diet program | -- | -- | -- | -- | -- |
 | implement create a meal UI | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create readme for frontend | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **Backend Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Initialize | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Implement Workout Program Creation | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Initialize | -- | :red_circle: | -- | -- | -- | -- | -- | -- | -- |
+| Implement Workout Program Creation | -- | :red_circle: | -- | -- | -- | -- | -- | -- | -- |
 | Implement Authentication in Backend | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Create README for Backend | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Dockerize | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create README for Backend | -- | -- | :large_blue_circle: | -- | -- | -- | -- | -- | -- |
+| Create general README | -- | :red_circle: | -- | -- | -- | -- | -- | -- | -- |
+| Dockerize | -- | :red_circle: | -- | -- | -- | -- | -- | -- | -- |
 | **Report** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create RAM for Milestone | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Requirements addressed | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Requirements addressed | -- | :red_circle: | -- | -- | -- | -- | -- | -- | -- |
 | Summary of the project| -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Evaluation of tools | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Summary of the customer feedback and reflections | -- | -- | -- | -- | -- | -- | -- | -- | -- |
