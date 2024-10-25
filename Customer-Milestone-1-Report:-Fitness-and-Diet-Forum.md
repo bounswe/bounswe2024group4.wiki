@@ -28,7 +28,7 @@ empty cell -> None
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 **Design**| -- | -- | -- | -- | -- | -- | -- | -- | -- |
 Create scenario for creating and sharing diet program | -- | :large_blue_circle: | -- | -- | :red_circle: | -- | -- | -- | -- |
-| Create scenario for rating shared exercises and diet programs | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create scenario for rating shared exercises and diet programs | -- | -- | -- | -- | -- | -- | :red_circle: | -- | -- |
 | Create scenario for logging in and interacting with a post | -- | -- | 🔴  | -- | -- | -- | -- | -- | -- |
 | Create scenario for chatting with another user | -- | -- | -- | -- | -- |:red_circle:| -- | -- | -- |
 | Create scenario for creating and sharing exercise program | -- | -- | -- | -- | -- | -- | -- | -- | -- |
@@ -42,7 +42,7 @@ Create scenario for creating and sharing diet program | -- | :large_blue_circle:
 | Create sequence diagrams of view actions | -- | -- | -- | -- | -- | -- | -- | -- | :red_circle: |
 | Create sequence diagrams of rating a program and supermember actions | -- | -- | -- | -- | -- | -- | -- | -- | :large_blue_circle: |
 | Create sequence diagram of searching | -- | :red_circle: | -- | -- | -- | -- | -- | -- | :large_blue_circle: |
-| Create sequence diagrams of follow actions and account features | -- | -- | -- | -- | -- | -- | -- | -- | :large_blue_circle: |
+| Create sequence diagrams of follow actions and account features | -- | -- | -- | -- | -- | -- | :red_circle: | -- | :large_blue_circle: |
 | Create sequence diagram of adding exercise to database | -- | :red_circle: | -- | -- | :large_blue_circle:| -- | -- | -- | :large_blue_circle: |
 | Create sequence diagram for Wikidata and Nutrition Analysis API Integration | -- | :large_blue_circle: | -- | -- | :red_circle: | -- | -- | -- | :large_blue_circle: |
 | Create sequence diagram of Exercises API integration | -- | :red_circle: | -- | -- | :large_blue_circle: | -- | -- | -- | :large_blue_circle: |
@@ -50,11 +50,11 @@ Create scenario for creating and sharing diet program | -- | :large_blue_circle:
 | Create the class diagram of the "Fitness and Diet Forum" project | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create the use case diagram of the "Fitness and Diet Forum" project | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **Mobile Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Initialize | :large_blue_circle: | -- | -- | -- | -- | :large_blue_circle: | -- | -- | -- |
-| Implement tab bar | :red_circle: | -- | -- | -- | -- | :large_blue_circle: | -- | -- | -- |
-| Implement exercise selection UI | :red_circle: | -- | -- | -- | -- | :large_blue_circle: | -- | -- | -- |
-| Implement exercise program widget | :large_blue_circle: | -- | -- | -- | -- | :large_blue_circle: | -- | -- | -- |
-| Implement feed (home) page and post object | :large_blue_circle: | -- | -- | -- | -- | :red_circle:| -- | -- | -- |
+| Initialize | :large_blue_circle: | -- | -- | -- | -- | :large_blue_circle: | :red_circle: | -- | -- |
+| Implement tab bar | :red_circle: | -- | -- | -- | -- | :large_blue_circle: | :large_blue_circle: | -- | -- |
+| Implement exercise selection UI | :red_circle: | -- | -- | -- | -- | :large_blue_circle: | :large_blue_circle: | -- | -- |
+| Implement exercise program widget | :large_blue_circle: | -- | -- | -- | -- | :large_blue_circle: | :red_circle: | -- | -- |
+| Implement feed (home) page and post object | :large_blue_circle: | -- | -- | -- | -- | :red_circle:| :large_blue_circle: | -- | -- |
 | Create readme | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | **Research** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Research W3C | -- | -- | -- | -- | -- |:red_circle: | -- | -- | -- |
@@ -79,6 +79,7 @@ Create scenario for creating and sharing diet program | -- | :large_blue_circle:
 | Summary of the project| -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Evaluation of tools | -- | -- | 🔴  | -- | -- | -- | -- | -- | -- |
 | Summary of the customer feedback and reflections | -- | -- | -- | -- | :red_circle: | -- | -- | -- | -- |
+| ⁠List and status of deliverables | -- | -- | -- | -- | -- | -- | :red_circle: | -- | -- |
 | ⁠Add evaluation of the status of deliverables | -- | -- | -- | -- | -- | -- | -- | -- | :red_circle: |
 | Project Plan| -- | -- | -- | -- | -- | :red_circle: | -- | -- | -- |
 |  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
