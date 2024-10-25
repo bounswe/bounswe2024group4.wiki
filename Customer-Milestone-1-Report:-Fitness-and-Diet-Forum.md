@@ -21,7 +21,9 @@
 ### [Communication Plan](https://github.com/bounswe/bounswe2024group4/wiki/Communication-Plan)
 
 ### Responsibility Assignment Matrix
-
+:red_circle: C -> Contributed \
+:large_blue_circle: R -> Reviewed \
+empty cell -> None 
 | | Berat Yılmaz | Bilge Kaan Güneyli | Miraç Öztürk | Murat Can Kocakulak | Zeynep Buse Aydın | Nurullah Uçan | Ceyhun Sonyürek | Ahmet Batuhan Canlı | Talha Ordukaya |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 **Design**| -- | -- | -- | -- | -- | -- | -- | -- | -- |
