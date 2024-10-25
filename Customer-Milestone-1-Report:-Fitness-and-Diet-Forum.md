@@ -283,10 +283,15 @@ Non-code-related significant issues: 
 Pull requests that you have created, merged, and reviewed:
 
 - [#366](https://github.com/bounswe/bounswe2024group4/pull/366) Add tab bar to mobile
+
  - [#383](https://github.com/bounswe/bounswe2024group4/pull/383) Partially implement exercise creation UI
+
  - [#391](https://github.com/bounswe/bounswe2024group4/pull/391) Finish exercise selection UI
+
  - [#398](https://github.com/bounswe/bounswe2024group4/pull/398) Add frontend to docker compose
+
  - [#399](https://github.com/bounswe/bounswe2024group4/pull/399) Use backend to get exercises
+
  - [#404](https://github.com/bounswe/bounswe2024group4/pull/404) Fix exercise selection UI
 
 Reviewed or merged:
