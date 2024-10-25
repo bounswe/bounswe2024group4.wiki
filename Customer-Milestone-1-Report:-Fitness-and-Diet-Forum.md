@@ -67,12 +67,12 @@ Create scenario for creating and sharing diet program | -- | :large_blue_circle:
 | implement create a meal UI | -- | -- | -- | -- | :red_circle: | -- | -- | -- | -- |
 | Create readme for frontend | -- | -- | -- | -- | :red_circle: | -- | -- | -- | -- |
 | **Backend Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Initialize | -- | :red_circle: | -- | -- | -- | -- | -- | -- | :large_blue_circle: |
-| Implement Workout Program Creation | -- | :red_circle: | -- | -- | -- | -- | -- | -- | :large_blue_circle: |
-| Implement Authentication in Backend | -- | -- | -- | -- | -- | -- | -- | -- | :red_circle: |
-| Create README for Backend | -- | :large_blue_circle: | -- | -- | -- | -- | -- | -- | :large_blue_circle: |
+| Initialize | -- | :red_circle: | -- | :red_circle: | -- | -- | -- | -- | :large_blue_circle: |
+| Implement Workout Program Creation | -- | :red_circle: | -- | :large_blue_circle: | -- | -- | -- | -- | :large_blue_circle: |
+| Implement Authentication in Backend | -- | -- | -- | :large_blue_circle: | -- | -- | -- | -- | :red_circle: |
+| Create README for Backend | -- | :large_blue_circle: | -- | :red_circle: | -- | -- | -- | -- | :large_blue_circle: |
 | Create general README | -- | :red_circle: | -- | -- | :large_blue_circle: | -- | -- | -- | :large_blue_circle: |
-| Dockerize | -- | :red_circle: | -- | -- | -- | -- | -- | -- | :large_blue_circle: |
+| Dockerize | -- | :red_circle: | -- | :red_circle: | -- | -- | -- | -- | :large_blue_circle: |
 | **Report** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Create RAM for Milestone | :red_circle: | -- | -- | -- | -- | -- | -- | -- | -- |
 | Requirements addressed | -- | :red_circle: | -- | -- | -- | -- | -- | -- | -- |
