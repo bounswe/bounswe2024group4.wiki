@@ -22,6 +22,61 @@
 
 ### Responsibility Assignment Matrix
 
+| | Berat Yılmaz | Bilge Kaan Güneyli | Miraç Öztürk | Murat Can Kocakulak | Zeynep Buse Aydın | Nurullah Uçan | Ceyhun Sonyürek | Ahmet Batuhan Canlı | Talha Ordukaya |
+| -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+**Design**| -- | -- | -- | -- | -- | -- | -- | -- | -- |
+Create scenario for creating and sharing diet program | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create scenario for rating shared exercises and diet programs | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create scenario for logging in and interacting with a post | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create scenario for chatting with another user | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create scenario for creating and sharing exercise program | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create user requirements | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create system requirements | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create non-functional requirements | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create mockups (mobile) for scenarios | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create mockups (web) for scenarios | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create sequence diagrams of creation actions | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create sequence diagrams of deletion actions | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create sequence diagrams of view actions | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create sequence diagrams of rating a program and supermember actions | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create sequence diagram of searching | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create sequence diagrams of follow actions and account features | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create sequence diagram of adding exercise to database | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create sequence diagram for Wikidata and Nutrition Analysis API Integration | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create sequence diagram of Exercises API integration | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create the class diagram of the "Fitness and Diet Forum" project | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create the use case diagram of the "Fitness and Diet Forum" project | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| **Mobile Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Initialize | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Implement tab bar | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Implement exercise selection UI | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Implement exercise program widget | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Implement feed (home) page and post object | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create readme | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| **Frontend Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Initialize | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Dockerize | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create the home page and dashboard | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create post component | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Implement My Meals page | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| implement create a meal UI | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create readme for frontend | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| **Backend Implementation** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Initialize | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Implement Workout Program Creation | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Implement Authentication in Backend | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create README for Backend | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Dockerize | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| **Report** | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Create RAM for Milestone | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Requirements addressed | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Summary of the project| -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Evaluation of tools | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Summary of the customer feedback and reflections | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+|  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+|  | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+
+
 ### Weekly reports and any additional meeting notes
 
 * [General Meeting Notes #2](https://github.com/bounswe/bounswe2024group4/wiki/General-Meeting-Notes-%232)
