@@ -88,7 +88,7 @@ We will keep track of the following activities:
 ```
 ## Rating
 - Why?: We are aiming to suggest recently the most highly rated members to everyone.
-javascript
+```javascript
 {
  "@context": "https://www.w3.org/ns/activitystreams",
   "summary": "Sally rated Buse 5.",
@@ -104,10 +104,10 @@ javascript
   "rating": 5,
   "published": "2024-10-10T23:00:00Z"
 }
-
+```
 ## Post Deletion
 - Why?: In case of an unpleasant event such as abusement takes place, we want to keep track of the problematic post from the user for everyone's security.
-javascript
+```javascript
 {
  "@context": "https://www.w3.org/ns/activitystreams",
   "summary": "Ceyhun deleted post.",
@@ -123,10 +123,11 @@ javascript
   },
   "deleted": "2024-10-10T23:00:00Z"
 }
+```
 
 ## Comment Deletion
 - Why?: In case of an unpleasant event such as abusement takes place, we want to keep track of the problematic post from the user for everyone's security.
-javascript
+```javascript
 {
  "@context": "https://www.w3.org/ns/activitystreams",
   "summary": "Ceyhun deleted comment.",
@@ -142,7 +143,7 @@ javascript
   },
   "deleted": "2024-10-10T23:00:00Z"
 }
-
+```
 ## View Meal
 - Why?: We are aiming to inform users how popular they are among the community via notifying them how many people viewed their meals in some period of time. We also want to suggest similar meals to the person who viewed using this data.
 ```javascript
