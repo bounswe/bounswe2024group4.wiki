@@ -26,3 +26,28 @@ The purpose of Activity Streams is to make it easy to share and track actions ac
 
 # The Requirements of Activity Streams
 # How will Activity Streams be enforced in practice in our project?
+We will keep track of the following activities:
+## Profile View
+- Why?: We are aiming to inform users how popular they are among the community via notifying them how many people viewed their profile in some period of time.
+```javascript
+{
+ "@context": "https://www.w3.org/ns/activitystreams",
+  "summary": "Sally viewed Buse profile.",
+  "type": "View",
+  "actor": {
+    "type": "Person",
+    "name": "Sally"
+  },
+  "object": {
+    "type": "Person",
+    "name": "Buse"
+  },
+  "published": "2024-10-10T23:00:00Z"
+}
+```
+## Rating
+## Post Deletion
+## Comment Deletion
+## Meal Bookmarking
+## Comment Bookmarking
+## Follow
