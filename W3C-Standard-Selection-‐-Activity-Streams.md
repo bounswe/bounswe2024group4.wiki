@@ -87,8 +87,103 @@ We will keep track of the following activities:
 }
 ```
 ## Rating
+- Why?: We are aiming to suggest recently the most highly rated members to everyone.
+javascript
+{
+ "@context": "https://www.w3.org/ns/activitystreams",
+  "summary": "Sally rated Buse 5.",
+  "type": "Update",
+  "actor": {
+    "type": "Person",
+    "name": "Sally"
+  },
+  "object": {
+    "type": "Person",
+    "name": "Buse"
+  },
+  "rating": 5,
+  "published": "2024-10-10T23:00:00Z"
+}
+
 ## Post Deletion
+- Why?: In case of an unpleasant event such as abusement takes place, we want to keep track of the problematic post from the user for everyone's security.
+javascript
+{
+ "@context": "https://www.w3.org/ns/activitystreams",
+  "summary": "Ceyhun deleted post.",
+  "type": "Delete",
+  "actor": {
+    "type": "Person",
+    "name": "Ceyhun"
+  },
+  "object": {
+    "type": "Object",
+    "content": "I hate everyone.",
+    "id": 342
+  },
+  "deleted": "2024-10-10T23:00:00Z"
+}
+
 ## Comment Deletion
-## Meal Bookmarking
-## Comment Bookmarking
-## Follow
+- Why?: In case of an unpleasant event such as abusement takes place, we want to keep track of the problematic post from the user for everyone's security.
+javascript
+{
+ "@context": "https://www.w3.org/ns/activitystreams",
+  "summary": "Ceyhun deleted comment.",
+  "type": "Delete",
+  "actor": {
+    "type": "Person",
+    "name": "Ceyhun"
+  },
+  "object": {
+    "type": "Object",
+    "content": "I hate everyone.",
+    "id": 3253
+  },
+  "deleted": "2024-10-10T23:00:00Z"
+}
+
+## View Meal
+- Why?: We are aiming to inform users how popular they are among the community via notifying them how many people viewed their meals in some period of time. We also want to suggest similar meals to the person who viewed using this data.
+```javascript
+{
+ "@context": "https://www.w3.org/ns/activitystreams",
+  "summary": "Sally viewed Buse's meal.",
+  "type": "View",
+  "actor": {
+    "type": "Person",
+    "name": "Sally"
+  },
+  "object": {
+    "type": "Object",
+    "generated": {
+       "Person": "Buse",
+       "type": "meal",
+       "id": 37482
+    }
+  },
+  "published": "2024-10-10T23:00:00Z"
+}
+```
+## View Exercise
+- Why?: We are aiming to inform users how popular they are among the community via notifying them how many people viewed their exercise programs in some period of time. We also want to suggest similar exercises to the person who viewed using this data.
+```javascript
+{
+ "@context": "https://www.w3.org/ns/activitystreams",
+  "summary": "Sally viewed Buse's exercise.",
+  "type": "View",
+  "actor": {
+    "type": "Person",
+    "name": "Sally"
+  },
+  "object": {
+    "type": "Object",
+    "generated": {
+       "Person": "Buse",
+       "type": "exercise",
+       "id": 934892
+    }
+  },
+  "published": "2024-10-10T23:00:00Z"
+}
+```
