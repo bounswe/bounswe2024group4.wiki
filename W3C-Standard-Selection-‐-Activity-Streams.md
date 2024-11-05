@@ -25,6 +25,47 @@ The purpose of Activity Streams is to make it easy to share and track actions ac
 
 
 # The Requirements of Activity Streams
+#### 1. Good Design Patterns
+- **Interoperability**: The design must facilitate seamless interaction and data exchange between different systems, like social media platforms or project management tools.
+- **Consistency:** The representation of activities should follow consistent rules to be understood universally.
+- **Flexibility:** The system should be flexible enough to accommodate various types of activities, objects, and actors.
+
+#### 2. Standardized Components
+- **Actors, Verbs, and Objects: **These are the core elements of any activity. Each activity should clearly specify:
+  - Actor: Who is performing the action.
+  - Verb: What action is being performed (e.g., Add, Delete, Update, View). 
+  - Object: What is being acted upon.
+- ** Context:** The activity should provide additional information or context to clarify the action when necessary.
+
+#### 3. Protocols and Data Formats
+- ** Use of JSON-LD:** Activity Streams data must be serialized using JSON-LD to make it machine-readable and easily interpretable by applications.
+-  **Namespace Support: **Activity Streams should use namespaces to ensure that terms and definitions are well-defined and unambiguous.
+
+#### 4. Notification System
+- Subscription and Notification Mechanisms: Applications should allow users to subscribe to updates and receive notifications when relevant activities occur. This includes:
+  - Real-time Updates: The system should efficiently notify subscribers of changes.
+  - Observer Pattern: Implements the Observer Design Pattern, where state changes in one object trigger notifications to other dependent objects.
+
+#### 5. Minimal Coupling
+- The subject (actor) should only know about the abstract interface of observers (subscribers), not the concrete implementations. This ensures a low level of dependency, making the system more maintainable and scalable.
+
+#### 6. Handling State Changes
+- When the state of a subject changes (e.g., a user views the profile page of another user), this change must trigger appropriate updates to observers (e.g., the user whose profile page is viewed). The system must handle state changes efficiently to maintain data consistency.
+
+#### 7. Response Types and Codes
+- The system should define and adhere to standard response types and status codes. For example, it should specify success or error codes when processing activities.
+
+#### 8. Compliance with Vocabulary and Specifications
+- The system must adhere to the Activity Streams 2.0 vocabulary, using predefined object and activity types (like Person, Delete, Follow, etc.) as outlined in the standard.
+- ** Serialization:** It should use JSON-LD serialization to ensure data compatibility and efficient parsing.
+
+#### 9. Scalability and Performance
+- The implementation must be optimized to handle large volumes of activity data and provide efficient real-time updates when needed.
+
+#### 10. Security and Privacy
+- The system must ensure that sensitive information is protected and that users have control over their activity data and who can see or subscribe to it.
+- Authentication and Authorization: Must be implemented to restrict unauthorized access to data.
+
 # How will Activity Streams be enforced in practice in our project?
 We will keep track of the following activities:
 ## Profile View
