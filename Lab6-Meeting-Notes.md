@@ -17,6 +17,7 @@ _**Notes by:**_ \
 
 # Agenda
 * Discuss what to implement this lab for UX and UI similarity in both web and mobile.
+* Discuss the required enpoints for backend. 
 
 # Action Items
 * User stories will be created. One for exercises feature, one for meals feature.
