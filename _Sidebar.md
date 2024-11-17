@@ -47,6 +47,7 @@
 * [Lab3 Meeting Notes](https://github.com/bounswe/bounswe2024group4/wiki/Lab3-Meeting-Notes)
 * [Lab2 Meeting Notes](https://github.com/bounswe/bounswe2024group4/wiki/01.10.2024-%E2%80%90-Lab2-Meeting-Notes)
 * [Lab1 Meeting Notes](https://github.com/bounswe/bounswe2024group4/wiki/24.09.2024-%E2%80%90-Lab1-Meeting-Notes)
+* [Frontend Meeting Notes #1](https://github.com/bounswe/bounswe2024group4/wiki/Frontend-Meeting-Notes-%231)
 
 ## 📝 Lab Reports
 * [Lab6 Report](https://github.com/bounswe/bounswe2024group4/wiki/Lab6-Report)
