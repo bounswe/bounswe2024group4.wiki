@@ -23,6 +23,6 @@ _**Notes by:**_
 ## Tasks  
 | Task                              | Assignee          | Deadline    |  
 |-----------------------------------|-------------------|-------------|  
-| Complete and enhance the Post     | Zeynep Buse Aydın | 19.11.2024  |  
+| Complete and enhance the Profile Page     | Zeynep Buse Aydın | 19.11.2024  |  
 | Implement the Login feature       | Batuhan Canlı     | 19.11.2024  |  
 | Finalize Exercise and connect it to the backend | Miraç Öztürk      | 19.11.2024  |  
