@@ -50,6 +50,7 @@
 * [Frontend Meeting Notes #1](https://github.com/bounswe/bounswe2024group4/wiki/Frontend-Meeting-Notes-%231)
 
 ## 📝 Lab Reports
+* [Lab7 Report](https://github.com/bounswe/bounswe2024group4/wiki/Lab7-Report)
 * [Lab6 Report](https://github.com/bounswe/bounswe2024group4/wiki/Lab6-Report)
 * [Lab5 Report](https://github.com/bounswe/bounswe2024group4/wiki/Lab-5-report)
 * [Lab4 Report](https://github.com/bounswe/bounswe2024group4/wiki/Lab-4-Report)
