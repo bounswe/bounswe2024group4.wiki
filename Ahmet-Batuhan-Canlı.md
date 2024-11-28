@@ -89,3 +89,45 @@ Hi I am Batuhan.I am currently in my 4th year of studies
 
 </details>
 
+
+<details>
+  <summary>Week 7</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Attending lab session | Communication | 2 hour | - |
+
+
+</details>
+
+<details>
+  <summary>Week 8</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Attending lab session | Communication | 2 hour | - |
+| Login and Signup page ui |Deliverable | 2 hour |  -|
+
+</details>
+
+<details>
+  <summary>Week 9</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Attending lab session | Communication | 2 hour | - |
+| Connecting login and signup pages with backend |Deliverable | 4 hour |  -|
+
+
+</details>
+
+<details>
+  <summary>Week 10</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Attending Milestone | Demo | 1 hour | - |
+| Implementing exercise tracking|Deliverable | 3 hour |  -|
+
+
+</details>
