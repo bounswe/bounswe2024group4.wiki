@@ -60,8 +60,8 @@
 * [Lab1 Report](https://github.com/bounswe/bounswe2024group4/wiki/Lab1-Report)
 
 ## Milestone Reports
-* [Milestone 2 Report](https://github.com/bounswe/bounswe2024group4/wiki/Customer-Milestone-2:-Fitness-and-Diet-Forum)
 * [Milestone 1 Report](https://github.com/bounswe/bounswe2024group4/wiki/Customer-Milestone-1-Report:-Fitness-and-Diet-Forum)
+* [Milestone 2 Report](https://github.com/bounswe/bounswe2024group4/wiki/Customer-Milestone-2-Report:-Fitness-and-Diet-Forum)
 
 ## 🧪 Research
 * [W3C Standards](https://github.com/bounswe/bounswe2024group4/wiki/W3C-Standards)
