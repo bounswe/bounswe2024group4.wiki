@@ -189,7 +189,7 @@ workout_program/
 
 #### Code-related significant issues:
 - [#419](https://github.com/bounswe/bounswe2024group4/issues/419) I implemented the profile page in frontend.
-- [#425](https://github.com/bounswe/bounswe2024group4/issues/440) I finalized the exercises components and connected backend, implemented exercise creation functionality in frontend.
+- [#425](https://github.com/bounswe/bounswe2024group4/issues/425) I finalized the exercises components and connected backend, implemented exercise creation functionality in frontend.
 - [#438](https://github.com/bounswe/bounswe2024group4/issues/438) I implemented the rating functionality for exercises, couldn’t do meals since it was not ready in backend and we deprioritized.
 - [#439](https://github.com/bounswe/bounswe2024group4/issues/439) I implemented follow/unfollow feature in frontend.
 - [#440](https://github.com/bounswe/bounswe2024group4/issues/440) I implemented leaderboards (overall, meals and exercises) in frontend.
