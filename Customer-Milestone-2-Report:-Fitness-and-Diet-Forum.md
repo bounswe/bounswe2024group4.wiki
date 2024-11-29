@@ -1173,3 +1173,119 @@ http://68.183.213.92:8000/get-workouts/?username=kaan
 - [#488](https://github.com/bounswe/bounswe2024group4/pull/488) Signup and login for mobile (Reviewed)
 
 </details>
+
+<details>
+<summary>Member: Ceyhun Sonyürek</summary>
+
+#### Responsibilities:
+As a member of the mobile team, my primary responsibility is developing the mobile application by implementing new features, designing user interfaces, and adding components. I also ensure seamless integration of necessary APIs and database management functionalities in coordination with the backend team. Beyond my main duties, I contribute to the overall design and development efforts of the project, actively participate in team meetings to support decision-making processes, and fulfill tasks assigned by the team for successful project execution.
+
+#### Main contributions:
+Between Customer Milestone 1 and Customer Milestone 2, my main contributions were centered around enhancing the mobile application by adding new features, resolving bugs, improving existing functionalities, and reviewing my teammates’ work to provide feedback.
+
+One of my key tasks was implementing a leaderboard page in the mobile app. This page allows users to view rankings based on their ratings, which are fetched from the backend. To ensure the feature worked correctly, I wrote a unit test to validate its functionality. Additionally, I added the ability to view the user's profile after clicked them in the leaderboard.
+
+I also made significant updates to the profile page, which was initially designed by Nurullah. I enhanced it to display user information retrieved from the backend and improved its functionality so that the page's behavior dynamically adjusts depending on whether the profile being viewed belongs to the current user or another user. Additionally, I ensured that the backend endpoint for profile data was properly integrated, allowing the profile page to manage critical settings for both personal and external profiles.
+
+Another important contribution was integrating backend functionality into the login and signup pages, also designed by Nurullah. This integration enabled users to register and log in to the app seamlessly, ensuring a smooth authentication process and full access to the app's features.
+
+These contributions collectively strengthened the mobile app's functionality and improved the user experience, aligning the project with its goals.
+
+#### API contributions:
+I used the get_leaderboard endpoint as most complex similar to the get_workout_leaderboard and get_meal_leaderboard that are used in the same screen. This end points returns the all user's rating scores with a sorted list.
+
+##### Endpoint: 
+get_leaderboard/
+##### Request Payload:
+<pre>
+
+useEffect(() => {
+    const endpoints = {
+      combined: baseURL + '/get_leaderboard/',
+      workout: baseURL + '/get_workout_leaderboard/',
+      meal: baseURL + '/get_meal_leaderboard/',
+    };
+    fetchLeaderboard(endpoints[activeTab]);
+  }, [activeTab]);
+
+const fetchLeaderboard = async (endpoint: string) => {
+    try {
+      setLoading(true);
+      setError(null);
+      const response = await axios.get(endpoint);
+      if (response.status === 200) {
+        const dataKey =
+          activeTab === 'combined'
+            ? 'leaderboard'
+            : activeTab === 'workout'
+            ? 'workout_leaderboard'
+            : 'meal_leaderboard';
+        setLeaderboardData(response.data[dataKey]);
+      } else {
+        setError('Failed to fetch leaderboard data.');
+      }
+    } catch (err) {
+      setError('Something went wrong. Please try again later.');
+    } finally {
+      setLoading(false);
+}
+</pre>
+##### Response:
+<pre>
+{
+  "leaderboard": [
+    {
+      "username": "kaan",
+      "profile_picture": "",
+      "rating": 4.83333333333333
+    },
+    {
+      "username": "buseaydin",
+      "profile_picture": "",
+      "rating": 4
+    },
+    {
+      "username": "sinanengin",
+      "profile_picture": "",
+      "rating": 3.71428571428571
+    },
+    {
+      "username": "batu",
+      "profile_picture": "",
+      "rating": 3.25
+    },
+    {
+      "username": "Mcankk",
+      "profile_picture": "",
+      "rating": 3
+    },
+    {
+      "username": "muratcank",
+      "profile_picture": "",
+      "rating": null
+    }
+  ]
+}
+</pre>
+
+#### Code-related significant issues:
+- [#450](https://github.com/bounswe/bounswe2024group4/issues/450)
+- [#498](https://github.com/bounswe/bounswe2024group4/issues/498)
+- [#499](https://github.com/bounswe/bounswe2024group4/issues/499)
+- [#503](https://github.com/bounswe/bounswe2024group4/issues/503)
+
+#### Non-code-related significant issues:
+- [#513](https://github.com/bounswe/bounswe2024group4/issues/513)
+
+#### Pull requests:
+- [#429](https://github.com/bounswe/bounswe2024group4/pull/429)
+- [#475](https://github.com/bounswe/bounswe2024group4/pull/475)
+- [#480](https://github.com/bounswe/bounswe2024group4/pull/480)
+- [#488](https://github.com/bounswe/bounswe2024group4/pull/488)
+- [#491](https://github.com/bounswe/bounswe2024group4/pull/491)
+- [#502](https://github.com/bounswe/bounswe2024group4/pull/502)
+
+#### Additional information:
+Attended all labs, worked hard, implemented lots of codes and contributed to our strong teamwork. Also reviewed and gave feedback almost all pull requests developed by mobile team.
+</details>
+
