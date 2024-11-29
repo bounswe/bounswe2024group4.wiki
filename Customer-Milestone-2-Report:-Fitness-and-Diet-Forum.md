@@ -754,7 +754,8 @@ seeing bookmarked workouts added: get-bookmarked-workouts/
 *workout deletion added: 'workouts/delete/int:workout_id/'
 *minor improvements on workout logs, get workout programs by username and get workout logs of the user
 *Get methods contain url params now
-*Code urls part refactored for a more proper view- [#459](https://github.com/bounswe/bounswe2024group4/pull/459) Minor changes made inside workout_program, rate_workout, get_workout_by_id.
+*Code urls part refactored for a more proper view
+- [#459](https://github.com/bounswe/bounswe2024group4/pull/459) Minor changes made inside workout_program, rate_workout, get_workout_by_id.
 get_programs_by_user_id added for getting the weekly programs the spesific user created
 workout_log added for being able to mark a spesific workout and its exercises as "done" or "undone" with date date providing, making able to
 get_workout_logs_by_user added to get spesific users logs to use in the streak
