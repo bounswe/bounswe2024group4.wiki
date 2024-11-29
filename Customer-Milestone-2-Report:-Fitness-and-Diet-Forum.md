@@ -676,3 +676,97 @@ view_profile
 - I actively participated all the labs and meetings and did my best to help the team in the decision making processes. Also, I was always reachable for my teammates and I was quick in checking the issues they reported in order to prevent the coding process from any setbacks.
 
 </details>
+<details>
+<summary>Member: Murat Can Kocakulak</summary>
+
+#### Responsibilities:
+
+In this milestone, my core responsibilities were implementing weekly workout programs and handling the logic of tracking individual workouts inside the weekly programs, also setting the correct input and endpoints that the frontend can take. Besides that, I have also worked on optimizing other backend views functions and models like workout program, workout program creation, workout program rating, workout program bookmarking, getting all workouts of user, getting all workout logs of user, and workout program deleting. I also decided on which road we are going to use in order to keep the Activity Stream data of user in a proper way. I also reviewed other PR’s of my backend teammates. I also communicated with the frontend team in order to keep the endpoint connections to the frontend clean and understandable
+
+#### Main contributions:
+My main contributions are with the exercise program parts: I have checked every view function via postman to make sure they are compatible with the frontend, also created view functions like delete_workout_by_id, toggle_bookmark_workout, get_bookmarked_workouts, create_program, get_programs_by_username, workout_log, get_workout_logs_by_username, error_response, success_response, get_user_data,  validate_workout, validate_date. I also actively optimized and checked the other functions created by my teammates like get_workouts_by_username, get_workout_by_id, rate_workout, workout_program, get_exercises. I also reviewed and approved other works of my teammates in backend on different apps. I also worked actively on solving problems in the database migration parts.
+
+Besides these, I attended all the team meetings/labs and participated when needed.
+
+
+#### API contributions:
+In the backend part, one of the complex Api’s I have created was the ‘create_program’ api. This api makes the user be able to create weekly programs and display it. In order the function to work, proper json file with the ids of workouts and days should be given in the input.
+
+
+##### Endpoint: 
+<pre>
+create_program
+</pre>
+##### Request:
+<pre>
+/create-program/
+
+Input body:
+
+{
+    "workouts": {
+        "1": 10,  // Monday, workout_id 1
+        "2": 10,  // Tuesday, workout_id 2
+        "3": 10,  // Wednesday, workout_id 3
+        "4": 10,  // Thursday, workout_id 1
+        "5": 10   // Friday, workout_id 2
+    }
+}
+
+
+</pre>
+##### Response:
+<pre>
+{
+    'program_id': 6,
+    'user': {
+        'user_id': 1,
+        'username': ‘mcankk’
+    },
+    'days': [
+        {
+            'day': 'Monday',
+            'workout': {
+                'id': 2,
+                'name': ‘Full ‘Body Workout by Mcan
+            }
+        },
+        {
+            'day': 'Wednesday',
+            'workout': {
+                'id': 2,
+                'name': ‘Push ‘Workout by Mcan
+            }
+        }
+    ]
+}
+</pre>
+
+#### Code-related significant issues:
+- [#441](https://github.com/bounswe/bounswe2024group4/issues/441) Create weekly program api
+- [#442](https://github.com/bounswe/bounswe2024group4/issues/442) Implement tracking down workouts inside weekly programs
+- [#508](https://github.com/bounswe/bounswe2024group4/issues/508) Implement (un)bookmarking of workouts
+
+#### Non-code-related significant issues:
+- [#510](https://github.com/bounswe/bounswe2024group4/issues/510) Decided on the Activity Stream storage and categorization of the project
+
+#### Pull requests:
+- [#494](https://github.com/bounswe/bounswe2024group4/pull/494)*bookmarking added: workouts/toggle-bookmark/
+seeing bookmarked workouts added: get-bookmarked-workouts/
+*workout deletion added: 'workouts/delete/int:workout_id/'
+*minor improvements on workout logs, get workout programs by username and get workout logs of the user
+*Get methods contain url params now
+*Code urls part refactored for a more proper view- [#459](https://github.com/bounswe/bounswe2024group4/pull/459) Minor changes made inside workout_program, rate_workout, get_workout_by_id.
+get_programs_by_user_id added for getting the weekly programs the spesific user created
+workout_log added for being able to mark a spesific workout and its exercises as "done" or "undone" with date date providing, making able to
+get_workout_logs_by_user added to get spesific users logs to use in the streak
+*unnecessary functions from profile app deleted
+- [#428](https://github.com/bounswe/bounswe2024group4/pull/428) *weekly program addition
+*day-workout log addition
+*weekly programs and day-workout logs of the authenticated user
+- [#477] (https://github.com/bounswe/bounswe2024group4/pull/477) Reviewed Kaan’s work on enhancing workouts to include number of sets and reps
+- [#427] (https://github.com/bounswe/bounswe2024group4/pull/427) Reviewed Talha's PR for enhancing workouts in backend
+
+#### Additional information:
+- I actively participated all the labs and meetings and did my best to help the team in the decision making processes. 
+</details>
