@@ -27,7 +27,7 @@
 | 1.1.2.3.2 Members shall be able to delete their posts. | :red_circle: | :red_circle: | :red_circle: |
 | 1.1.2.3.3 Members shall be able to create diet and workout programs by combining options provided by the platform. | :large_orange_diamond: | :large_orange_diamond: | :large_orange_diamond: |
 | 1.1.2.3.4 Members shall be able to delete diet and workout programs that they have created. | :red_circle: | :red_circle: | :red_circle:|
-| 1.1.2.3.5 Members shall be able to view other members' posts. | :large_blue_circle: | : large_orange_diamond: | :red_circle: |
+| 1.1.2.3.5 Members shall be able to view other members' posts. | :large_blue_circle: | :large_orange_diamond: | :red_circle: |
 | 1.1.2.3.6 Members shall be able to comment on posts. | :large_blue_circle: |  | :large_orange_diamond: |
 | 1.1.2.3.7 Members shall be able to like and unlike posts. | :large_blue_circle: | : large_blue_circle: | :large_orange_diamond: |
 | 1.1.2.3.8 Members shall be able to create direct messaging sessions with other members. | :red_circle: | :red_circle: | :red_circle: |
