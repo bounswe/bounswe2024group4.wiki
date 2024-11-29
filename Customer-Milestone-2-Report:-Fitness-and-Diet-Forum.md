@@ -1284,8 +1284,13 @@ const fetchLeaderboard = async (endpoint: string) => {
 - [#488](https://github.com/bounswe/bounswe2024group4/pull/488)
 - [#491](https://github.com/bounswe/bounswe2024group4/pull/491)
 - [#502](https://github.com/bounswe/bounswe2024group4/pull/502)
+- [#454](https://github.com/bounswe/bounswe2024group4/pull/454) Reviewed
+- [#473](https://github.com/bounswe/bounswe2024group4/pull/473) Reviewed
+- [#489](https://github.com/bounswe/bounswe2024group4/pull/489) Reviewed
+- [#490](https://github.com/bounswe/bounswe2024group4/pull/490) Reviewed
+- [#492](https://github.com/bounswe/bounswe2024group4/pull/492) Reviewed
 
 #### Additional information:
-Attended all labs, worked hard, implemented lots of codes and contributed to our strong teamwork. Also reviewed and gave feedback almost all pull requests developed by mobile team.
+Attended all labs, worked hard, implemented lots of codes and contributed to our strong teamwork. Also reviewed and gave feedback nearly all pull requests developed by mobile team.
 </details>
 
