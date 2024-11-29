@@ -762,8 +762,8 @@ get_workout_logs_by_user added to get spesific users logs to use in the streak
 - [#428](https://github.com/bounswe/bounswe2024group4/pull/428) *weekly program addition
 *day-workout log addition
 *weekly programs and day-workout logs of the authenticated user
-- [#477] (https://github.com/bounswe/bounswe2024group4/pull/477) Reviewed Kaan’s work on enhancing workouts to include number of sets and reps
-- [#427] (https://github.com/bounswe/bounswe2024group4/pull/427) Reviewed Talha's PR for enhancing workouts in backend
+- [#477](https://github.com/bounswe/bounswe2024group4/pull/477) Reviewed Kaan’s work on enhancing workouts to include number of sets and reps
+- [#427](https://github.com/bounswe/bounswe2024group4/pull/427) Reviewed Talha's PR for enhancing workouts in backend
 
 #### Additional information:
 - I actively participated all the labs and meetings and did my best to help the team in the decision making processes. 
