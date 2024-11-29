@@ -816,3 +816,78 @@ I focused on key areas of the mobile application to enhance both functionality a
 
 #### Additional information:
 I attended all lab sessions and team meetings, actively contributing to discussions and providing input to align tasks and priorities.
+</details>
+<details>
+<summary>Member: Ahmet Batuhan Canlı</summary>
+
+#### Responsibilities:
+Creating login and signup pages and connecting them with the backend, Implementing exercise tracking mechanism for frontend.
+
+#### Main contributions:
+I created login and signup pages and connected them with the backend also I implemented exercise tracking mechanism.
+
+#### API contributions:
+As a frontend developer, the most complex endpoint I used during this milestone was workout_program. This endpoint corresponds to one of our most important features which is to create an exercise program. Given the list of exercises and workout name, the exercise program is created for the user.
+
+##### Endpoint: 
+get-workouts/
+##### Request Payload:
+<pre>
+const fetchPrograms = async () => {
+      try {
+        const response = await axios.get(`${baseURL}/get-workouts/?username=${username}`);
+        console.log('get workout response', response);
+        setPrograms(response.data);
+        setLoading(false);
+    } catch (error) {
+        console.error("Error fetching user programs:", error);
+    }
+    };
+
+    fetchPrograms();
+  }, []);
+</pre>
+##### Response:
+<pre>
+get workout response
+ExerciseProgramList.js:28
+• Object
+config: {transitional: {silentJSONParsing: true, forcedJSONParsing: true, clarifyTimeoutError: false}, adapter: ["xhr", "http", "fetch"], transformRequest: Array, transformResponse: Array, timeout: 0, ...} data: [Object, Object,
+Object, Object, Object,
+Objectl (6)
+headers: AxiosHeaders {content-length:
+"11188",
+content-type: "application/json"}
+request: XMLHttpRequest {listeners: Object, onreadystatechange: null, readyState: 4, timeout: 0, withCredentials: true, ..
+status: 200
+statusText: "OK"
+• Object Prototype
+</pre>
+
+#### Code-related significant issues:
+- [#430](https://github.com/bounswe/bounswe2024group4/issues/430) Creating login and signup page
+- [#435](https://github.com/bounswe/bounswe2024group4/issues/435) connecting signup and login pages with the backend
+- [#475](https://github.com/bounswe/bounswe2024group4/issues/474) implementing exercise tracking mechanism
+
+
+
+#### Pull requests:
+Pull requests that I created and merged:
+- [#431]( https://github.com/bounswe/bounswe2024group4/pull/431) login and signup page ui
+- [#455]( https://github.com/bounswe/bounswe2024group4/pull/455) connecting them with the backend
+- [#476]( https://github.com/bounswe/bounswe2024group4/pull/476) exercise tracking ui – It has a little conflict that I solved. I removed 1 paranthesis and conflict is solved.
+- [#485]( https://github.com/bounswe/bounswe2024group4/pull/485) connecting with backend
+- [#487]( https://github.com/bounswe/bounswe2024group4/pull/487) connection finalized.
+
+Pull requests that I reviewed:
+- [#456](https://github.com/bounswe/bounswe2024group4/pull/456) profile page by Buse
+- [#468](https://github.com/bounswe/bounswe2024group4/pull/468) leaderboard by Buse
+- [#470](https://github.com/bounswe/bounswe2024group4/pull/470) auth bug fix by Buse
+- [#478](https://github.com/bounswe/bounswe2024group4/pull/478) exercises by Buse
+
+
+
+#### Additional information:
+I actively communicated with my team to determine features of the project . Also I contributed to presentation planning.
+
+</details>
