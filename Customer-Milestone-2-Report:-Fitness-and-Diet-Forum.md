@@ -1162,7 +1162,7 @@ http://68.183.213.92:8000/get-workouts/?username=kaan
 
 #### Code-related significant issues:
 - [#432](https://github.com/bounswe/bounswe2024group4/issues/432) Fix navigation of the signup / login page
-- [#433] (https://github.com/bounswe/bounswe2024group4/issues/433) Connect exercise page of mobile to backend
+- [#433](https://github.com/bounswe/bounswe2024group4/issues/433) Connect exercise page of mobile to backend
 
 #### Pull requests:
 -  [#473](https://github.com/bounswe/bounswe2024group4/pull/473)  I fixed the navigation for signup and login pages.
