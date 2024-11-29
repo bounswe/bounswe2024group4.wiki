@@ -1084,3 +1084,51 @@ Pull requests that I reviewed:
 I actively communicated with my team to determine features of the project . Also I contributed to presentation planning.
 
 </details>
+
+<details>
+<summary>Member: Talha Ordukaya</summary>
+
+#### Responsibilities:
+In this milestone, my responsibilities as a backend developer focused on implementing key features and ensuring the robustness of the system. I developed endpoints for managing workouts, including creating, retrieving, and rating workouts, as well as functionalities for user interaction such as post creation, liking/unliking, commenting, and bookmarking. I also implemented the home feed feature to deliver a personalized and dynamic content experience. Additionally, I wrote comprehensive unit tests for critical functionalities, including user authentication and workout-related operations, to ensure reliability and maintainability. Collaborating closely with the team, I resolved technical challenges, improved code quality through feedback and reviews. My contributions emphasized testing, refinement, and enhancing the overall performance and user experience.
+
+#### Main contributions:
+Main Contributions:
+
+During this milestone, I made significant contributions to both the technical and organizational aspects of the project. On the technical side, I implemented several core backend features, including creating, retrieving, and rating workouts, which formed the foundation for user interaction within the platform. I developed the functionality to create and manage posts, enabling users to like, comment, and bookmark content. Another key feature I implemented was the home feed, providing users with a personalized content experience. I also wrote comprehensive unit tests for critical functionalities such as login, signup, logout, workout rating, and user-specific workout retrieval, ensuring reliability and robustness.
+
+Additionally, I focused on optimizing the integration between the backend and frontend by ensuring that endpoints were well-documented and easy to use for other team members. I actively resolved challenges related to backend functionality, improving user interaction features and ensuring consistency across modules. My contributions played a key role in enhancing the user experience by delivering reliable and well-tested backend solutions. Throughout the milestone, I collaborated closely with team members, participated in team meetings, and provided technical guidance to ensure smooth project progress.
+
+#### API contributions:
+One of the APIs I implemented was the create_post endpoint, which allows users to create posts and optionally link them to a workout or meal. This endpoint enhances the platform’s engagement features by enabling users to share their progress or experiences.
+
+##### Endpoint: 
+<pre>
+{
+	"content": "Just completed an intense upper body workout!",
+	"workoutId": 15,
+	"mealId": 8
+}
+</pre>
+##### Response:
+<pre>
+{
+	"message": "Post created successfully",
+	"post_id": 42
+}
+</pre>
+
+#### Code-related significant issues:
+- [#426](https://github.com/bounswe/bounswe2024group4/issues/426): Implemented endpoints for managing workouts, including rating workouts, retrieving a specific workout by its ID, and fetching workouts associated with a specific user ID.
+- [#443](https://github.com/bounswe/bounswe2024group4/issues/443): Developed the home feed and following feed functionalities, enabling users to view posts and activities from all users or just the ones they follow.
+- [#444](https://github.com/bounswe/bounswe2024group4/issues/444): Implemented post functionalities, such as creating posts, liking/unliking posts, commenting on posts, and bookmarking posts, to enhance user engagement.
+- [#445](https://github.com/bounswe/bounswe2024group4/issues/445): Wrote unit tests for critical backend features, including user authentication (login, signup, logout) and workout-related operations, ensuring reliability and code quality.
+
+#### Pull requests:
+- [#427](https://github.com/bounswe/bounswe2024group4/pull/427): Implemented endpoints for managing workouts, including rating workouts, retrieving a specific workout by its ID, and fetching user-specific workouts.
+- [#448](https://github.com/bounswe/bounswe2024group4/pull/448): Added Swagger documentation for workout endpoints and updated user information in models.
+- [#451](https://github.com/bounswe/bounswe2024group4/pull/451): Implemented post functionalities, including creating, liking, commenting, and bookmarking posts.
+- [#452](https://github.com/bounswe/bounswe2024group4/pull/452): Developed the feed and following feed functionalities, enabling users to view posts and interactions from all users or just their followings.
+- [#463](https://github.com/bounswe/bounswe2024group4/pull/463): Added endpoints for managing token and session functionalities, improving user authentication and session handling.
+- [#465](https://github.com/bounswe/bounswe2024group4/pull/465): Updated terminology in posts, replacing references to “exercise” with “workout” to ensure consistency across the platform.
+- [#467](https://github.com/bounswe/bounswe2024group4/pull/467): Wrote unit tests for critical endpoints, ensuring reliability and maintainability of the implemented features.
+- [#472](https://github.com/bounswe/bounswe2024group4/pull/472): Enhanced Swagger documentation, updated existing endpoints, and resolved bugs for a smoother development experience.
