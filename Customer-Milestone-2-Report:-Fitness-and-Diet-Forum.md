@@ -3,6 +3,60 @@
 ## Requirements Addressed
 
 ## Deliverables
+### Progress According to Requirements
+- :red_circle: Not started
+- :large_orange_circle: In progress
+- :large_blue_circle: Completed (Implemented, Tested, Documented, Deployed)
+
+| **Requirement** | **Backend** | **Web** | **Mobile** |
+|------------------|-------------|---------|------------|
+| **Functional Requirements** | | | |
+| **User Requirements** | | | |
+| 1.1.1.1.1 Guests shall be able to see only the log-in and sign-up pages. | | | |
+| 1.1.1.1.2 Guests shall be able to sign-up to the platform with an e-mail address, unique username, and a password that contains at least 8 characters which includes at least 1 special character, 1 numerical figure, 1 uppercase letter, and 1 lowercase letter. | | | |
+| 1.1.2.1.1 Members shall be able to log-in to their account by providing their username and password. | | | |
+| 1.1.2.1.2 Members shall be able to change their username to another untaken username when they are logged in. | | | |
+| 1.1.2.1.3 Members shall be able to change their e-mail address when they are logged in. | | | |
+| 1.1.2.1.4 Members shall be able to change their password when they are logged in. | | | |
+| 1.1.2.1.5 Members shall be able to log-out from the platform. | | | |
+| 1.1.2.1.6 Members shall get feedback that specifies the problem when they make unsuccessful log-in attempts. | | | |
+| 1.1.2.1.7 Members should be able to reset their password by providing their username or e-mail address and proving that they have access to their e-mail account. | | | |
+| 1.1.2.1.8 Members should be able to delete their account. | | | |
+| 1.1.2.2.1 Members shall be able to see and edit their account information (username, e-mail, password, profile picture, name, surname, biography). | | | |
+| 1.1.2.2.2 Members should be able to block and unblock other members. | | | |
+| 1.1.2.2.3 Members should be able to make other members unfollow them. | | | |
+| 1.1.2.2.4 Members should be able to keep their body measurements privately in their profiles. | | | |
+| 1.1.2.3.1 Members shall be able to create posts that may contain text, images, links, diet programs, and workout programs. | | | |
+| 1.1.2.3.2 Members shall be able to delete their posts. | | | |
+| 1.1.2.3.3 Members shall be able to create diet and workout programs by combining options provided by the platform. | | | |
+| 1.1.2.3.4 Members shall be able to delete diet and workout programs that they have created. | | | |
+| 1.1.2.3.5 Members shall be able to view other members' posts. | | | |
+| 1.1.2.3.6 Members shall be able to comment on posts. | | | |
+| 1.1.2.3.7 Members shall be able to like and unlike posts. | | | |
+| 1.1.2.3.8 Members shall be able to create direct messaging sessions with other members. | | | |
+| 1.1.2.3.9 Members shall be able to semantically search for posts, users, workout and diet programs. | | | |
+| 1.1.2.3.10 Members shall be able to rank other users for the leaderboard. | | | |
+| 1.1.2.3.11 Members shall be able to receive super-member privileges based on their leaderboard rankings. | | | |
+| 1.1.2.3.12 Members shall be able to follow and unfollow other members. | | | |
+| 1.1.2.3.13 Members shall be able to bookmark and unbookmark content. | | | |
+| 1.1.2.3.14 Members shall be able to make advanced searches using filters provided by the platform. | | | |
+| 1.1.2.3.15 Members should be provided statistics like BMI which will be generated using information they provide. | | | |
+| 1.1.2.3.16 Members should be able to track the change in their body measurements from the platform. | | | |
+| 1.1.2.3.17 Members should be able to track their gym progress from the platform. | | | |
+| 1.1.2.4.1 Super-members shall be subject to all the requirements which are related to members. | | | |
+| 1.1.2.4.2 Super-members shall be able to provide exercise options to the workout database of the platform. | | | |
+| 1.1.2.4.3 Super-members should be able to provide new food options to the food database of the platform. | | | |
+| **System Requirements** | | | |
+| 1.2.1.1 Main page shall display the latest contents created by the users followed. | | | |
+| 1.2.1.2 Main page shall be able to be scrolled to display older content. | | | |
+| 1.2.1.3 Main page shall include relevant buttons to make users able to access other pages. | | | |
+| 1.2.2.1 Members shall be provided food options which shall be retrieved from the Edamam Nutrition API and platform database to create diet programs. | | | |
+| 1.2.2.2 Diet programs shall be held portable in the database so that they can be displayed on different pages. | | | |
+| 1.2.2.3 The platform shall return the nutritional values of foods which shall be retrieved from the Edamam Nutrition API. | | | |
+| 1.2.2.4 The platform shall provide links to recipes of foods which shall be retrieved from the Edamam Nutrition API. | | | |
+| 1.2.2.5 The platform shall display images of foods which shall be retrieved from the Wikidata API. | | | |
+| 1.2.2.6 The platform database of foods shall include the food options provided by the super-members. | | | |
+
 
 ## Testing
 ### Test Strategy
