@@ -20,7 +20,7 @@
 | 1.1.2.1.6 Members shall get feedback that specifies the problem when they make unsuccessful log-in attempts. | | | :large_blue_circle: |
 | 1.1.2.1.7 Members should be able to reset their password by providing their username or e-mail address and proving that they have access to their e-mail account. | | | :red_circle: |
 | 1.1.2.1.8 Members should be able to delete their account. | | | :red_circle: |
-| 1.1.2.2.1 Members shall be able to see and edit their account information (username, e-mail, password, profile picture, name, surname, biography). | | | :large_orange_diamond |
+| 1.1.2.2.1 Members shall be able to see and edit their account information (username, e-mail, password, profile picture, name, surname, biography). | | | :large_orange_diamond: |
 | 1.1.2.2.2 Members should be able to block and unblock other members. | | | :red_circle: |
 | 1.1.2.2.3 Members should be able to make other members unfollow them. | | | :red_circle: |
 | 1.1.2.2.4 Members should be able to keep their body measurements privately in their profiles. | | | :large_orange_diamond: |
