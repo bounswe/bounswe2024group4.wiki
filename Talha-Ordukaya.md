@@ -194,4 +194,75 @@ Hi, I am Talha, a fourth-year computer engineering student. I am interested in m
 | Implemented sign-up, login and sign-out functionalities | Implementation | 4 Hours | - |
 </details>
 
+<details>
+  <summary>Week 4</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Attended lab session | Communication | 2 Hours | - |
+
+</details>
+
+<details>
+  <summary>Week 5</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Attended lab session | Communication | 2 Hours | - |
+
+</details>
+
+<details>
+  <summary>Week 6</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Attended lab session | Communication | 2 Hours | - |
+| Implemented workout related functionalities | Deliverable | 4 Hours | - |
+| Added swagger documantation for workout related functionalities | Documentation | 1 Hours | - |
+
+</details>
+
+<details>
+  <summary>Week 7</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Attended lab session | Communication | 2 Hours | - |
+| Implemented post functionalities (like, comment, bookmark) | Deliverable | 5 Hours | - |
+
+</details>
+
+<details>
+  <summary>Week 8</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Attended lab session | Communication | 2 Hours | - |
+| Implemented feed endpoints | Deliverable | 2 Hours | - |
+| Implemented token and session management endpoints | Deliverable | 1 Hour | - |
+
+</details>
+
+<details>
+  <summary>Week 9</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Attended lab session | Communication | 2 Hours | - |
+| Added Swagger documentation | Documentation | 2 Hours | - |
+| Wrote unit tests for all my endpoints | Testing | 4 Hours |
+
+</details>
+
+<details>
+  <summary>Week 10</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Attended Milestone demo | Communication | 1 Hour | - |
+| Added my parts to Milestone 2 Report | Documentation | 2 Hours | - |
+
+</details>
+
 </details>
