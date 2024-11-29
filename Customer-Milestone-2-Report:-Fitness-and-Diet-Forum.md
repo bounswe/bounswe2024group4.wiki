@@ -770,3 +770,49 @@ get_workout_logs_by_user added to get spesific users logs to use in the streak
 #### Additional information:
 - I actively participated all the labs and meetings and did my best to help the team in the decision making processes. 
 </details>
+
+<details>
+<summary>Member: Nurullah Uçan</summary>
+
+#### Responsibilities:
+I worked as a mobile developer, focusing on the design, implementation, and improvement of key features in the mobile application. My primary responsibilities included developing user-facing components, enhancing usability, and ensuring functionality through testing. Additionally, I collaborated with the team to plan milestones, manage tasks, and address technical challenges.
+
+#### Main contributions:
+I focused on key areas of the mobile application to enhance both functionality and user experience:
+
+##### Edit Profile Development
+* **EditProfileScreen Implementation:** I designed and developed the Edit Profile page, where users can update their personal details such as profile picture, bio, email, height, and password. I conducted extensive testing to handle edge cases and ensure reliability. The design was responsive and optimized for different devices.
+
+##### Signup and Login Enhancements
+* **Usability Features:** I improved the Signup and Login screens by implementing essential features such as input validation to prevent incorrect data entry, password visibility toggles for better accessibility, and a success modal to confirm successful account creation. These enhancements greatly improved the user onboarding experience.
+* **Component Development:** I created standalone components for SignupScreen, LoginScreen, and HomeScreen. These components provided better navigation and usability, ensuring a smooth and intuitive experience for users.
+
+##### Profile Page Development
+* **Profile Page Implementation:** I developed a user-friendly Profile page that enables users to view and manage their account details seamlessly. The focus was on creating a simple yet functional design to make profile management intuitive for users.
+
+##### Testing 
+* **Unit Testing:** I wrote unit test for the EditProfileScreen to verify its functionality and maintain code quality. These tests helped ensure that the application continues to function correctly as new updates are introduced.
+
+##### Planning and Process Improvements
+* **Updates to Roadmap for Milestone Report:** Updated the roadmap to align with current project progress, enhance task prioritization, and include new feature requirements, ensuring a more streamlined and efficient development process.
+
+
+#### Code-related significant issues:
+- [#414](https://github.com/bounswe/bounswe2024group4/issues/414) Implement UI for login and signup pages in mobile
+- [#446](https://github.com/bounswe/bounswe2024group4/issues/446) Implement Profile Page for Mobile
+- [#453](https://github.com/bounswe/bounswe2024group4/issues/453) Enhance Login and Signup Screens with Usability Improvements in Mobile
+- [#462](https://github.com/bounswe/bounswe2024group4/issues/462) Implement and Enhance Edit Profile Page in Mobile
+- [#497](https://github.com/bounswe/bounswe2024group4/issues/497) Add unit tests for EditProfileScreen component to mobile
+
+#### Non-code-related significant issues:
+- [#511](https://github.com/bounswe/bounswe2024group4/issues/511) Updates to Roadmap for Milestone Report
+
+#### Pull requests:
+-  [#454](https://github.com/bounswe/bounswe2024group4/pull/454)  N.ucan/login signup UI
+- [#492](https://github.com/bounswe/bounswe2024group4/pull/492) N.ucan/profile page
+- [#475](https://github.com/bounswe/bounswe2024group4/pull/475) Adding leaderboard screen to mobile (Reviewed)
+- [#473](https://github.com/bounswe/bounswe2024group4/pull/473) Fixed signup login navigation (Reviewed)
+- [#429](https://github.com/bounswe/bounswe2024group4/pull/429) Fix edit workout (Reviewed)
+
+#### Additional information:
+I attended all lab sessions and team meetings, actively contributing to discussions and providing input to align tasks and priorities.
