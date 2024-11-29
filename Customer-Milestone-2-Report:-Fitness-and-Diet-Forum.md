@@ -547,6 +547,109 @@ FAILED social_feed_app/tests.py::FollowingFeedViewTestCase::test_following_feed_
 </pre>
 
 ## Planning and Team Process
+###  Changes Made Since Milestone 1
+
+###    1. Adoption of W3C Standards (Activity Streams 2.0)
+**Change:**  
+The team decided to integrate the Activity Streams 2.0 standard into the project after reviewing the W3C standards. This includes using a NoSQL database to store JSON values for the standard.  
+
+**Impact:**  
+- Improved data interoperability and alignment with web standards.  
+- Enhanced scalability and structure for handling activity streams across platforms.  
+- Clearer direction in development, leading to a more structured backend design.  
+
+###  2. Division of Work and Task Assignments
+**Change:**  
+Tasks were more explicitly divided among frontend, backend, and mobile teams, with deadlines set for each team member.  
+
+**Impact:**  
+- Increased clarity and focus for individual contributors.  
+- Improved task tracking, ensuring each deliverable aligns with the project timeline.  
+- Avoided overlaps in responsibilities, reducing potential delays.  
+
+###  3. User Experience Enhancements
+**Change:**  
+Added three separate leaderboards (meals, exercises, combined) and a weekly exercise tracking system.  
+
+**Impact:**  
+- Improved user engagement by allowing more granular tracking and ranking.  
+- Enhanced user interface consistency across web and mobile platforms.  
+
+
+###  4. Expanded Testing Strategy
+**Change:**  
+The testing strategy now includes:  
+- Unit tests for 60% of the mobile and frontend code.  
+- Backend unit tests for all endpoints.  
+- Comprehensive user testing for core features like exercise creation, meal creation, and leaderboard functionality.  
+
+**Impact:**  
+- Improved reliability and reduced the risk of bugs in production.  
+- Better alignment with quality assurance practices.  
+
+###  5. Scenario Planning for Demo Preparation
+**Change:**  
+Defined detailed demo scenarios, focusing on the leaderboard, weekly exercises, and exercise tracking.  
+
+**Impact:**  
+- Improved focus on showcasing high-impact features.  
+- Enhanced readiness for stakeholder presentations and feedback.  
+
+# Planned Changes for the Future
+
+###  1. Streamlined Feature Development
+**Plan:**  
+Create and implement detailed user stories for each major feature, aligning frontend and backend work with these stories.  
+
+**Impact:**  
+- Improved coordination between teams, ensuring features are developed end-to-end.  
+- Faster resolution of dependencies between teams.  
+
+###  2. Backend Endpoints and Modular Components
+**Plan:**  
+Continue implementing and refining endpoints for features like weekly programs, meals, and the leaderboard. Modularize frontend and mobile components for easier integration.  
+
+**Impact:**  
+- Enhanced maintainability and scalability of the codebase.  
+- Faster feature rollouts as reusable components reduce duplication.  
+
+###  3. Automation for Data Population
+**Plan:**  
+Implement automation strategies for generating sample data, reducing manual effort for testing and demo preparation.  
+
+**Impact:**  
+- Saved time during testing and development.  
+- Consistent and realistic test data for demos and quality assurance.  
+
+###  4. Improved Collaboration Across Platforms
+**Plan:**  
+Ensure UX/UI consistency between mobile and web platforms through design reviews and collaborative discussions.  
+
+**Impact:**  
+- Enhanced user experience by maintaining a unified design language.  
+- Streamlined development with shared design systems.  
+
+# Plan for Completing the Project
+
+###  1. Short-Term Goals (Next 2 Weeks)
+- Complete the meal and exercise program components for mobile and web.  
+- Finalize all backend endpoints related to user, workout, and weekly programs.  
+- Conduct the first round of unit testing for all critical features.  
+- Prepare the milestone demo with finalized scenarios and test data.  
+- Integrate frontend and backend for all features, ensuring seamless data flow.  
+- Finalize the leaderboard feature with all three categories (meals, exercises, combined).  
+- Complete UX/UI consistency adjustments between mobile and web.  
+- Conduct user testing and incorporate feedback.  
+
+###  3. Long-Term Goals (Final Phase)
+- Optimize performance across all platforms (web, mobile, backend).  
+- Finalize documentation for standards (Activity Streams 2.0) and overall project.  
+- Conduct a comprehensive review of testing coverage to ensure robustness.  
+- Prepare the project for final deployment and submission.  
+
+# Conclusion
+The changes made since Milestone 1 focus on standardization, clearer task allocation, and enhanced testing strategies, which will collectively improve the efficiency and quality of the development process. The planned changes aim to address any remaining gaps in feature development, testing, and user experience. The team is on track to complete the project within the defined timeline while meeting high standards for quality and functionality.
+
 
  
 ## Evaluation
