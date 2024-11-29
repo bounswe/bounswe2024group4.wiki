@@ -584,3 +584,32 @@ workout_program/
 I presented the customer demo. I designed the presentation (the scenario) with my teammates. I was always available to communicate with my teammates if there is anything to discuss, decide or solve. I was present in all lab sessions and meetings. Additionally, I am the communicator for our group, attending classes and gathering insights for lab sessions.
 
 </details>
+
+<summary>Member: Bilge Kaan Güneyli</summary>
+
+#### Responsibilities:
+
+#### Main contributions:
+
+#### API contributions:
+
+##### Endpoint: 
+
+##### Request Payload:
+
+##### Response:
+
+
+#### Code-related significant issues:
+- 
+
+#### Non-code-related significant issues:
+- 
+
+#### Pull requests:
+-  
+
+#### Additional information:
+
+
+</details>
