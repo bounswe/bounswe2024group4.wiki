@@ -47,6 +47,16 @@
 
 ### Unit Test Reports
 #### Backend
+<img width="1051" alt="Ekran Resmi 2024-11-29 14 11 42" src="https://github.com/user-attachments/assets/a86f3e18-0e67-44fa-bf39-1d30cf1dec71">
+<img width="1051" alt="Ekran Resmi 2024-11-29 14 11 55" src="https://github.com/user-attachments/assets/8832160d-9e28-4ab7-a944-7b6cb6985d0a">
+<img width="1051" alt="Ekran Resmi 2024-11-29 14 53 10" src="https://github.com/user-attachments/assets/05dcba0a-4f0d-4a35-a540-f2435dbcb3cb">
+<img width="1051" alt="Ekran Resmi 2024-11-29 14 54 14" src="https://github.com/user-attachments/assets/8e6679af-abed-41e3-8bbb-6fa86a437ca7">
+<img width="1509" alt="Ekran Resmi 2024-11-29 15 11 14" src="https://github.com/user-attachments/assets/23e66db8-d366-4063-8bea-0da42e176155">
+<img width="1509" alt="Ekran Resmi 2024-11-29 15 11 22" src="https://github.com/user-attachments/assets/9668cbb2-fe41-4edd-be4b-251dd5ad1d3d">
+<img width="1509" alt="Ekran Resmi 2024-11-29 15 11 43" src="https://github.com/user-attachments/assets/73f2b14e-72c0-4a04-93ce-d92138065e37">
+<img width="1509" alt="Ekran Resmi 2024-11-29 15 12 38" src="https://github.com/user-attachments/assets/ec828aa5-926f-4d80-b4e5-6f10c877d8d6">
+<img width="1509" alt="Ekran Resmi 2024-11-29 15 13 14" src="https://github.com/user-attachments/assets/3cca1f60-508c-4167-b4ea-94f1d0e5cd6b">
+
 <pre>
 FAILED exercise_program_app/tests.py::WorkoutProgramTestCase::test_workout_program - AssertionError: 400 != 201
 FAILED exercise_program_app/tests.py::RateWorkoutTestCase::test_rate_workout_invalid_method - AssertionError: 'detail' not found in {'error': 'Invalid request method'}
@@ -78,6 +88,7 @@ FAILED simple_features_app/tests.py::TestFollowUnfollow::test_unfollow_not_follo
 FAILED simple_features_app/tests.py::TestFollowUnfollow::test_unfollow_yourself - user_auth_app.models.User.DoesNotExist: User matching query does not exist.
 FAILED social_feed_app/tests.py::FollowingFeedViewTestCase::test_following_feed_success - user_auth_app.models.User.DoesNotExist: User matching query does not exist.
 </pre>
+
 #### Frontend
 <pre>
 {
