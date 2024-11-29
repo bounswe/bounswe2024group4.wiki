@@ -51,20 +51,20 @@
 | 1.2.2.3 The platform shall return the nutritional values of foods which shall be retrieved from the Edamam Nutrition API. | :red_circle: | | :large_orange_diamond: |
 | 1.2.2.4 The platform shall provide links to recipes of foods which shall be retrieved from the Edamam Nutrition API. | :red_circle: | | :large_orange_diamond: |
 | 1.2.2.5 The platform shall display images of foods which shall be retrieved from the Wikidata API. | :red_circle: | | :large_orange_diamond: |
-| 1.2.2.6 The platform database of foods shall include the food options provided by the super-members. | :red_circle: | | :red_circle: |
+| 1.2.2.6 The platform database of foods shall include the food options provided by the super-members. | :red_circle: | :red_circle: | :red_circle: |
 | 1.2.3.1 Members shall be provided muscle options to combine in their workout program. | :large_blue_circle: | | :large_blue_circle: |
 | 1.2.3.2 Members shall be provided exercise options for the muscles they have chosen which shall be retrieved from the Ninjas Exercises API and platform database to create exercise programs. | :large_blue_circle: | | :large_orange_diamond: |
 | 1.2.3.3 Members shall be provided with the difficulty level and instructions of the exercise options which shall be retrieved from the Ninjas Exercises API and platform database to create exercise programs. | :large_orange_diamond: | | :large_orange_diamond: |
 | 1.2.3.4 Workout programs shall be held portable in the database so that they can be displayed on different pages. | :large_blue_circle: | | :large_orange_diamond: |
-| 1.2.3.5 The platform database of exercises shall include the exercise options provided by the super-members. | :red_circle: | | :red_circle: |
+| 1.2.3.5 The platform database of exercises shall include the exercise options provided by the super-members. | :red_circle: | :red_circle: | :red_circle: |
 | 1.2.4.1 Search shall return several results for each query. | :red_circle: | | :red_circle: |
 | 1.2.4.2 Search shall return posts, workout programs, meals, and users. | :red_circle: | | :red_circle: |
 | 1.2.4.3 Search shall provide users filters to narrow their search domain down. | :red_circle: | | :red_circle: |
 | 1.2.4.4 Search should return the possible similar results. | :red_circle: | | :red_circle: |
 | 1.2.5.1 Posts shall support having text, images, diet programs, workout programs, and contain user-curated content. | :large_blue_circle: | | :large_orange_diamond: |
-| 1.2.5.2 Posts should have redirections to profile pages of the users who shared the posts. | :large_blue_circle: | | :large_orange_diamond: |
-| 1.2.6.1 Each member shall have a profile page. | :large_blue_circle: | | :large_blue_circle: |
-| 1.2.6.2 Each member shall be able to view other members’ profile pages as well as his/her own including their profile information: that member's profile photo, biography, number of followers, rating, previous posts, workout, and diet programs. | :large_orange_diamond: | | :large_orange_diamond: |
+| 1.2.5.2 Posts should have redirections to profile pages of the users who shared the posts. | :large_blue_circle: | :large_orange_diamond: | :large_orange_diamond: |
+| 1.2.6.1 Each member shall have a profile page. | :large_blue_circle: | :large_blue_circle: | :large_blue_circle: |
+| 1.2.6.2 Each member shall be able to view other members’ profile pages as well as his/her own including their profile information: that member's profile photo, biography, number of followers, rating, previous posts, workout, and diet programs. | :large_orange_diamond: | :large_orange_diamond: | :large_orange_diamond: |
 
 ## Testing
 ### Test Strategy
