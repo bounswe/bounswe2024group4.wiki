@@ -648,15 +648,31 @@ view_profile
 </pre>
 
 #### Code-related significant issues:
-- 
+- [#420](https://github.com/bounswe/bounswe2024group4/issues/420) Implemented leaderboard, follow and unfollow endpoints
+- [#447](https://github.com/bounswe/bounswe2024group4/issues/447) Implemented domain specific sub-leaderboards 
+- [#505](https://github.com/bounswe/bounswe2024group4/issues/505) Fixed the issue in authentication
+- [#506](https://github.com/bounswe/bounswe2024group4/issues/506) Fixed the issues in POST requests with help from Buse
 
 #### Non-code-related significant issues:
-- 
+- [#507](https://github.com/bounswe/bounswe2024group4/issues/507) Created Testing part of Milestone Report with Buse
 
 #### Pull requests:
--  
+- [#422] Implemented view and edit profile features and initiated the swagger tool
+- [#442] Implemented leaderboard, follow and unfollow features
+- [#461] Implemented domain specific sub-leaderboards
+- [#449] [#469] Created swagger schemas and unit tests
+- [#464] [#466] [#481] [#486] [#496] Small updates to fixed bugs
+- [#471] Handled the user authentication problem
+- [#477] Enhanced workouts to include number of sets and reps
+- [#479] Enhanced the directory structure for profile pictures feature
+- [#501] Handled the errors occurred after the deployment
+- [#427] Reviewed Talha's PR for enhancing workouts in backend
+- [#428] Reviewed Can's PR for creating weekly programs in backend
+- [#456] Reviewed Buse's PR for creating profile pages in frontend
+- [#459] Reviewed Can's PR for enhancing workouts and weekly programs in backend
+- [#456] Reviewed Buse's PR for user authentication bug-fix in frontend
 
 #### Additional information:
-- 
+- I actively participated all the labs and meetings and did my best to help the team in the decision making processes. Also, I was always reachable for my teammates and I was quick in checking the issues they reported in order to prevent the coding process from any setbacks.
 
 </details>
