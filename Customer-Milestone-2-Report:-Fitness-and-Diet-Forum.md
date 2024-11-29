@@ -705,13 +705,11 @@ Input body:
 
 {
     "workouts": {
-        "1": 10,  // Monday, workout_id 1
-        "2": 10,  // Tuesday, workout_id 2
-        "3": 10,  // Wednesday, workout_id 3
-        "4": 10,  // Thursday, workout_id 1
-        "5": 10   // Friday, workout_id 2
+        "1": 9,  // Monday, workout_id 9
+        "3": 10,  // Wednesday, workout_id 10
     }
 }
+
 
 
 </pre>
@@ -727,14 +725,14 @@ Input body:
         {
             'day': 'Monday',
             'workout': {
-                'id': 2,
+                'id': 9,
                 'name': ‘Full ‘Body Workout by Mcan
             }
         },
         {
             'day': 'Wednesday',
             'workout': {
-                'id': 2,
+                'id': 10,
                 'name': ‘Push ‘Workout by Mcan
             }
         }
