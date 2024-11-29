@@ -1278,12 +1278,12 @@ const fetchLeaderboard = async (endpoint: string) => {
 - [#513](https://github.com/bounswe/bounswe2024group4/issues/513)
 
 #### Pull requests:
-- [#429](https://github.com/bounswe/bounswe2024group4/pull/429)
-- [#475](https://github.com/bounswe/bounswe2024group4/pull/475)
-- [#480](https://github.com/bounswe/bounswe2024group4/pull/480)
-- [#488](https://github.com/bounswe/bounswe2024group4/pull/488)
-- [#491](https://github.com/bounswe/bounswe2024group4/pull/491)
-- [#502](https://github.com/bounswe/bounswe2024group4/pull/502)
+- [#429](https://github.com/bounswe/bounswe2024group4/pull/429) I fixed a bug which crushes app while editing a workout.
+- [#475](https://github.com/bounswe/bounswe2024group4/pull/475) I added leaderboard UI design for mobile.
+- [#480](https://github.com/bounswe/bounswe2024group4/pull/480) I changed to backend calls to a more simple form.
+- [#488](https://github.com/bounswe/bounswe2024group4/pull/488) I added to signup and login functionalities.
+- [#491](https://github.com/bounswe/bounswe2024group4/pull/491) I added test for leaderboard screen.
+- [#502](https://github.com/bounswe/bounswe2024group4/pull/502) I connected to profile page backend and made it callable from the leaderboard screen.
 - [#454](https://github.com/bounswe/bounswe2024group4/pull/454) Reviewed
 - [#473](https://github.com/bounswe/bounswe2024group4/pull/473) Reviewed
 - [#489](https://github.com/bounswe/bounswe2024group4/pull/489) Reviewed
