@@ -556,7 +556,7 @@ FAILED social_feed_app/tests.py::FollowingFeedViewTestCase::test_following_feed_
 }
 </pre>
 
-## Planning and Team Process
+## [Planning and Team Process](https://github.com/orgs/bounswe/projects/76/views/4)
 ###  Changes Made Since Milestone 1
 
 ###    1. Adoption of W3C Standards (Activity Streams 2.0)
