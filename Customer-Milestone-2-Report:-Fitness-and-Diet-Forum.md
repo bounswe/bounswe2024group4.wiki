@@ -664,6 +664,33 @@ The changes made since Milestone 1 focus on standardization, clearer task alloca
  
 ## Evaluation
 
+### Customer Feedback and Reflections
+
+- Exercise instructions should be shorter.
+- Instructions should have media such as images and videos that shows how to do an exercise as at the moment only text information is provided.
+- Rating actions should have sanity checks.
+- Workout creation should have sanity checks.
+- Commenting on workouts should be possible.
+
+### Evaluation of the status of deliverables and its impact on your project plan (reflection)
+
+* #### Pre-release of our software
+
+Frontend and backend parts of our software accomplished vast majority of our planned second milestone targets, including the leaderboard page, exercise creation and rating. We couldn't implement some of these in our mobile application, which will be addressed before the third milestone. Excluding this, we are on track with our project plan.
+
+#### Evaluation of tools and processes you have used to manage your team project
+
+* DigitalOcean 
+
+We are continuing to use DigitalOcean as our cloud provider, even though now the project consumes more resources as frontend and backend is connected the machine we spinned up before Milestone I is still working well.
+
+* Testing frameworks
+
+In this milestone we added unit tests to our repository. For backend we used Django's own testing framework while we used Jest for both frontend and mobile. We found each of these frameworks easy to use and we are pleased with our decision to use them.
+
+* Swagger
+
+In this milestone, we integrated Swagger into our project to streamline API documentation and improve collaboration between team members. Swagger allowed us to create an interactive and detailed API documentation that accurately represents the functionality of our backend endpoints. It provided a user-friendly interface where team members could easily explore, test, and understand API behaviors without needing to inspect code directly.
 ## Individual Contributions
 <details>
 <summary>Member: Zeynep Buse Aydın</summary>
