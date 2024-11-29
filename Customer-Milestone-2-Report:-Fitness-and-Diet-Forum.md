@@ -56,6 +56,7 @@ Below we provided the terminal commands we used to generate the test reports. Al
 ```
 pip install pytest
 pip install allure-pytest
+pip install pytest-django
 scoop install allure (Windows)
 brew install allure  (MacOS/Linux)
 
