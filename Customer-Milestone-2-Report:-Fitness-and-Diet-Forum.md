@@ -135,18 +135,84 @@
 <summary>Member: Zeynep Buse Aydın</summary>
 
 #### Responsibilities:
+During this milestone, I served as a frontend developer, focusing on implementing and enhancing key features of our project. My primary responsibilities included designing and developing new frontend components and integrating them with backend to ensure functionality. I actively participated in reviewing and merging pull requests to maintain code quality and consistency across the project. Post-deployment, I worked on identifying and fixing bugs to improve the user experience. Throughout the milestone, I collaborated closely with team members to address technical challenges, such as resolving conflicts.
 
 #### Main contributions:
+Until Customer Milestone 2, I made significant contributions to both the technical and organizational aspects of the project. On the technical side, I implemented several key features, including the profile page and follow/unfollow functionality on the frontend. I finalized the exercise components, adding functionality for exercise creation and integrating these components with the backend. I also developed the rating functionality for exercises, although the meal ratings were deprioritized due to backend unavailability. Another significant feature I worked on was implementing leaderboards for exercises, meals, and overall performance.
+
+In addition to new feature development, I played a vital role in resolving deployment-related bugs in collaboration with Kaan, ensuring the application ran smoothly post-deployment. I also contributed to improving the frontend user experience by enhancing the UI of exercise tracking. To maintain code quality, I wrote unit tests for the Leaderboard page and the ExerciseProgram component, and I reviewed multiple pull requests from teammates, including those for the signup/login implementation and exercise tracking UI. My reviews ensured consistency and alignment with the project’s overall goals. I also resolved a challenging conflict involving migration files by aligning my branch with the most recent main branch changes.
+
+On the organizational side, I was responsible for scheduling team meetings, ensuring that communication and planning were well-organized. I attended every lab session and contributed to every decision made, helping drive the project forward. I also collaborated with Kaan to write the testing section of the Milestone 2 report, providing clear and comprehensive documentation of our processes. My work on the integration of the workout_program endpoint, which enables users to create exercise programs, stood out as one of the most important features in this milestone.
 
 #### API contributions:
+As a frontend developer, the most complex endpoint I used during this milestone was workout_program. This endpoint corresponds to one of our most important features which is to create an exercise program. Given the list of exercises and workout name, the exercise program is created for the user.
+
+##### Endpoint: 
+workout_program/
+##### Request Payload:
+<pre>
+{
+	workout_name: "upper body day-1”,
+	username: “buse”,
+	exercises: [
+		{
+			equipment: "dumbbell”,
+			instruction:  "Seat yourself on an incline bench with a dumbbell in each hand. You should pressed firmly against he back with your feet together. Allow the dumbbells to hang straight down at your side, holding them with a neutral grip. This will be your starting position. Initiate the movement by flexing at the elbow, attempting to keep the upper arm stationary. Continue to the top of the movement and pause, then slowly return to the start position.”,
+			muscle:  "biceps”,
+			name: "Incline Hammer Curls”,
+			reps: "15”,
+			sets: “2”,
+			type: "strength"
+		},
+		{
+			equipment: "machine”,
+			instruction:  "Load the pins to an appropriate weight. Position yourself directly between the handles. Grasp the top handles with a comfortable grip, and then lower your hips as you take a breath. Look forward with your head and keep your chest up. Drive through the floor with your heels, extending your hips and knees as you rise to a standing position. Keep your arms straight throughout the movement, finishing with your shoulders back. This will be your starting position. Raise the weight by shrugging the shoulders towards your ears, moving straight 		up and down. Pause at the top of the motion, and then return the weight to the starting position.",
+			muscle:  "traps”,
+			name: "Leverage Shrug”,
+			reps: "15”,
+			sets: “3”,
+			type: "strength"
+		},
+	]
+}
+</pre>
+##### Response:
+<pre>
+{
+    "message": "Workout program created successfully",
+    "workout_id": 11,
+    "workout_name": "upper body day-1",
+    "created_by": “buse”,
+    "exercises_count": 2
+}
+</pre>
 
 #### Code-related significant issues:
+- [#419](https://github.com/bounswe/bounswe2024group4/issues/419) I implemented the profile page in frontend.
+- [#425](https://github.com/bounswe/bounswe2024group4/issues/440) I finalized the exercises components and connected backend, implemented exercise creation functionality in frontend.
+- [#438](https://github.com/bounswe/bounswe2024group4/issues/438) I implemented the rating functionality for exercises, couldn’t do meals since it was not ready in backend and we deprioritized.
+- [#439](https://github.com/bounswe/bounswe2024group4/issues/439) I implemented follow/unfollow feature in frontend.
+- [#440](https://github.com/bounswe/bounswe2024group4/issues/440) I implemented leaderboards (overall, meals and exercises) in frontend.
+- [#506](https://github.com/bounswe/bounswe2024group4/issues/506) I worked on fixing the bugs after our first deployment with Kaan.
 
-#### Management-related significant issues:
+#### Non-code-related significant issues:
+- [#507](https://github.com/bounswe/bounswe2024group4/issues/507) I wrote the testing part in Milestone2 Report with Kaan.
 
 #### Pull requests:
+-  [#431](https://github.com/bounswe/bounswe2024group4/pull/431) [#455](https://github.com/bounswe/bounswe2024group4/pull/455) I reviewed and merged Batuhan’s PRs on signup and login frontend implementation.
+- [#456](https://github.com/bounswe/bounswe2024group4/pull/456) I implemented the profile page in frontend. Here I struggled a lot since there was a conflict regarding the migration files. At last to solve it, I got the most recent versions from the main branch and did not change anything on those files on my branch.
+- [#468](https://github.com/bounswe/bounswe2024group4/pull/468) [#482](https://github.com/bounswe/bounswe2024group4/pull/482) I implemented leaderboards (overall, meals and exercises) in frontend.
+- [#470](https://github.com/bounswe/bounswe2024group4/pull/470) [#483](https://github.com/bounswe/bounswe2024group4/pull/483) I implemented follow/unfollow feature in frontend.
+- [#471](https://github.com/bounswe/bounswe2024group4/pull/471) I reviewed Kaan’s PR on changing the way we get username from the requests.
+- [#476](https://github.com/bounswe/bounswe2024group4/pull/476) I reviewed Batuhan’s PR on the exercise tracking UI in frontend.
+- [#477](https://github.com/bounswe/bounswe2024group4/pull/477) I reviewed Kaan’s PR on adding number of repetitions and sets attributes to the exercises.
+- [#478](https://github.com/bounswe/bounswe2024group4/pull/478) I finalized the exercises components and connected backend, implemented exercise creation functionality in frontend.
+- [#481](https://github.com/bounswe/bounswe2024group4/pull/481) I reviewed Kaan’s PR on fixing a bug in view_profile endpoint.
+- [#484](https://github.com/bounswe/bounswe2024group4/pull/484) I implemented exercise program rating feature in frontend.
+- [#493](https://github.com/bounswe/bounswe2024group4/pull/493) I wrote frontend unit tests for Leaderboard page loading and ExerciseProgram component.
+- [#495](https://github.com/bounswe/bounswe2024group4/pull/495) I enhanced the UI of exercise tracking in frontend.
 
 #### Additional information:
-I presented the customer demo. I designed the presentation (the scenario) with my teammates. I was always available to communicate with my teammates if there is anything to discuss, decide or solve. I was present in all lab sessions and meetings.
+I presented the customer demo. I designed the presentation (the scenario) with my teammates. I was always available to communicate with my teammates if there is anything to discuss, decide or solve. I was present in all lab sessions and meetings. Additionally, I am the communicator for our group, attending classes and gathering insights for lab sessions.
 
 </details>
