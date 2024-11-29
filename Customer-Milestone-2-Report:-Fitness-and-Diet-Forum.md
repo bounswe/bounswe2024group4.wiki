@@ -7,14 +7,15 @@
 ## Testing
 ### Test Strategy
 #### Backend
-* Development Phase:
+
+**Development Phase:**
 - Postman and HTML templates to test the requests and responses
 
-* Integration Phase: 
+**Integration Phase: **
 - Unit tests to check the endpoints in a more comprehensive manner
 - Test the integrated front-end on a local machine
 
-* After Deployment:
+**After Deployment:**
 - Apply end-to-end test to make sure that everything is working correctly
 
 * Mobile and frontend will write unit tests to cover 60% of the code.
