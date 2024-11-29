@@ -42,7 +42,7 @@
 | 1.1.2.3.17 Members should be able to track their gym progress from the platform. | :large_orange_diamond: | :large_orange_diamond: | :red_circle: |
 | 1.1.2.4.1 Super-members shall be subject to all the requirements which are related to members. | :large_blue_circle: | :red_circle: | :red_circle: |
 | 1.1.2.4.2 Super-members shall be able to provide exercise options to the workout database of the platform. | :red_circle: | :red_circle: | :red_circle: |
-| 1.1.2.4.3 Super-members should be able to provide new food options to the food database of the platform. | :red_circle: | : large_orange_diamond: | :red_circle: |
+| 1.1.2.4.3 Super-members should be able to provide new food options to the food database of the platform. | :red_circle: | :large_orange_diamond: | :red_circle: |
 | 1.2.1.1 Main page shall display the latest contents created by the users followed. | :large_blue_circle: | :large_orange_diamond: | :large_orange_diamond: |
 | 1.2.1.2 Main page shall be able to be scrolled to display older content. | :large_blue_circle: | :large_blue_circle: | :large_orange_diamond: |
 | 1.2.1.3 Main page shall include relevant buttons to make users able to access other pages. | :large_blue_circle: | :large_blue_circle: | :large_blue_circle: |
