@@ -22,7 +22,7 @@
 | 1.1.2.2.1 Members shall be able to see and edit their account information (username, e-mail, password, profile picture, name, surname, biography). | :red_circle: | :red_circle: | :large_orange_diamond: |
 | 1.1.2.2.2 Members should be able to block and unblock other members. | :red_circle: | :red_circle: | :red_circle: |
 | 1.1.2.2.3 Members should be able to make other members unfollow them. | :red_circle: | :red_circle: | :red_circle: |
-| 1.1.2.2.4 Members should be able to keep their body measurements privately in their profiles. | :large_blue_circle: | : large_orange_diamond: | :large_orange_diamond: |
+| 1.1.2.2.4 Members should be able to keep their body measurements privately in their profiles. | :large_blue_circle: | :large_orange_diamond: | :large_orange_diamond: |
 | 1.1.2.3.1 Members shall be able to create posts that may contain text, images, links, diet programs, and workout programs. | :large_blue_circle: | :red_circle: | :large_orange_diamond: |
 | 1.1.2.3.2 Members shall be able to delete their posts. | :red_circle: | :red_circle: | :red_circle: |
 | 1.1.2.3.3 Members shall be able to create diet and workout programs by combining options provided by the platform. | :large_orange_diamond: | :large_orange_diamond: | :large_orange_diamond: |
