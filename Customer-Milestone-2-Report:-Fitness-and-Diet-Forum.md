@@ -5,13 +5,11 @@
 ## Deliverables
 ### Progress According to Requirements
 - :red_circle: Not started
-- :large_orange_circle: In progress
+- :large_orange_diamond: In progress
 - :large_blue_circle: Completed (Implemented, Tested, Documented, Deployed)
 
 | **Requirement** | **Backend** | **Web** | **Mobile** |
 |------------------|-------------|---------|------------|
-| **Functional Requirements** | | | |
-| **User Requirements** | | | |
 | 1.1.1.1.1 Guests shall be able to see only the log-in and sign-up pages. | | | |
 | 1.1.1.1.2 Guests shall be able to sign-up to the platform with an e-mail address, unique username, and a password that contains at least 8 characters which includes at least 1 special character, 1 numerical figure, 1 uppercase letter, and 1 lowercase letter. | | | |
 | 1.1.2.1.1 Members shall be able to log-in to their account by providing their username and password. | | | |
