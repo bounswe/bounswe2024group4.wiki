@@ -6,19 +6,29 @@
 
 ## Testing
 ### Test Strategy
-#### Backend
 
-**Development Phase:**
+#### 1. Development Phase:
+##### Backend
 - Postman and HTML templates to test the requests and responses
+##### Frontend
+- Directly in the browser or local development environment, where UI and the behavior of components are observed.
+##### Mobile
+- Within the mobile app on simulator or emulator. The focus is on observing how UI is and components react.
 
-**Integration Phase:**
+#### 2. Integration Phase:
+##### Backend
 - Unit tests to check the endpoints in a more comprehensive manner
 - Test the integrated front-end on a local machine
+##### Frontend
+- Unit tests to validate the functionality of individual frontend components, ensuring each part works as expected in isolation.
+- Test the integrated frontend on a local machine to check the overall UI and interactions, ensuring everything functions correctly when connected to the backend.
+##### Mobile
+- Implement unit tests to validate the logic and behavior of mobile components, checking each feature individually.
+- Test the mobile app on a simulator or emulator to ensure the UI and features work as expected, focusing on responsiveness, navigation, and data interactions.
 
-**After Deployment:**
-- Apply end-to-end test to make sure that everything is working correctly
+#### 3. After Deployment:
+- Apply and report end-to-end, user tests covering all features to make sure that everything is working correctly.
 
-* Mobile and frontend will write unit tests to cover 60% of the code.
 * User tests that cover the following features will be created: 
   * Exercise creation
   * Meal creation
@@ -34,7 +44,8 @@
   * Leaderboard
   * Rating an exercise/meal
   * Comment
-### Unit Tests Written in Milestone 2
+
+### Unit Test Reports
 #### Backend
 
 #### Frontend
