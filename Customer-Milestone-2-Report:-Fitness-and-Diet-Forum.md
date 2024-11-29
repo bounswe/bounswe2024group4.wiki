@@ -657,20 +657,21 @@ view_profile
 - [#507](https://github.com/bounswe/bounswe2024group4/issues/507) Created Testing part of Milestone Report with Buse
 
 #### Pull requests:
-- [#422] Implemented view and edit profile features and initiated the swagger tool
-- [#442] Implemented leaderboard, follow and unfollow features
-- [#461] Implemented domain specific sub-leaderboards
-- [#449] [#469] Created swagger schemas and unit tests
-- [#464] [#466] [#481] [#486] [#496] Small updates to fixed bugs
-- [#471] Handled the user authentication problem
-- [#477] Enhanced workouts to include number of sets and reps
-- [#479] Enhanced the directory structure for profile pictures feature
-- [#501] Handled the errors occurred after the deployment
-- [#427] Reviewed Talha's PR for enhancing workouts in backend
-- [#428] Reviewed Can's PR for creating weekly programs in backend
-- [#456] Reviewed Buse's PR for creating profile pages in frontend
-- [#459] Reviewed Can's PR for enhancing workouts and weekly programs in backend
-- [#456] Reviewed Buse's PR for user authentication bug-fix in frontend
+- [#422](https://github.com/bounswe/bounswe2024group4/pull/442) Implemented view and edit profile features and initiated the swagger tool
+- [#442](https://github.com/bounswe/bounswe2024group4/pull/442) Implemented leaderboard, follow and unfollow features
+- [#461](https://github.com/bounswe/bounswe2024group4/pull/461) Implemented domain specific sub-leaderboards
+- [#449](https://github.com/bounswe/bounswe2024group4/pull/449) [#469](https://github.com/bounswe/bounswe2024group4/pull/469) Created swagger schemas and unit tests
+- [#464](https://github.com/bounswe/bounswe2024group4/pull/464) [#466](https://github.com/bounswe/bounswe2024group4/pull/466) [#481](https://github.com/bounswe/bounswe2024group4/pull/481) [#486](https://github.com/bounswe/bounswe2024group4/pull/486) [#496](https://github.com/bounswe/bounswe2024group4/pull/496) Small updates or bug fixes
+- [#471](https://github.com/bounswe/bounswe2024group4/pull/471) Handled the user authentication problem
+- [#477](https://github.com/bounswe/bounswe2024group4/pull/477) Enhanced workouts to include number of sets and reps
+- [#479](https://github.com/bounswe/bounswe2024group4/pull/479) Enhanced the directory structure for profile pictures feature
+- [#501](https://github.com/bounswe/bounswe2024group4/pull/501) Handled the errors occurred after the deployment
+- [#427](https://github.com/bounswe/bounswe2024group4/pull/427) Reviewed Talha's PR for enhancing workouts in backend
+- [#428](https://github.com/bounswe/bounswe2024group4/pull/428) Reviewed Can's PR for creating weekly programs in backend
+- [#456](https://github.com/bounswe/bounswe2024group4/pull/456) Reviewed Buse's PR for creating profile pages in frontend
+- [#459](https://github.com/bounswe/bounswe2024group4/pull/459) Reviewed Can's PR for enhancing workouts and weekly programs in backend
+- [#495](https://github.com/bounswe/bounswe2024group4/pull/495) Reviewed Buse's PR for user authentication bug-fix in frontend
+
 
 #### Additional information:
 - I actively participated all the labs and meetings and did my best to help the team in the decision making processes. Also, I was always reachable for my teammates and I was quick in checking the issues they reported in order to prevent the coding process from any setbacks.
