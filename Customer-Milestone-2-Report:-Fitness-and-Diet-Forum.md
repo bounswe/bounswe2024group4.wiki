@@ -47,7 +47,37 @@
 
 ### Unit Test Reports
 #### Backend
-
+<pre>
+FAILED exercise_program_app/tests.py::WorkoutProgramTestCase::test_workout_program - AssertionError: 400 != 201
+FAILED exercise_program_app/tests.py::RateWorkoutTestCase::test_rate_workout_invalid_method - AssertionError: 'detail' not found in {'error': 'Invalid request method'}
+FAILED exercise_program_app/tests.py::RateWorkoutTestCase::test_rate_workout_invalid_rating - AssertionError: 'Expecting value: line 1 column 1 (char 0)' != 'Rating must be between 0 and 5'
+FAILED exercise_program_app/tests.py::RateWorkoutTestCase::test_rate_workout_no_user - AssertionError: 'Expecting value: line 1 column 1 (char 0)' != 'No user found'
+FAILED exercise_program_app/tests.py::RateWorkoutTestCase::test_rate_workout_success - AssertionError: 400 != 200
+FAILED exercise_program_app/tests.py::GetWorkoutsByUserIdTestCase::test_get_workouts_by_user_id_invalid_method - django.urls.exceptions.NoReverseMatch: Reverse for 'get_workouts_by_user_id' not found. 'get_workouts_by_user_id' is not a valid view function or pattern name.
+FAILED exercise_program_app/tests.py::GetWorkoutsByUserIdTestCase::test_get_workouts_by_user_id_no_workouts - django.urls.exceptions.NoReverseMatch: Reverse for 'get_workouts_by_user_id' not found. 'get_workouts_by_user_id' is not a valid view function or pattern name.
+FAILED exercise_program_app/tests.py::GetWorkoutsByUserIdTestCase::test_get_workouts_by_user_id_success - django.urls.exceptions.NoReverseMatch: Reverse for 'get_workouts_by_user_id' not found. 'get_workouts_by_user_id' is not a valid view function or pattern name.
+FAILED posts_app/tests.py::ToggleLikeViewTestCase::test_toggle_like_post_not_found - AssertionError: 500 != 404
+FAILED posts_app/tests.py::ToggleLikeViewTestCase::test_toggle_like_success - AssertionError: 500 != 200
+FAILED posts_app/tests.py::CommentViewTestCase::test_comment_post_not_found - AssertionError: 500 != 404
+FAILED posts_app/tests.py::CommentViewTestCase::test_comment_success - AssertionError: 500 != 201
+FAILED posts_app/tests.py::ToggleBookmarkViewTestCase::test_toggle_bookmark_post_not_found - AssertionError: 500 != 404
+FAILED posts_app/tests.py::ToggleBookmarkViewTestCase::test_toggle_bookmark_success - AssertionError: 500 != 200
+FAILED posts_app/tests.py::LikedPostsViewTestCase::test_liked_posts_success - user_auth_app.models.User.DoesNotExist: User matching query does not exist.
+FAILED posts_app/tests.py::BookmarkedPostsViewTestCase::test_bookmarked_posts_success - user_auth_app.models.User.DoesNotExist: User matching query does not exist.
+FAILED profiles_app/tests.py::TestProfile::test_edit_profile - AssertionError: 400 != 200
+FAILED profiles_app/tests.py::TestProfile::test_view_profile_not_found - user_auth_app.models.User.DoesNotExist: User matching query does not exist.
+FAILED profiles_app/tests.py::TestProfile::test_view_profile_other_user - user_auth_app.models.User.DoesNotExist: User matching query does not exist.
+FAILED profiles_app/tests.py::TestProfile::test_view_profile_yourself - user_auth_app.models.User.DoesNotExist: User matching query does not exist.
+FAILED simple_features_app/tests.py::TestFollowUnfollow::test_follow - user_auth_app.models.User.DoesNotExist: User matching query does not exist.
+FAILED simple_features_app/tests.py::TestFollowUnfollow::test_follow_already_following - user_auth_app.models.User.DoesNotExist: User matching query does not exist.
+FAILED simple_features_app/tests.py::TestFollowUnfollow::test_follow_nonexistent_user - user_auth_app.models.User.DoesNotExist: User matching query does not exist.
+FAILED simple_features_app/tests.py::TestFollowUnfollow::test_follow_yourself - user_auth_app.models.User.DoesNotExist: User matching query does not exist.
+FAILED simple_features_app/tests.py::TestFollowUnfollow::test_unfollow - user_auth_app.models.User.DoesNotExist: User matching query does not exist.
+FAILED simple_features_app/tests.py::TestFollowUnfollow::test_unfollow_nonexistent_user - user_auth_app.models.User.DoesNotExist: User matching query does not exist.
+FAILED simple_features_app/tests.py::TestFollowUnfollow::test_unfollow_not_following - user_auth_app.models.User.DoesNotExist: User matching query does not exist.
+FAILED simple_features_app/tests.py::TestFollowUnfollow::test_unfollow_yourself - user_auth_app.models.User.DoesNotExist: User matching query does not exist.
+FAILED social_feed_app/tests.py::FollowingFeedViewTestCase::test_following_feed_success - user_auth_app.models.User.DoesNotExist: User matching query does not exist.
+</pre>
 #### Frontend
 <pre>
 {
