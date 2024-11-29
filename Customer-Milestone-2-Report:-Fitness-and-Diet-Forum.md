@@ -31,7 +31,7 @@
 | 1.1.2.3.6 Members shall be able to comment on posts. | :large_blue_circle: |  | :large_orange_diamond: |
 | 1.1.2.3.7 Members shall be able to like and unlike posts. | :large_blue_circle: | : large_blue_circle: | :large_orange_diamond: |
 | 1.1.2.3.8 Members shall be able to create direct messaging sessions with other members. | :red_circle: | :red_circle: | :red_circle: |
-| 1.1.2.3.9 Members shall be able to semantically search for posts, users, workout and diet programs. | :red_circle: | : large_orange_diamond: | :red_circle: |
+| 1.1.2.3.9 Members shall be able to semantically search for posts, users, workout and diet programs. | :red_circle: | :large_orange_diamond: | :red_circle: |
 | 1.1.2.3.10 Members shall be able to rank other users for the leaderboard. | :large_blue_circle: | :large_blue_circle: | :large_orange_diamond: |
 | 1.1.2.3.11 Members shall be able to receive super-member privileges based on their leaderboard rankings. | :red_circle: | :red_circle: | :red_circle: |
 | 1.1.2.3.12 Members shall be able to follow and unfollow other members. | :large_blue_circle: | :large_blue_circle: | :large_orange_diamond: |
