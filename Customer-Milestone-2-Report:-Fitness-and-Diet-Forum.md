@@ -11,7 +11,7 @@
 **Development Phase:**
 - Postman and HTML templates to test the requests and responses
 
-**Integration Phase: **
+**Integration Phase:**
 - Unit tests to check the endpoints in a more comprehensive manner
 - Test the integrated front-end on a local machine
 
