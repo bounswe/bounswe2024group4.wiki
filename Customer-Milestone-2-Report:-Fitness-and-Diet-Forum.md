@@ -585,20 +585,67 @@ I presented the customer demo. I designed the presentation (the scenario) with m
 
 </details>
 
+<details>
 <summary>Member: Bilge Kaan Güneyli</summary>
 
 #### Responsibilities:
+In this milestone, my main responsibility was developing endpoints for the backend part of the project. I created the endpoints for profile pages and some simple features and I worked on database concurrency across team members. I also reviewed some PR's of the backend team. After the completion of the backend, I actively communicated with the front-end team and handled the bugs that appeared in backend-frontend connection process. Also, after the deployment I tested the program and worked on fixing errors that occurred at the deployed environment.
 
 #### Main contributions:
+Technical part of my contributions can be divided into two parts. First part is my responsibilities which are assigned in general or backend team meetings that mostly covers the endpoint implementations. My contributions in this part are retrieving exercises from Exercises API, view and edit pages for profiles, leaderboards and following feature. Also, creating unit tests and swagger schemas can be considered under this part.
+
+Second part of my technical contribution is solving the bugs that are faced by other teams. Most of time, I was available for frontend/mobile teams in case they have an issue while using the endpoints of backend and I was the person of contact between our teams. In this milestone, I was very active in solving the big issues of CSRF token problem which occurred during frontend connection and unresponsive endpoints problem which occurred after the deployment with Buse from frontend team. I also solved relatively small problems related to swagger and database migrations.
+
+In the organizational part, I attended all the team meetings/labs and I was mostly active in the meetings. I was also affective in the communication between teams. Additionally, I created a visually enhanced report for unit tests of backend and added it to the testing part of the milestone report which we have created with Buse.
 
 #### API contributions:
+As a backend engineer the most complex I have created in this milestone is `view_profile`. Which gets called when a user clicks profile button or a users username from the leaderboard. The endpoint retrieves the chosen users information and returns them to the frontend, then frontend filters the information based on whether a user is accessing profile of themselves or not. 
 
 ##### Endpoint: 
-
-##### Request Payload:
-
+<pre>
+view_profile
+</pre>
+##### Request:
+<pre>
+/profile/?viewing_username=sinanengin&viewed_username=kaan
+</pre>
 ##### Response:
-
+<pre>
+{
+    "username": "kaan",
+    "email": "kaan@gmail.com",
+    "bio": "",
+    "profile_picture": "media/profile_pictures/kaan.jpg",
+    "score": 4.833333333333333,
+    "weight_history": [
+        {"weight": 92, "date": "2024-11-15T08:30:00Z"},
+        {"weight": 98, "date": "2024-11-10T08:30:00Z"}
+    ],
+    "height": 190.0,
+    "following_count": 1,
+    "followers_count": 0,
+    "is_following": false,
+    "posts": [
+        {
+            "post_id": 1
+        },
+    ],
+    "workouts": [
+        {
+            "workout_id": 10
+        },
+        {
+            "workout_id": 3
+        },
+        {
+            "workout_id": 2
+        },
+        {
+            "workout_id": 1
+        }
+    ]
+}
+</pre>
 
 #### Code-related significant issues:
 - 
