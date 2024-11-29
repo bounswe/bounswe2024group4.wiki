@@ -610,6 +610,6 @@ I presented the customer demo. I designed the presentation (the scenario) with m
 -  
 
 #### Additional information:
-
+- 
 
 </details>
