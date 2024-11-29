@@ -123,8 +123,311 @@
    "wasInterrupted":false
 }
 </pre>
-> Note: As mentioned above, we are planning to extend the frontend unit tests to cover 60% of the frontend.
+
 #### Mobile
+<pre>
+{
+   "numFailedTestSuites":0,
+   "numFailedTests":0,
+   "numPassedTestSuites":3,
+   "numPassedTests":11,
+   "numPendingTestSuites":0,
+   "numPendingTests":0,
+   "numRuntimeErrorTestSuites":0,
+   "numTodoTests":0,
+   "numTotalTestSuites":3,
+   "numTotalTests":11,
+   "openHandles":[
+      
+   ],
+   "snapshot":{
+      "added":0,
+      "didUpdate":false,
+      "failure":false,
+      "filesAdded":0,
+      "filesRemoved":0,
+      "filesRemovedList":[
+         
+      ],
+      "filesUnmatched":0,
+      "filesUpdated":0,
+      "matched":0,
+      "total":0,
+      "unchecked":0,
+      "uncheckedKeysByFile":[
+         
+      ],
+      "unmatched":0,
+      "updated":0
+   },
+   "startTime":1732879325799,
+   "success":true,
+   "testResults":[
+      {
+         "assertionResults":[
+            {
+               "ancestorTitles":[
+                  "HomeScreen"
+               ],
+               "duration":388,
+               "failureDetails":[
+                  
+               ],
+               "failureMessages":[
+                  
+               ],
+               "fullName":"HomeScreen renders correctly",
+               "invocations":1,
+               "location":null,
+               "numPassingAsserts":4,
+               "retryReasons":[
+                  
+               ],
+               "status":"passed",
+               "title":"renders correctly"
+            },
+            {
+               "ancestorTitles":[
+                  "HomeScreen"
+               ],
+               "duration":4,
+               "failureDetails":[
+                  
+               ],
+               "failureMessages":[
+                  
+               ],
+               "fullName":"HomeScreen navigates to login screen on Log In button press",
+               "invocations":1,
+               "location":null,
+               "numPassingAsserts":1,
+               "retryReasons":[
+                  
+               ],
+               "status":"passed",
+               "title":"navigates to login screen on Log In button press"
+            },
+            {
+               "ancestorTitles":[
+                  "HomeScreen"
+               ],
+               "duration":5,
+               "failureDetails":[
+                  
+               ],
+               "failureMessages":[
+                  
+               ],
+               "fullName":"HomeScreen navigates to signup screen on Sign Up button press",
+               "invocations":1,
+               "location":null,
+               "numPassingAsserts":1,
+               "retryReasons":[
+                  
+               ],
+               "status":"passed",
+               "title":"navigates to signup screen on Sign Up button press"
+            }
+         ],
+         "endTime":1732879326889,
+         "message":"",
+         "name":"/Users/nurullahucan/Documents/GitHub/bounswe2024group4/mobile/__tests__/home-test.tsx",
+         "startTime":1732879326094,
+         "status":"passed",
+         "summary":""
+      },
+      {
+         "assertionResults":[
+            {
+               "ancestorTitles":[
+                  "EditProfileScreen"
+               ],
+               "duration":386,
+               "failureDetails":[
+                  
+               ],
+               "failureMessages":[
+                  
+               ],
+               "fullName":"EditProfileScreen renders the component correctly",
+               "invocations":1,
+               "location":null,
+               "numPassingAsserts":3,
+               "retryReasons":[
+                  
+               ],
+               "status":"passed",
+               "title":"renders the component correctly"
+            },
+            {
+               "ancestorTitles":[
+                  "EditProfileScreen"
+               ],
+               "duration":14,
+               "failureDetails":[
+                  
+               ],
+               "failureMessages":[
+                  
+               ],
+               "fullName":"EditProfileScreen validates email format and shows an error message for invalid input",
+               "invocations":1,
+               "location":null,
+               "numPassingAsserts":1,
+               "retryReasons":[
+                  
+               ],
+               "status":"passed",
+               "title":"validates email format and shows an error message for invalid input"
+            },
+            {
+               "ancestorTitles":[
+                  "EditProfileScreen"
+               ],
+               "duration":17,
+               "failureDetails":[
+                  
+               ],
+               "failureMessages":[
+                  
+               ],
+               "fullName":"EditProfileScreen shows an error message when passwords do not match",
+               "invocations":1,
+               "location":null,
+               "numPassingAsserts":1,
+               "retryReasons":[
+                  
+               ],
+               "status":"passed",
+               "title":"shows an error message when passwords do not match"
+            },
+            {
+               "ancestorTitles":[
+                  "EditProfileScreen"
+               ],
+               "duration":54,
+               "failureDetails":[
+                  
+               ],
+               "failureMessages":[
+                  
+               ],
+               "fullName":"EditProfileScreen opens the image picker when \"Change Photo\" is pressed",
+               "invocations":1,
+               "location":null,
+               "numPassingAsserts":1,
+               "retryReasons":[
+                  
+               ],
+               "status":"passed",
+               "title":"opens the image picker when \"Change Photo\" is pressed"
+            }
+         ],
+         "endTime":1732879326965,
+         "message":"",
+         "name":"/Users/nurullahucan/Documents/GitHub/bounswe2024group4/mobile/__tests__/EditProfileScreen-test.tsx",
+         "startTime":1732879326094,
+         "status":"passed",
+         "summary":""
+      },
+      {
+         "assertionResults":[
+            {
+               "ancestorTitles":[
+                  "Leaderboard"
+               ],
+               "duration":354,
+               "failureDetails":[
+                  
+               ],
+               "failureMessages":[
+                  
+               ],
+               "fullName":"Leaderboard renders loading indicator initially",
+               "invocations":1,
+               "location":null,
+               "numPassingAsserts":2,
+               "retryReasons":[
+                  
+               ],
+               "status":"passed",
+               "title":"renders loading indicator initially"
+            },
+            {
+               "ancestorTitles":[
+                  "Leaderboard"
+               ],
+               "duration":65,
+               "failureDetails":[
+                  
+               ],
+               "failureMessages":[
+                  
+               ],
+               "fullName":"Leaderboard renders leaderboard data on successful fetch",
+               "invocations":1,
+               "location":null,
+               "numPassingAsserts":4,
+               "retryReasons":[
+                  
+               ],
+               "status":"passed",
+               "title":"renders leaderboard data on successful fetch"
+            },
+            {
+               "ancestorTitles":[
+                  "Leaderboard"
+               ],
+               "duration":54,
+               "failureDetails":[
+                  
+               ],
+               "failureMessages":[
+                  
+               ],
+               "fullName":"Leaderboard displays error message on fetch failure",
+               "invocations":1,
+               "location":null,
+               "numPassingAsserts":1,
+               "retryReasons":[
+                  
+               ],
+               "status":"passed",
+               "title":"displays error message on fetch failure"
+            },
+            {
+               "ancestorTitles":[
+                  "Leaderboard"
+               ],
+               "duration":161,
+               "failureDetails":[
+                  
+               ],
+               "failureMessages":[
+                  
+               ],
+               "fullName":"Leaderboard switches tabs correctly and fetches corresponding data",
+               "invocations":1,
+               "location":null,
+               "numPassingAsserts":10,
+               "retryReasons":[
+                  
+               ],
+               "status":"passed",
+               "title":"switches tabs correctly and fetches corresponding data"
+            }
+         ],
+         "endTime":1732879327164,
+         "message":"",
+         "name":"/Users/nurullahucan/Documents/GitHub/bounswe2024group4/mobile/__tests__/leaderboard-test.tsx",
+         "startTime":1732879326094,
+         "status":"passed",
+         "summary":""
+      }
+   ],
+   "wasInterrupted":false
+}
+</pre>
 
 ## Planning and Team Process
  
