@@ -51,7 +51,7 @@ We ran 55 tests. 26 tests passed and 29 tests failed.
 
 The reason for that is we had to send user information as an argument in the requests due to a problem we had with CSRF tokens. However, the tests are created considering the true-practice solution which is sending user information secretly in the request and we did not change the tests after this update in the code, the reason behind the big number of failures is this. Before that problem the tests were yielding 100% percent success.
 
-Below we provided the terminal commands we used to generate the test reports. Also, you can see comprehensive screenshots of the report. We couldn't provide the report directly because it requires hosting.
+Below we provided the terminal commands we used to generate the test reports. Also, you can see comprehensive screenshots of the report. Below the images you can also see the reason of each failure. We couldn't provide the report directly because it requires hosting.
 
 ```
 pip install pytest
