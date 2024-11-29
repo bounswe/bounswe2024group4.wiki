@@ -1,9 +1,8 @@
 
 ***
-## Requirements Addressed
 
 ## Deliverables
-### Progress According to Requirements
+### Progress According to Requirements and Requirements Addressed
 - :red_circle: Not started
 - :large_orange_diamond: In progress
 - :large_blue_circle: Completed (Implemented, Tested, Documented, Deployed)
