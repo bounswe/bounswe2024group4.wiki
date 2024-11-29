@@ -48,6 +48,16 @@
 ### Unit Test Reports
 #### Backend
 
+In this part, we provided screenshots from Allure test report we have generated. We couldn't provide the report directly since it requires hosting. You can run it on your local environment using the commands below
+
+```
+pip install pytest
+scoop install allure (Windows)
+brew install allure  (MacOS/Linux
+
+pytest --alluredir=allure-results
+allure serve allure-results
+```
 <img width="1509" alt="Ekran Resmi 2024-11-29 15 11 14" src="https://github.com/user-attachments/assets/23e66db8-d366-4063-8bea-0da42e176155">
 <img width="1509" alt="Ekran Resmi 2024-11-29 15 11 22" src="https://github.com/user-attachments/assets/9668cbb2-fe41-4edd-be4b-251dd5ad1d3d">
 <img width="1509" alt="Ekran Resmi 2024-11-29 15 11 43" src="https://github.com/user-attachments/assets/73f2b14e-72c0-4a04-93ce-d92138065e37">
