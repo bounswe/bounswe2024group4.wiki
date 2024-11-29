@@ -47,10 +47,7 @@
 
 ### Unit Test Reports
 #### Backend
-<img width="1051" alt="Ekran Resmi 2024-11-29 14 11 42" src="https://github.com/user-attachments/assets/a86f3e18-0e67-44fa-bf39-1d30cf1dec71">
-<img width="1051" alt="Ekran Resmi 2024-11-29 14 11 55" src="https://github.com/user-attachments/assets/8832160d-9e28-4ab7-a944-7b6cb6985d0a">
-<img width="1051" alt="Ekran Resmi 2024-11-29 14 53 10" src="https://github.com/user-attachments/assets/05dcba0a-4f0d-4a35-a540-f2435dbcb3cb">
-<img width="1051" alt="Ekran Resmi 2024-11-29 14 54 14" src="https://github.com/user-attachments/assets/8e6679af-abed-41e3-8bbb-6fa86a437ca7">
+
 <img width="1509" alt="Ekran Resmi 2024-11-29 15 11 14" src="https://github.com/user-attachments/assets/23e66db8-d366-4063-8bea-0da42e176155">
 <img width="1509" alt="Ekran Resmi 2024-11-29 15 11 22" src="https://github.com/user-attachments/assets/9668cbb2-fe41-4edd-be4b-251dd5ad1d3d">
 <img width="1509" alt="Ekran Resmi 2024-11-29 15 11 43" src="https://github.com/user-attachments/assets/73f2b14e-72c0-4a04-93ce-d92138065e37">
