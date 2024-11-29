@@ -8,7 +8,7 @@
 #### Test Strategy
 * Every endpoint will have a unit test in backend.
 * Mobile and frontend will write unit tests to cover 60% of the code.
-* User tests that covers the following features will be created: 
+* User tests that cover the following features will be created: 
   * Exercise creation
   * Meal creation
   * Sign-up/Login
