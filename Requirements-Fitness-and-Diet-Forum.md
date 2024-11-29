@@ -72,8 +72,8 @@
 - 1.1.2.3.13 Members shall be able to bookmark and unbookmark content.
 - 1.1.2.3.14 Members shall be able make advanced searches using filters provided by the platform.
 - 1.1.2.3.15 Members should be provided statistics like BMI which will be generated using information they provide.
-- 1.1.2.3.15 Members should be able to track of the change in their body measurements from the platform.
-- 1.1.2.3.16 Members should be able to track their gym progress from the platform.
+- 1.1.2.3.16 Members should be able to track of the change in their body measurements from the platform.
+- 1.1.2.3.17 Members should be able to track their gym progress from the platform.
 
 </details>
 <details><summary>1.1.2.4 Super-member activities</summary>
