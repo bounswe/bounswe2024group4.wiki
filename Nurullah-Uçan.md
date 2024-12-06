@@ -105,7 +105,7 @@ I am a senior computer engineering student at Bogazici University. Throughout my
 
 | Description | Type | Estimation |Duration | Additional Info |
 |-------------|------|-------|-----------------|- |
-| |  |   |  | |
+| Fill out the personal efforts part in milestone 1 report | Deliverable  | 1 hour  | 1hour ||
 
 
 </details>
@@ -115,6 +115,7 @@ I am a senior computer engineering student at Bogazici University. Throughout my
 
 | Description | Type | Estimation |Duration | Additional Info |
 |-------------|------|-------|-----------------|- |
+Attend Weekly Lab | Communication |  2 hours  | 2 hours   | |
 | |  |   |  | |
 
 
@@ -125,8 +126,9 @@ I am a senior computer engineering student at Bogazici University. Throughout my
 
 | Description | Type | Estimation |Duration | Additional Info |
 |-------------|------|-------|-----------------|- |
-| |  |   |  | |
-
+Attend Weekly Lab | Communication |  2 hours  | 2 hours   | |
+| Add password toggle to login screen| Deliverable |  45 min | 45 min | [Add Password Toggle and Update Login Screen](https://github.com/bounswe/bounswe2024group4/pull/454/commits/d2ea4628954fbf0c01289950e1ad6cd709f745b4)|
+| Add validation and success modal to signup screen| Deliverable | 1.5 hours | 1.5 hours | [Add Validation and Success Modal to Signup Screen](https://github.com/bounswe/bounswe2024group4/pull/454/commits/2307f2c38f6aea59cf93d6abe04bfc76bd7c8ba1)|
 
 </details>
 
@@ -135,6 +137,7 @@ I am a senior computer engineering student at Bogazici University. Throughout my
 
 | Description | Type | Estimation |Duration | Additional Info |
 |-------------|------|-------|-----------------|- |
+Attend Weekly Lab | Communication |  2 hours  | 2 hours   | |
 | |  |   |  | |
 
 
@@ -145,6 +148,7 @@ I am a senior computer engineering student at Bogazici University. Throughout my
 
 | Description | Type | Estimation |Duration | Additional Info |
 |-------------|------|-------|-----------------|- |
+Attend Weekly Lab | Communication |  2 hours  | 2 hours   | |
 | |  |   |  | |
 
 
