@@ -81,6 +81,7 @@ I am a senior computer engineering student at Bogazici University. Throughout my
 |Create sequence diagrams of deletion actions| Documentation  |  1 hours  | 1 hours   | |
 |Implement feed (home) page and post object in mobile | Implementation  |  5 hours  | 5 hours   | |
 |Implement UI for login and signup pages in mobile| Implementation  |  4 hours  | 4 hours   | |
+|Attend general meeting and take notes | Communication | 1 hour  | 1 hour | [General Meeting Notes #1](https://github.com/bounswe/bounswe2024group4/wiki/14.10.2024-%E2%80%90-General-Meeting-Notes-%231)|
 
 
 
@@ -94,6 +95,7 @@ I am a senior computer engineering student at Bogazici University. Throughout my
 | Description | Type | Estimation |Duration | Additional Info |
 |-------------|------|-------|-----------------|- |
 | Create the project plan on the roadmap|  Documentation  | 45 min  | 1 hour | |
+|Attend general meeting | Communication | 1 hour  | 1 hour | [General Meeting Notes #2](https://github.com/bounswe/bounswe2024group4/wiki/General-Meeting-Notes-%232)|
 |Participating in project demo presentation | Communication | 1 hour   | 1 hour | |
 
 
