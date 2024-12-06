@@ -94,6 +94,8 @@ I am a senior computer engineering student at Bogazici University. Throughout my
 | Description | Type | Estimation |Duration | Additional Info |
 |-------------|------|-------|-----------------|- |
 | Create the project plan on the roadmap|  Documentation  | 45 min  | 1 hour | |
+|Participating in project demo presentation | Communication | 1 hour   | 1 hour | |
+
 
 
 </details>
@@ -138,6 +140,8 @@ Attend Weekly Lab | Communication |  2 hours  | 2 hours   | |
 | Description | Type | Estimation |Duration | Additional Info |
 |-------------|------|-------|-----------------|- |
 Attend Weekly Lab | Communication |  2 hours  | 2 hours   | |
+|Implement Profile Page for Mobile| Implementation | 3 hours  | 3 hours |[#446](https://github.com/bounswe/bounswe2024group4/issues/446)|
+| Implement and Enhance Edit Profile Page in Mobile| Implementation | 2 hours   | 3 hours  | [#462](https://github.com/bounswe/bounswe2024group4/issues/462)|
 | |  |   |  | |
 
 
@@ -149,7 +153,9 @@ Attend Weekly Lab | Communication |  2 hours  | 2 hours   | |
 | Description | Type | Estimation |Duration | Additional Info |
 |-------------|------|-------|-----------------|- |
 Attend Weekly Lab | Communication |  2 hours  | 2 hours   | |
-| |  |   |  | |
+| Add unit tests for EditProfileScreen component to mobile | Unit Test  | 1 hour | 1.5 hours  | [#497](https://github.com/bounswe/bounswe2024group4/issues/497) |
+| Updates to Roadmap for Milestone Report| Documentation | 2 hours  | 2 hours | [#511](https://github.com/bounswe/bounswe2024group4/issues/511) |
+|Participating in project demo presentation |Communication  | 1 hour  | 1 hour | |
 
 
 </details>
