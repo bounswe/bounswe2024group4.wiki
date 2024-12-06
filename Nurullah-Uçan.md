@@ -172,6 +172,26 @@ Attend Weekly Lab | Communication |  2 hours  | 2 hours   | |
 
 </details>
 
+<details>
+  <summary>Week 12</summary>
+
+| Description | Type | Estimation |Duration | Additional Info |
+|-------------|------|-------|-----------------|- |
+| |  |   |  | |
+
+
+</details>
+
+<details>
+  <summary>Week 13</summary>
+
+| Description | Type | Estimation |Duration | Additional Info |
+|-------------|------|-------|-----------------|- |
+| |  |   |  | |
+
+
+</details>
+
 
 </details>
 
