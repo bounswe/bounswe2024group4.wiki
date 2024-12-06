@@ -110,6 +110,55 @@ I am a senior computer engineering student at Bogazici University. Throughout my
 
 </details>
 
+<details>
+  <summary>Week 7</summary>
+
+| Description | Type | Estimation |Duration | Additional Info |
+|-------------|------|-------|-----------------|- |
+| |  |   |  | |
+
+
+</details>
+
+<details>
+  <summary>Week 8</summary>
+
+| Description | Type | Estimation |Duration | Additional Info |
+|-------------|------|-------|-----------------|- |
+| |  |   |  | |
+
+
+</details>
+
+<details>
+  <summary>Week 9</summary>
+
+| Description | Type | Estimation |Duration | Additional Info |
+|-------------|------|-------|-----------------|- |
+| |  |   |  | |
+
+
+</details>
+
+<details>
+  <summary>Week 10</summary>
+
+| Description | Type | Estimation |Duration | Additional Info |
+|-------------|------|-------|-----------------|- |
+| |  |   |  | |
+
+
+</details>
+
+<details>
+  <summary>Week 11</summary>
+
+| Description | Type | Estimation |Duration | Additional Info |
+|-------------|------|-------|-----------------|- |
+| |  |   |  | |
+
+
+</details>
 
 
 </details>
