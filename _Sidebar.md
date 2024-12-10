@@ -39,6 +39,7 @@
 ## 📞 [Communication Plan](https://github.com/bounswe/bounswe2024group4/wiki/Communication-Plan)
 
 ## 📝 Meeting Notes
+* [Lab9 Meeting Notes](https://github.com/bounswe/bounswe2024group4/wiki/Lab9-Meeting-Notes)
 * [Lab8 Meeting Notes](https://github.com/bounswe/bounswe2024group4/wiki/Lab8-Meeting-Notes)
 * [General Meeting Notes #3](https://github.com/bounswe/bounswe2024group4/wiki/General-Meeting-Notes-%233)
 * [Lab7 Meeting Notes](https://github.com/bounswe/bounswe2024group4/wiki/Lab7-Meeting-Notes)
@@ -53,6 +54,7 @@
 * [Frontend Meeting Notes #1](https://github.com/bounswe/bounswe2024group4/wiki/Frontend-Meeting-Notes-%231)
 
 ## 📝 Lab Reports
+* [Lab9 Report](https://github.com/bounswe/bounswe2024group4/wiki/Lab9-Report)
 * [Lab8 Report](https://github.com/bounswe/bounswe2024group4/wiki/Lab8-Report)
 * [Lab7 Report](https://github.com/bounswe/bounswe2024group4/wiki/Lab7-Report)
 * [Lab6 Report](https://github.com/bounswe/bounswe2024group4/wiki/Lab6-Report)
