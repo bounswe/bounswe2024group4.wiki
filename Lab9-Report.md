@@ -18,3 +18,6 @@ Note: Web and mobile can change later.
 - Bookmarking exercise programs
 - Exercise program logging
 - Edit profile
+
+### Related Issues
+[538](https://github.com/bounswe/bounswe2024group4/issues/538), [539](https://github.com/bounswe/bounswe2024group4/issues/539), [540](https://github.com/bounswe/bounswe2024group4/issues/540), [541](https://github.com/bounswe/bounswe2024group4/issues/541) 
