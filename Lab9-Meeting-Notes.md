@@ -37,3 +37,7 @@ _**Notes by:**_ \
 |Workout log additional fields             | Murat Can Kocakulak            | 16.12.2024            |
 |Search             | Talha Ordukaya           | 16.12.2024            |
 |Adding edit and delete functionalities              | Talha Ordukaya           | 16.12.2024            |
+| Meal functionalities    | Ceyhun Sonyürek           | 16.12.2024            |
+| Remaining post functionalities            | Berat Yılmaz           | 16.12.2024            |
+| Profile edit   | Nurullah Uçan           | 16.12.2024            |
+| Weekly program   | Nurullah Uçan           | 16.12.2024            |
