@@ -154,10 +154,9 @@ Attend Weekly Lab | Communication |  2 hours  | 2 hours   | |
 
 | Description | Type | Estimation |Duration | Additional Info |
 |-------------|------|-------|-----------------|- |
-Attend Weekly Lab | Communication |  2 hours  | 2 hours   | |
 | Add unit tests for EditProfileScreen component to mobile | Unit Test  | 1 hour | 1.5 hours  | [#497](https://github.com/bounswe/bounswe2024group4/issues/497) |
 | Updates to Roadmap for Milestone Report| Documentation | 2 hours  | 2 hours | [#511](https://github.com/bounswe/bounswe2024group4/issues/511) |
-|Participating in project demo presentation |Communication  | 1 hour  | 1 hour | |
+|Participating in project demo presentation |Communication  | 1 hour  | 1 hour |  |
 
 
 </details>
@@ -167,7 +166,8 @@ Attend Weekly Lab | Communication |  2 hours  | 2 hours   | |
 
 | Description | Type | Estimation |Duration | Additional Info |
 |-------------|------|-------|-----------------|- |
-| |  |   |  | |
+Attend Weekly Lab | Communication |  2 hours  | 2 hours   | |
+| Backend integration for profile workout section  | Implementation | 1.5 hours | 2 hours |[#526](https://github.com/bounswe/bounswe2024group4/issues/526) |
 
 
 </details>
@@ -177,8 +177,15 @@ Attend Weekly Lab | Communication |  2 hours  | 2 hours   | |
 
 | Description | Type | Estimation |Duration | Additional Info |
 |-------------|------|-------|-----------------|- |
+Attend Weekly Lab | Communication |  2 hours  | 2 hours   | |
+|Implement Add and Remove Program Functionality in Weekly Program | Implementation | 3 hours  | 3 hours  |[#532](https://github.com/bounswe/bounswe2024group4/issues/532) |
+|Enhance Weekly Program and Daily Exercise Management with Last 5 Weekly View | Implementation | 3 hours  | 3 hours  |[#562](https://github.com/bounswe/bounswe2024group4/issues/562) |
+|Backend Integration for Edit Profile Page | Implementation |  2 hours  |  3 hours  | [#567](https://github.com/bounswe/bounswe2024group4/issues/567) |
+| Add unit test for WeeklyProgram on mobile  | Unit Test  |  1.5 hours | 2 hours |[#582](https://github.com/bounswe/bounswe2024group4/issues/582) |
+|Implement Discover Page for Activity Streams in Mobile  |Implementation | 3 hours  | 3 hours  | [#594](https://github.com/bounswe/bounswe2024group4/issues/594)|
+|Display Bookmarked Posts in a Separate Screen | Implementation | 2 hours  | 2.5 hours | [#612](https://github.com/bounswe/bounswe2024group4/issues/612)|
+|Implement Feed Screen to Display Posts | Implement Feed Screen to Display Posts | 3 hours  | 3 hours   |[#616](https://github.com/bounswe/bounswe2024group4/issues/616) |
 | |  |   |  | |
-
 
 </details>
 
@@ -187,6 +194,7 @@ Attend Weekly Lab | Communication |  2 hours  | 2 hours   | |
 
 | Description | Type | Estimation |Duration | Additional Info |
 |-------------|------|-------|-----------------|- |
+|Participating in project demo presentation |Communication  | 1 hour  | 1 hour | |
 | |  |   |  | |
 
 
