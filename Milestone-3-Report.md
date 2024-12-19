@@ -63,10 +63,6 @@ reasons.
 | 1.2.2.2 Members shall be provided exercise options for the muscles they have chosen which shall be retrieved from the Ninjas Exercises API and platform database to create exercise programs. | :red_circle: | :red_circle: | :red_circle: |
 | 1.2.2.3 Members shall be provided with the difficulty level and instructions of the exercise options which shall be retrieved from the Ninjas Exercises API and platform database to create exercise programs. | :red_circle: | :red_circle: | :red_circle: |
 | 1.2.2.4 The platform database of exercises shall include the exercise options provided by the super-members. | :red_circle: | :red_circle: | :red_circle: |
-
-
-
-
 | 1.2.3.1 Search shall return posts, workout programs, meals and users. | :red_circle: | :red_circle: | :red_circle: |
 | 1.2.3.2 Search shall provide users filters to narrow their search domain down. | :red_circle: | :red_circle: | :red_circle: |
 | 1.2.3.3 Search should return the possible similar results. | :red_circle: | :red_circle: | :red_circle: |
