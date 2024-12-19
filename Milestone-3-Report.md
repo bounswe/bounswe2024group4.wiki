@@ -466,7 +466,6 @@ test_view_profile_other_user (profiles_app.tests.TestProfile.test_view_profile_o
 test_view_profile_yourself (profiles_app.tests.TestProfile.test_view_profile_yourself) ... ok
 test_search_meals_with_calorie_filter (search_app.tests.AdvancedSearchTests.test_search_meals_with_calorie_filter)
 test_search_multiple_categories (search_app.tests.AdvancedSearchTests.test_search_multiple_categories)
-Search for multiple categories: users, posts, and meals only. ... ok
 test_search_multiple_filters (search_app.tests.AdvancedSearchTests.test_search_multiple_filters)
 test_search_multiple_muscles (search_app.tests.AdvancedSearchTests.test_search_multiple_muscles)
 test_search_super_member_users (search_app.tests.AdvancedSearchTests.test_search_super_member_users)
