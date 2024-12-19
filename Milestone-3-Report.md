@@ -316,11 +316,12 @@ Notes:
 ### Standards:
 
 ### Scenario 1: Super User Kaan
-Persona:
-Name: Bilge Kaan Güneyli
-Age: 22
-Occupation: Computer Engineering Student
+#### Persona:
+Name: Bilge Kaan Güneyli \
+Age: 22 \
+Occupation: Computer Engineering Student \
 Background: Kaan is very famous actually (from our milestones), but let us give his background. Kaan is a computer engineering student who started working out 4 months ago in a gym in which his personal trainers suggested him using "Fitness and Diet Forum". After being a member of "Fitness and Diet Forum" community, Kaan became a super member because his workouts and meal programs are rated very highly by the other users.
+#### Scenario
 - Kaan opens the Fitness and Diet Forum app and logs in to his account.
 - As a super member, he decides to start by creating a new meal. He goes to the "Meals" tab, clicks on the "Create a Meal" button, names it "My Dinner," and begins adding foods. When he typed in and searched for "Grilled Salmon", it wasn't found. But since he is a super member, he can enter all the information about "Grilled Salmon" including the macro- and micronutrients, vitamins, calories as well as the recipe, food picture and ingredients. He enters the details and clicks on "Save Food". The food is saved, then he adds it to his meal by clicking on "Add Food to Meal". He finally clicks on "Save and Finalize Meal" button and "My Dinner" meal is created and visible in Kaan's "Meals" tab.
 - As a new super member, he is eager to explore all the privileges displayed in the tooltip that appears when he hovers over the "i" icon located at the lower left corner of the page. He navigates to the "Exercises" section, clicks on "My Exercise Programs" tab, "Create New Exercise" button and adds a new exercise called "Mountain Climbers," selecting the muscle the exercise aims, the exercise type, difficulty and entering the name, equipment, instructions. After saving it, on the same page, he clicks on "Create New Program" and he creates a workout program called "Morning Boost" and includes the new exercise via selecting the muscle it targets.
@@ -336,9 +337,9 @@ Background: Kaan is very famous actually (from our milestones), but let us give 
 ### Scenario 2: Newbie Batuhan
 
 #### Persona:
-Name: Ahmet Batuhan Canlı
-Age: 23
-Occupation: Computer Engineering Student
+Name: Ahmet Batuhan Canlı \
+Age: 23 \
+Occupation: Computer Engineering Student \
 Background: Batuhan became Kaan's friend when they met on Batuhan's first day at the gym. He heard about the "Fitness and Diet Forum" from Kaan, he is very curious and ready to explore the forum as a new member. 
 
 #### Scenario:
