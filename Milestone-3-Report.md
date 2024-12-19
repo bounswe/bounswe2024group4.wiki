@@ -315,7 +315,49 @@ Notes:
 
 ### Standards:
 
-### Scenarios:
+### Scenario 1: Super User Kaan
+Persona:
+Name: Bilge Kaan Güneyli
+Age: 22
+Occupation: Computer Engineering Student
+Background: Kaan is very famous actually (from our milestones), but let us give his background. Kaan is a computer engineering student who started working out 4 months ago in a gym in which his personal trainers suggested him using "Fitness and Diet Forum". After being a member of "Fitness and Diet Forum" community, Kaan became a super member because his workouts and meal programs are rated very highly by the other users.
+- Kaan opens the Fitness and Diet Forum app and logs in to his account.
+- As a super member, he decides to start by creating a new meal. He goes to the "Meals" tab, clicks on the "Create a Meal" button, names it "My Dinner," and begins adding foods. When he typed in and searched for "Grilled Salmon", it wasn't found. But since he is a super member, he can enter all the information about "Grilled Salmon" including the macro- and micronutrients, vitamins, calories as well as the recipe, food picture and ingredients. He enters the details and clicks on "Save Food". The food is saved, then he adds it to his meal by clicking on "Add Food to Meal". He finally clicks on "Save and Finalize Meal" button and "My Dinner" meal is created and visible in Kaan's "Meals" tab.
+- As a new super member, he is eager to explore all the privileges displayed in the tooltip that appears when he hovers over the "i" icon located at the lower left corner of the page. He navigates to the "Exercises" section, clicks on "My Exercise Programs" tab, "Create New Exercise" button and adds a new exercise called "Mountain Climbers," selecting the muscle the exercise aims, the exercise type, difficulty and entering the name, equipment, instructions. After saving it, on the same page, he clicks on "Create New Program" and he creates a workout program called "Morning Boost" and includes the new exercise via selecting the muscle it targets.
+- Switching to the feed, Kaan scrolls through the posts shared by the community. He sees a workout plan promoting unhealthy practices. Concerned, he comments, "This is very unhealthy. You should not do it.". Additionally, he gives the lowest rate (1 star) possible to that workout. While scrolling through feed, he also sees lots of high quality posts which he "likes" and bookmarks.
+- Kaan then explores activities shared by other superusers. Visiting a fellow superuser’s profile, he bookmarks an exercise program that catches his attention.
+- Eager to expand his weekly plan, he searches for "Upper Body Workout" in the search bar and he filters the results by selecting "Chest" muscle. Finding a relevant exercise, he bookmarks it and then goes to "Exercises" tab. There, he decides he want to do that exercise 3 times that week so he adds it to Tuesday, Thursday and Sunday on his weekly workout plan.
+- Starting his workout, Kaan presses the "Run" button to begin the session. After completing it, he checks his workout history to track his progress via clicking on "View History" button.
+- After his workout, Kaan weighs himself and goes to his profile page to updates his weight in the weight graph, visualizing his fitness journey over the past weeks.
+- Feeling inspired by his achievements, Kaan edits his profile to reflect his new role and contributions as a superuser. He creates a post featuring his new meal and workout program, encouraging others to try them.
+- Before logging out, Kaan visits the Leaderboards to see his rank. Spotting his name among the top rated users fills him with pride and motivates him to stay active in the community.
+
+
+### Scenario 2: Newbie Batuhan
+
+#### Persona:
+Name: Ahmet Batuhan Canlı
+Age: 23
+Occupation: Computer Engineering Student
+Background: Batuhan became Kaan's friend when they met on Batuhan's first day at the gym. He heard about the "Fitness and Diet Forum" from Kaan, he is very curious and ready to explore the forum as a new member. 
+
+#### Scenario:
+- Batuhan signs up to the "Fitness and Diet Forum" with a unique username, email address and password.
+- He searches for "Kaan", he sees the results containing his friend Kaan's profile, his workouts, meals and posts. From there he goes to Kaan's profile page.
+- On Kaan's profile page, he sees the "crown" which indicated that Kaan is a super member of the community. He sees his score which is very high (4.6), he immediately follows him and gets very curious about the posts, meals and workouts Kaan created.
+- Initially the "Posts" tab is open, he scrolls down in that page. He then switches to "Meals" tab, sees Kaan's "My Breakfast" meal and decides he wants to try that sometime. He also wants to discover Kaan's exercises. He switches to "Exercises" tab and bookmarks an exercise program he thinks he can do.
+- Since he is a new member, Batuhan really wants to discover the forum entirely. So his next step is to go to the "Discover" tab. There, he sees a user named buse created a new meal '2-minute breakfast'. He then clicks on 'buse' and goes to buse's profile where he finds and rates buse's '2-minute breakfast' meal 5 stars.
+- Batuhan decides to explore more breakfast meals for inspiration. He enters "breakfast" to the search bar and applies the following filters:
+Calories (kcal): Min 300, Max 800
+Protein (g): Min 20, Max 50
+Fat (g): Min 10, Max 30
+Carbs (g): Min 30, Max 100
+Fiber (g): Min 5, Max 20
+After applying these filters, Batuhan finds several meals that match his criteria.
+- After getting inspired by the meals he found, he goes to the "Meals" section on the sidebar and realizing he can create his own meal, Batuhan clicks on "Create a Meal" button.
+- He enters "My Lunch" as the name of the meal and clicks on "Create Meal" button. He then sees he can search for foods with their names. He enters "Chicken Salad", after clicking on the option appeared, he gets the micro- and macronutrients, vitamins, recipe, picture, calories and ingredient list of chicken salad. He clicks on "Add Food to Meal" button. 
+- Batuhan also wants to add "Chocolate Cake" to the meal as well. He searches for "Chocolate Cake" but it says that 'The food was not found'. So he finds the picture, recipe and ingredients of the cake he wants. He enters them and then clicks on "Get Nutrients" button. All the micro- and macronutrients, vitamins, and calories of the chocolate cake are displayed on the page. He clicks on "Add Food to Meal" button, and he can see both "Chicken Salad" and "Chocolate Cake" added to the new meal.
+- He finally clicks on "Save and Finalize Meal" button and "My Lunch" meal is created and visible in Batuhan's "Meals" tab.
 
 
 
