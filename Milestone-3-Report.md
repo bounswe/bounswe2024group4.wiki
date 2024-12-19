@@ -90,8 +90,15 @@ Create Program:
 - the endpoint is called when a user tries to create a weekly workout program
 - takes days and workout ids and puts them in the database
 
-Note:
-Authentication tokens of these calls are created with the user `@kaan`. The token is expected to work properly but in case the token expires, you can login to an account (ex: `username:kaan password:Kaan1234`) and retrieve the token from the console output. (You may use `inspect` in Chrome)
+You can try these requests with the following steps:
+- Copy the content and paste it into a json file
+- Go to collections tab on Postman and click Import
+- Choose the json file you have created
+
+Notes:
+- Authentication tokens of these calls are created with the user `@kaan`. The token is expected to work properly but in case the token expires, you can login to an account (ex: `username:kaan password:Kaan1234`) and retrieve the token from the console output. (You may use `inspect` in Chrome) Then you can replace the one in `Authentication` field of the headers
+- Id fields (`food_id`, `workout_id`, `program_id` and `id`) can change in your request since they are auto-incremented fields. Also, the username's can change if you use a token generated with a different account
+
 ```json
 {
 	"info": {
