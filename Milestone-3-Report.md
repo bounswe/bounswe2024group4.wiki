@@ -401,6 +401,25 @@ After applying these filters, Batuhan finds several meals that match his criteri
 
 </details>
 
+<details>
+<summary>Member: Bilge Kaan Güneyli (Backend Team)</summary>
+
+#### Responsibilities:
+
+#### Main contributions:
+
+##### Code-Related Significant Issues:
+
+##### Management-Related Significant Issues:
+
+#### Pull Requests:
+
+#### Unit Tests:
+
+#### Additional Information:
+
+</details>
+
 ## Manuals
 ### User Manual: 
 [User Manual for Fitness and Diet Forum](https://github.com/bounswe/bounswe2024group4/wiki/User-Manual-for-Fitness-and-Diet-Forum)
