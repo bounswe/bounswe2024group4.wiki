@@ -76,7 +76,7 @@ reasons.
 - API documentation: http://68.183.213.92:8000/swagger
 - API base url: http://68.183.213.92:3000
 
-`
+```json
 {
 	"info": {
 		"_postman_id": "9c7d39b8-a398-4116-8b00-555908af958a",
@@ -283,7 +283,7 @@ reasons.
 		}
 	]
 }
-`
+```
 
 
 ### User Interface / User Experience
