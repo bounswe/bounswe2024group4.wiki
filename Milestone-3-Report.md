@@ -433,6 +433,61 @@ In the management part of the project, I attended all the meetings and labs and 
 - [#584](https://github.com/bounswe/bounswe2024group4/pull/584) [#606](https://github.com/bounswe/bounswe2024group4/pull/606) [#622](https://github.com/bounswe/bounswe2024group4/pull/622) [#626](https://github.com/bounswe/bounswe2024group4/pull/626) small updates
 
 #### Unit Tests:
+test_create_food_all_api (diet_program_app.tests.TestCreateMealFood.test_create_food_all_api) ... ok
+test_create_food_all_api_mulitple_ingrdients (diet_program_app.tests.TestCreateMealFood.test_create_food_all_api_mulitple_ingrdients) ... ok
+test_create_food_all_fail (diet_program_app.tests.TestCreateMealFood.test_create_food_all_fail) ... ok
+test_create_food_superuser (diet_program_app.tests.TestCreateMealFood.test_create_food_superuser) ... ok
+test_create_food_superuser_not_super (diet_program_app.tests.TestCreateMealFood.test_create_food_superuser_not_super) ... ok
+test_create_food_superuser_use_in_meal (diet_program_app.tests.TestCreateMealFood.test_create_food_superuser_use_in_meal) ... ok
+test_create_meal (diet_program_app.tests.TestCreateMealFood.test_create_meal) ... ok
+test_four_toggle_bookmark_meal (diet_program_app.tests.TestMealFeatures.test_four_toggle_bookmark_meal) ... ok
+test_one_toggle_bookmark_meal (diet_program_app.tests.TestMealFeatures.test_one_toggle_bookmark_meal) ... ok
+test_rate_meal (diet_program_app.tests.TestMealFeatures.test_rate_meal) ... ok
+test_rate_meal_become_super (diet_program_app.tests.TestMealFeatures.test_rate_meal_become_super) ... ok
+test_rate_meal_with_score (diet_program_app.tests.TestMealFeatures.test_rate_meal_with_score) ... ok
+test_three_toggle_bookmark_meal (diet_program_app.tests.TestMealFeatures.test_three_toggle_bookmark_meal) ... ok
+test_two_toggle_bookmark_meal (diet_program_app.tests.TestMealFeatures.test_two_toggle_bookmark_meal) ... ok
+test_delete_meal_by_id (diet_program_app.tests.TestMealFoodGettersAndDelete.test_delete_meal_by_id) ... ok
+test_double_bookmark_test_get_bookmarked_meals (diet_program_app.tests.TestMealFoodGettersAndDelete.test_double_bookmark_test_get_bookmarked_meals) ... ok
+test_get_bookmarked_meals (diet_program_app.tests.TestMealFoodGettersAndDelete.test_get_bookmarked_meals) ... ok
+test_get_foodname_options (diet_program_app.tests.TestMealFoodGettersAndDelete.test_get_foodname_options) ... ok
+test_get_meal_from_id (diet_program_app.tests.TestMealFoodGettersAndDelete.test_get_meal_from_id) ... ok
+test_get_meals (diet_program_app.tests.TestMealFoodGettersAndDelete.test_get_meals) ... ok
+test_create_exercise_invalid_data (exercise_program_app.tests.CreateExerciseSuperUserTestCase.test_create_exercise_invalid_data) ... ok
+test_create_exercise_normal_user (exercise_program_app.tests.CreateExerciseSuperUserTestCase.test_create_exercise_normal_user) ... ok
+test_create_exercise_superuser (exercise_program_app.tests.CreateExerciseSuperUserTestCase.test_create_exercise_superuser) ... ok
+test_workout_program (exercise_program_app.tests.WorkoutProgramTestCase.test_workout_program) ... ok
+test_rate_workout_with_score (exercise_program_app.tests.WorkoutTests.test_rate_workout_with_score)
+Test rating workout with score ... ok
+test_edit_profile (profiles_app.tests.TestProfile.test_edit_profile) ... ok
+test_view_profile_not_found (profiles_app.tests.TestProfile.test_view_profile_not_found) ... ok
+test_view_profile_other_user (profiles_app.tests.TestProfile.test_view_profile_other_user) ... ok
+test_view_profile_yourself (profiles_app.tests.TestProfile.test_view_profile_yourself) ... ok
+test_search_meals_with_calorie_filter (search_app.tests.AdvancedSearchTests.test_search_meals_with_calorie_filter)
+Test searching meals with specific calorie range filters ... ok
+test_search_multiple_categories (search_app.tests.AdvancedSearchTests.test_search_multiple_categories)
+Search for multiple categories: users, posts, and meals only. ... ok
+test_search_multiple_filters (search_app.tests.AdvancedSearchTests.test_search_multiple_filters)
+Test searching with multiple filters ... ok
+test_search_multiple_muscles (search_app.tests.AdvancedSearchTests.test_search_multiple_muscles)
+Test searching workouts filtered by muscle ... ok
+test_search_super_member_users (search_app.tests.AdvancedSearchTests.test_search_super_member_users)
+Test search for super_member users only ... ok
+test_search_users_filter (search_app.tests.AdvancedSearchTests.test_search_users_filter)
+Test searching specifically for users with a given query ... ok
+test_search_workouts_with_muscle_filter (search_app.tests.AdvancedSearchTests.test_search_workouts_with_muscle_filter)
+Test searching workouts filtered by muscle ... ok
+test_follow (simple_features_app.tests.TestFollowUnfollow.test_follow) ... ok
+test_follow_already_following (simple_features_app.tests.TestFollowUnfollow.test_follow_already_following) ... ok
+test_follow_nonexistent_user (simple_features_app.tests.TestFollowUnfollow.test_follow_nonexistent_user) ... ok
+test_follow_yourself (simple_features_app.tests.TestFollowUnfollow.test_follow_yourself) ... ok
+test_unfollow (simple_features_app.tests.TestFollowUnfollow.test_unfollow) ... ok
+test_unfollow_nonexistent_user (simple_features_app.tests.TestFollowUnfollow.test_unfollow_nonexistent_user) ... ok
+test_unfollow_not_following (simple_features_app.tests.TestFollowUnfollow.test_unfollow_not_following) ... ok
+test_unfollow_yourself (simple_features_app.tests.TestFollowUnfollow.test_unfollow_yourself) ... ok
+test_get_leaderboard (simple_features_app.tests.TestLeaderboard.test_get_leaderboard) ... ok
+test_get_meal_leaderboard (simple_features_app.tests.TestLeaderboard.test_get_meal_leaderboard) ... ok
+test_get_workout_leaderboard (simple_features_app.tests.TestLeaderboard.test_get_workout_leaderboard) ... ok
 
 #### Additional Information:
 
