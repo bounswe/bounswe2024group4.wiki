@@ -342,7 +342,7 @@ Authentication tokens of these calls are created with the user `@kaan`. The toke
 
 ## Manuals
 ### User Manual: 
-Instructions for using the system.
+[User Manual for Fitness and Diet Forum](https://github.com/bounswe/bounswe2024group4/wiki/User-Manual-for-Fitness-and-Diet-Forum)
 ### System Manual: 
 System requirements and installation instructions for the web and mobile
 applications, including Docker installation. For mobile applications, include instructions for
