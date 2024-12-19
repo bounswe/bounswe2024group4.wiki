@@ -3,18 +3,21 @@
 - Account: Personalized, secure profile created by users with authentication which gives them access to the platform.
 - Guest: Users that do not have an account on the platform.
 - Members: Users that have an account on the platform.
-- Super-members: Users that have some privileges based on some criteria.
+- Super-members: Users that have ratings equal to or over 4.5 and more than 3 votes. These users are able to create exercise and food objects (defined below) unlike other users.
 - Post: One kind of content that is created by the members which is text-focused but can also include images, workout and diet programs.
-- Workout program: User-generated workout routines by combining some exercises and providing repetition numbers.
-- Diet program: User-generated diets which may or not include multiple meals for different times of the day.
-- Meal: Combination of food which are planned to be eaten together at once
-- Food: Single foods which have to combined to create meals.
+- Exercise: Auto-generated or super-member created gym exercises which have to be combined to create workout programs.
+- Workout program: User-generated workout routines by combining some exercises and providing repetition numbers. These items can be posted on the platform
+- Food: Single foods which have to combined to create meals, these items can be created by super-members or generated automatically by the platform using ingredient input from users.
+- Meal: Combination of food objects which can be posted on the platform as a whole.
 - Like: A feature that makes the members easily state that they have appreciated the relevant post.
 - Bookmark: A feature that makes the members able to store the post they want to revisit later.
 - Comment: Responses given by users to the posts on the platform.
 - Advanced Search: Search that includes filters to narrow the searchbase.
 - Leaderboard: A feature that ranks the users based on some pre-defined scoring system.
 - Follow: A feature that makes members able to see other user's new posts on their main page automatically.
+- Secure password: Password with at least 8 characters which contains at least one capital letter, one lowercase letter and one digit.
+- Body measurements: Weight and height of the users
+- Personal Information: Information about the users which are provided by themselves. In our application, among the user input we get personal information covers the fields like email, username, password, body measurements, followers/followed users and all the content created by the users
 
 ---
 
@@ -26,8 +29,7 @@
 
 <details><summary>1.1.1.1 Guest activities</summary>
 
-- 1.1.1.1.1 Guests shall be able to see only the log-in and sign-up pages.
-- 1.1.1.1.2 Guests shall be able to sign-up to the platform with an e-mail address, unique username and a password that contains at least 8 characters which includes at least 1 special character, 1 numerical figure, 1 uppercase letter and 1 lowercase letter.
+- 1.1.1.1.1 Guests shall be able to sign-up to the platform with a unique e-mail address, unique username and a password which complies with the secure password definition in the glossary.
 
 </details>
 
@@ -41,18 +43,16 @@
 - 1.1.2.1.3 Members shall be able to change their e-mail address when they are logged in.
 - 1.1.2.1.4 Members shall be able to change their password when they are logged in.
 - 1.1.2.1.5 Members shall be able to log-out from the platform.
-- 1.1.2.1.6 Members shall get feedback that specifies the problem when they make unsuccessful log-in attempts.
-- 1.1.2.1.7 Members should be able to reset their password by providing their username or e-mail address and proving that they have access to their e-mail account.
-- 1.1.2.1.8 Members should be able to delete their account.
-
+- 1.1.2.1.6 Members should be able to irreversibly delete their account.
+- 1.1.2.1.7 Members should be able to reset their password by providing their username or e-mail address.
 </details>
 
 <details><summary>1.1.2.2 Account</summary>
 
 - 1.1.2.2.1 Members shall be able to see and edit their account information (username, e-mail, password, profile picture, name, surname, biography)
 - 1.1.2.2.2 Members should be able to block and unblock other members.
-- 1.1.2.2.3 Members should be able to make other members unfollow them.
-- 1.1.2.2.4 Members should be able to keep their body measurements privately in their profiles.
+- 1.1.2.2.3 Members should be able to make their followers unfollow them.
+- 1.1.2.2.4 Members should be able to keep their body measurements in their profiles, invisible by other users.
 
 </details>
 <details><summary>1.1.2.3 Member activities</summary>
@@ -67,13 +67,12 @@
 - 1.1.2.3.8 Members shall be able to create direct messaging sessions with other members.
 - 1.1.2.3.9 Members shall be able to semantically search for posts, users, workout and diet programs.
 - 1.1.2.3.10 Members shall be able to rank other users for the leaderboard.
-- 1.1.2.3.11 Members shall be able to receive super-member privileges based on their leaderboard rankings.
-- 1.1.2.3.12 Members shall be able to follow and unfollow other members.
-- 1.1.2.3.13 Members shall be able to bookmark and unbookmark content.
+- 1.1.2.3.11 Members shall be able to follow and unfollow other members.
+- 1.1.2.3.12 Members shall be able to bookmark and unbookmark content.
+- 1.1.2.3.13 Members should be able to track their gym progress from the platform.
 - 1.1.2.3.14 Members shall be able make advanced searches using filters provided by the platform.
-- 1.1.2.3.15 Members should be provided statistics like BMI which will be generated using information they provide.
-- 1.1.2.3.16 Members should be able to track of the change in their body measurements from the platform.
-- 1.1.2.3.17 Members should be able to track their gym progress from the platform.
+- 1.1.2.3.15 Members should be provided statistics such as BMI which will be generated using information they provide.
+- 1.1.2.3.16 Members should be able to track the change in their body measurements with graphs from the platform.
 
 </details>
 <details><summary>1.1.2.4 Super-member activities</summary>
@@ -86,15 +85,7 @@
 
 ### 1.2 System requirements
 
-<details><summary>1.2.1 Main page</summary>
-
-- 1.2.1.1 Main page shall display the latests contents created by the users followed.
-- 1.2.1.2 Main page shall be able to be scrolled to display older content.
-- 1.2.1.3 Main page shall include relevant buttons to make users able to access other pages.
-
-</details>
-
-<details><summary>1.2.2 Diet program/Meal</summary>
+<details><summary>1.2.1 Diet program/Meal</summary>
 
 - 1.2.2.1 Members shall be provided food options which shall be retrieved from the Edamam Nutrition API and platform database to create diet programs.
 - 1.2.2.2 Diet programs shall be held portable in the database so that they can be displayed on  different pages.
@@ -105,7 +96,7 @@
 
 </details>
 
-<details><summary>1.2.3 Workout program</summary>
+<details><summary>1.2.2 Workout program</summary>
 
 - 1.2.3.1 Members shall be provided muscle options to combine in their workout program.
 - 1.2.3.2 Members shall be provided exercise options for the muscles they have chosen which shall be retrieved from the Ninjas Exercises API and platform database to create exercise programs.
@@ -115,26 +106,25 @@
 
 </details>
 
-<details><summary>1.2.4 Search constraints</summary>
+<details><summary>1.2.3 Search constraints</summary>
 
-- 1.2.4.1 Search shall return several results for each query.
-- 1.2.4.2 Search shall return posts, workout programs, meals and users.
-- 1.2.4.3 Search shall provide users filters to narrow their search domain down.
-- 1.2.4.4 Search should return the possible similar results.
+- 1.2.4.1 Search shall return posts, workout programs, meals and users.
+- 1.2.4.2 Search shall provide users filters to narrow their search domain down.
+- 1.2.4.3 Search should return the possible similar results.
 
 </details>
 
-<details><summary>1.2.5 Posts</summary>
+<details><summary>1.2.4 Posts</summary>
 
 - 1.2.5.1 Posts shall support having text, images, diet programs, workout programs and contain user-curated content.
-- 1.2.5.2 Posts should have redirections to profile pages of the users who shared the posts.
 
 </details>
 
-<details><summary>1.2.6 Profile page</summary>
+<details><summary>1.2.5 Profile page</summary>
 
 - 1.2.6.1 Each member shall have a profile page.
 - 1.2.6.2 Each member shall be able to view other members’ profile pages as well as his/her own including their profile information: that member's profile photo, biography, number of followers, rating, previous posts, workout and diet programs. 
+- 1.2.6.3 Profile pages of users shall be visible to all unblocked users.
 
 </details>
 
