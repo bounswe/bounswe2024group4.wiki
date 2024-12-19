@@ -14,7 +14,17 @@ reasons.
 
 
 ## Progress Based on Teamwork
-### summary of work performed by each team member (in tabular format)
+### Summary of Work Performed by Each Team member
+| **Member** | **Work Done** |
+|------------------|-------------|
+| Zeynep Buse Aydın |  |
+| Bilge Kaan Güneyli |  |
+| Ahmet Batuhan Canlı |  |
+| Berat Yılmaz |  |
+| Nurullah Uçan |  |
+| Murat Can Kocakulak |  |
+| Ceyhun Sonyürek |  |
+| Talha Ordukaya |  |
 
 ### Status of Requirements
 - :red_circle: Not started
