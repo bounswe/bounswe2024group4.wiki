@@ -67,6 +67,7 @@
 ## Milestone Reports
 * [Milestone 1 Report](https://github.com/bounswe/bounswe2024group4/wiki/Customer-Milestone-1-Report:-Fitness-and-Diet-Forum)
 * [Milestone 2 Report](https://github.com/bounswe/bounswe2024group4/wiki/Customer-Milestone-2-Report:-Fitness-and-Diet-Forum)
+* [Milestone 3 Report](https://github.com/bounswe/bounswe2024group4/wiki/Milestone-3-Report)
 
 ## 🧪 Research
 * [W3C Standards](https://github.com/bounswe/bounswe2024group4/wiki/W3C-Standards)
