@@ -81,9 +81,9 @@ Postman exports of 3 API calls related to core functionalities of the project.
 
 ```json
 
-// Create Food All
-// the endpoint is called used when a normal member tries to create a food object, super-members can use this functionality too
-// takes food name and ingredients and puts them into the database with the nutritional values which it retrieves from the external API
+# Create Food All
+# the endpoint is called used when a normal member tries to create a food object, super-members can use this functionality too
+# takes food name and ingredients and puts them into the database with the nutritional values which it retrieves from the external API
 {
 	"info": {
 		"_postman_id": "9c7d39b8-a398-4116-8b00-555908af958a",
