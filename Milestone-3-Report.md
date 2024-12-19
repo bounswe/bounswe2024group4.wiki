@@ -404,15 +404,33 @@ After applying these filters, Batuhan finds several meals that match his criteri
 <details>
 <summary>Member: Bilge Kaan Güneyli (Backend Team)</summary>
 
-#### Responsibilities:
+#### Responsibilities: 
+In this milestone, I had three main responsibilities which are backend for the meal component,  advanced search, exercise creation and deployment. Among these creating the whole meal component was the biggest one. In case of search, I updated the existing search endpoint in order to add filters of advanced search feature. I was also responsible for the theoretical design of this part. In the third part, I created the super member logic and the exercise creation privilege of it.  After the implementation, I created the unit tests and documentation of the endpoints. I was also responsible for deploying the project when the we needed to test the implemented features in the deployed environment.
 
 #### Main contributions:
 
+In the code-related part of the project, I created the meal component and all the related functionalities in backend. For this component, I implemented 11 endpoints covering creation, deletion, getting and interaction features. I also handled the integration of Edamam Nutritional Analysis API in this part. My second code-related task was upgrading the search functionality of our project and adding domain-specific filters so that it can be considered as semantic/advanced search. I also tested these endpoints and cooperated with the front-end team to fix bugs and make changes based on the needs of the project. Third code-related contribution of mine was adapting the super-member feature to the fitness part of the project. This was already handled by me in the diet side. In case of fitness, I created the exercise creation feature. In addition, I created the models, unit tests and API documentations for these parts of the project. Lastly, I was active in fixing bugs in backend which were reported by other teams.
+
+In the management part of the project, I attended all the meetings and labs and participated actively in each of them. I also contributed to the project as I designed the flow of meal creation (partly) and the advanced search processes. My other contributions were constantly being in communication with other teams to bypass communication overheads and creating the API endpoints part in the milestone report.
+
 ##### Code-Related Significant Issues:
 
+- [#553](https://github.com/bounswe/bounswe2024group4/issues/553) Implement Meal Feature in Backend
+- [#581](https://github.com/bounswe/bounswe2024group4/issues/581) Enhance the Search with Filters
+- [#586](https://github.com/bounswe/bounswe2024group4/issues/586) Fix Leaderboard Profile Picture Display Bug
+
 ##### Management-Related Significant Issues:
+- [#628](https://github.com/bounswe/bounswe2024group4/issues/628) Update the Requirements
+- [#631](https://github.com/bounswe/bounswe2024group4/issues/631) Create the API Endpoints Part of Milestone Report
 
 #### Pull Requests:
+- [#557](https://github.com/bounswe/bounswe2024group4/pull/557) implement exercise creation
+- [#552](https://github.com/bounswe/bounswe2024group4/pull/552) [#556](https://github.com/bounswe/bounswe2024group4/pull/556) [#571](https://github.com/bounswe/bounswe2024group4/pull/571) implement meals
+- [#579](https://github.com/bounswe/bounswe2024group4/pull/579) [#580](https://github.com/bounswe/bounswe2024group4/pull/580) implement advanced search
+- [#521](https://github.com/bounswe/bounswe2024group4/pull/521) [#587](https://github.com/bounswe/bounswe2024group4/pull/587)
+ [#607](https://github.com/bounswe/bounswe2024group4/pull/607)
+[#608](https://github.com/bounswe/bounswe2024group4/pull/608) [#609](https://github.com/bounswe/bounswe2024group4/pull/609) [#611](https://github.com/bounswe/bounswe2024group4/pull/611)  bug fixes
+- [#584](https://github.com/bounswe/bounswe2024group4/pull/584) [#606](https://github.com/bounswe/bounswe2024group4/pull/606) [#622](https://github.com/bounswe/bounswe2024group4/pull/622) [#626](https://github.com/bounswe/bounswe2024group4/pull/626) small updates
 
 #### Unit Tests:
 
