@@ -76,6 +76,215 @@ reasons.
 - API documentation: http://68.183.213.92:8000/swagger
 - API base url: http://68.183.213.92:3000
 
+`
+{
+	"info": {
+		"_postman_id": "9c7d39b8-a398-4116-8b00-555908af958a",
+		"name": "New Collection",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "39127066"
+	},
+	"item": [
+		{
+			"name": "Create Food All",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Token 2f79749644669003bffbb549ebaf6cce0d0532d9",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "food_name",
+							"value": "Spaghetti",
+							"type": "text"
+						},
+						{
+							"key": "ingredients",
+							"value": "150 gr pasta\\n50 gr tomato sauce",
+							"type": "text"
+						},
+						{
+							"key": "recipe_url",
+							"value": "https://ifoodreal.com/spaghetti-with-tomato-sauce-recipe/",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://68.183.213.92:8000/create_food_all/",
+					"protocol": "http",
+					"host": [
+						"68",
+						"183",
+						"213",
+						"92"
+					],
+					"port": "8000",
+					"path": [
+						"create_food_all",
+						""
+					]
+				}
+			},
+			"response": [
+				{
+					"message": "Food for meal created successfully with Edamam Nutrition Analysis API", 
+					"food_id": 13, 
+					"food_name": "Spaghetti", 
+					"ingredients": "150 gr pasta\\n50 gr tomato sauce", 
+					"recipe_url": "https://ifoodreal.com/spaghetti-with-tomato-sauce-recipe/", 
+					"image_url": "", 
+					"calories": "36.0 kcal", 
+					"fat": "0.44999999999999996 g", 
+					"fat_saturated": "0.0615 g", 
+					"fat_trans": "0.0 g", 
+					"carbo": "7.965 g", 
+					"fiber": "2.25 g", 
+					"sugar": "5.34 g", 
+					"protein": "1.7999999999999998 g", 
+					"cholesterol": "0.0 mg", 
+					"na": "711.0 mg", 
+					"ca": "21.0 mg", 
+					"k": "445.5 mg", 
+					"vit_k": "4.199999999999999 \u00b5g", 
+					"vit_c": "10.5 mg", 
+					"vit_a_rae": "33.0 \u00b5g", 
+					"vit_d": "0.0 \u00b5g", 
+					"vit_b12": "0.0 \u00b5g", 
+					"vit_b6": "0.14700000000000002 mg"
+					}
+				]
+		},
+		{
+			"name": "Workout Program",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Token 2f79749644669003bffbb549ebaf6cce0d0532d9",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"workout_name\": \"Full Body Strength\",\n  \"exercises\": [\n    {\n      \"type\": \"Strength\",\n      \"name\": \"Bench Press\",\n      \"muscle\": \"Chest\",\n      \"equipment\": \"Barbell\",\n      \"difficulty\": \"Intermediate\",\n      \"instruction\": \"Lie on a bench and press the bar upward.\",\n      \"sets\": 3,\n      \"reps\": 10\n    },\n    {\n      \"type\": \"Strength\",\n      \"name\": \"Deadlift\",\n      \"muscle\": \"Back\",\n      \"equipment\": \"Barbell\",\n      \"difficulty\": \"Advanced\",\n      \"instruction\": \"Lift the bar from the ground to your thighs.\",\n      \"sets\": 4,\n      \"reps\": 8\n    }\n  ]\n}\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://68.183.213.92:8000/workout_program/",
+					"protocol": "http",
+					"host": [
+						"68",
+						"183",
+						"213",
+						"92"
+					],
+					"port": "8000",
+					"path": [
+						"workout_program",
+						""
+					]
+				}
+			},
+			"response": [
+				{
+					"message": "Workout program created successfully",
+					"workout_id": 31,
+					"workout_name": "Full Body Strength",
+					"created_by": "kaan",
+					"exercises_count": 2
+				}				
+			]
+		},
+		{
+			"name": "Create Program",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Token 2f79749644669003bffbb549ebaf6cce0d0532d9",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"workouts\": {\n    \"1\": 1,\n    \"3\": 3,\n    \"5\": 2\n  }\n}\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://68.183.213.92:8000/create-program/",
+					"protocol": "http",
+					"host": [
+						"68",
+						"183",
+						"213",
+						"92"
+					],
+					"port": "8000",
+					"path": [
+						"create-program",
+						""
+					]
+				}
+			},
+			"response": [
+				{
+					"status": "success",
+					"program_id": 10,
+					"user": {
+						"id": 1,
+						"username": "kaan",
+						"email": "kaan@gmail.com"
+					}, 
+					"days": [
+						{
+							"day": "Tuesday",
+							"workout": 
+							{
+								"id": 1,
+								"name": "Mcan's Arm Day"
+							}
+						},
+						{
+							"day": "Thursday",
+							"workout": 
+							{
+								"id": 3, 
+								"name": "Mcan's Leg Day"
+							}
+						}, 
+						{
+							"day": "Saturday", 
+							"workout": 
+							{
+								"id": 2,
+								"name": "Mcan's Chest"
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}
+`
+
 
 ### User Interface / User Experience
 
