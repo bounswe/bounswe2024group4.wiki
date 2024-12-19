@@ -78,12 +78,21 @@ reasons.
 
 Postman exports of 3 API calls related to core functionalities of the project.
 
+Create Food All:
+- the endpoint is called when a normal member tries to create a food object, super-members can use this functionality too
+- takes food name and ingredients and puts them into the database with the nutritional values which it retrieves from the external API
 
+Workout Program:
+- the endpoint is called when a member tries to create a workout program
+- takes workout name and exercises and puts them into the database
+
+Create Program:
+- the endpoint is called when a user tries to create a weekly workout program
+- takes days and workout ids and puts them in the database
+
+Note:
+Authentication tokens of these calls are created with the user `@kaan`. The token is expected to work properly but in case the token expires, you can login to an account (ex: `username:kaan password:Kaan1234`) and retrieve the token from the console output. (You may use `inspect` in Chrome)
 ```json
-
-# Create Food All
-# the endpoint is called used when a normal member tries to create a food object, super-members can use this functionality too
-# takes food name and ingredients and puts them into the database with the nutritional values which it retrieves from the external API
 {
 	"info": {
 		"_postman_id": "9c7d39b8-a398-4116-8b00-555908af958a",
