@@ -98,6 +98,7 @@ You can try these requests with the following steps:
 Notes:
 - Authentication tokens of these calls are created with the user `@kaan`. The token is expected to work properly but in case the token expires, you can login to an account (ex: `username:kaan password:Kaan1234`) and retrieve the token from the console output. (You may use `inspect` in Chrome) Then you can replace the one in `Authentication` field of the headers
 - Id fields (`food_id`, `workout_id`, `program_id` and `id`) can change in your request since they are auto-incremented fields. Also, the username's can change if you use a token generated with a different account
+- Also, if you would like to try different `id`s in `create_program` you are highly encouraged to use lower numbers since there are not too many workouts in the database and you can get errors
 
 ```json
 {
