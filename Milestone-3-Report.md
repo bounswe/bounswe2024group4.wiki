@@ -23,34 +23,34 @@ reasons.
 
 | **Requirement** | **Backend** | **Web** | **Mobile** |
 |------------------|-------------|---------|------------|
-| 1.1.1.1.1 Guests shall be able to sign-up to the platform with a unique e-mail address, unique username and a password which complies with the secure password definition in the glossary. | :red_circle: | :red_circle: | :red_circle: |
-| 1.1.2.1.1 Members shall be able to log-in to their account by providing their username and password. | :red_circle: | :red_circle: | :red_circle: |
-| 1.1.2.1.2 Members shall be able to change their username to another untaken username when they are logged in. | :red_circle: | :red_circle: | :red_circle: |
-| 1.1.2.1.3 Members shall be able to change their e-mail address when they are logged in. | :red_circle: | :red_circle: | :red_circle: |
-| 1.1.2.1.4 Members shall be able to change their password when they are logged in. | :red_circle: | :red_circle: | :red_circle: |
+| 1.1.1.1.1 Guests shall be able to sign-up to the platform with a unique e-mail address, unique username and a password which complies with the secure password definition in the glossary. | :red_circle: | :red_circle: | :large_blue_circle: |
+| 1.1.2.1.1 Members shall be able to log-in to their account by providing their username and password. | :red_circle: | :red_circle: | :large_blue_circle: |
+| 1.1.2.1.2 Members shall be able to change their username to another untaken username when they are logged in. | :red_circle: | :red_circle: | :large_blue_circle: |
+| 1.1.2.1.3 Members shall be able to change their e-mail address when they are logged in. | :red_circle: | :red_circle: | :large_blue_circle: |
+| 1.1.2.1.4 Members shall be able to change their password when they are logged in. | :red_circle: | :red_circle: | :large_blue_circle: |
 | 1.1.2.1.5 Members shall be able to log-out from the platform. | :red_circle: | :red_circle: | :red_circle: |
 | 1.1.2.1.6 Members should be able to irreversibly delete their account. | :red_circle: | :red_circle: | :red_circle: |
 | 1.1.2.1.7 Members should be able to reset their password by providing their username or e-mail address. | :red_circle: | :red_circle: | :red_circle: |
-| 1.1.2.2.1 Members shall be able to see and edit their account information (username, e-mail, password, profile picture, name, surname, biography). | :red_circle: | :red_circle: | :red_circle: |
+| 1.1.2.2.1 Members shall be able to see and edit their account information (username, e-mail, password, profile picture, name, surname, biography). | :red_circle: | :red_circle: | :large_blue_circle: |
 | 1.1.2.2.2 Members should be able to block and unblock other members. | :red_circle: | :red_circle: | :red_circle: |
-| 1.1.2.2.3 Members should be able to make their followers unfollow them. | :red_circle: | :red_circle: | :red_circle: |
-| 1.1.2.2.4 Members should be able to keep their body measurements in their profiles, invisible by other users. | :red_circle: | :red_circle: | :red_circle: |
+| 1.1.2.2.3 Members should be able to make their followers unfollow them. | :red_circle: | :red_circle: | :large_blue_circle: |
+| 1.1.2.2.4 Members should be able to keep their body measurements in their profiles, invisible by other users. | :red_circle: | :red_circle: | :large_blue_circle: |
 | 1.1.2.3.1 Members shall be able to create posts that may contain text, images, links, diet programs and workout programs. | :red_circle: | :red_circle: | :red_circle: |
 | 1.1.2.3.2 Members shall be able to delete their posts. | :red_circle: | :red_circle: | :red_circle: |
 | 1.1.2.3.3 Members shall be able to create diet and workout programs by combining options provided by the platform. | :red_circle: | :red_circle: | :red_circle: |
 | 1.1.2.3.4 Members shall be able to delete diet and workout programs that they have created. | :red_circle: | :red_circle: | :red_circle: |
-| 1.1.2.3.5 Members shall be able to view other members' posts. | :red_circle: | :red_circle: | :red_circle: |
-| 1.1.2.3.6 Members shall be able to comment on posts. | :red_circle: | :red_circle: | :red_circle: |
-| 1.1.2.3.7 Members shall be able to like and unlike posts. | :red_circle: | :red_circle: | :red_circle: |
+| 1.1.2.3.5 Members shall be able to view other members' posts. | :red_circle: | :red_circle: | :large_blue_circle: |
+| 1.1.2.3.6 Members shall be able to comment on posts. | :red_circle: | :red_circle: | :large_blue_circle: |
+| 1.1.2.3.7 Members shall be able to like and unlike posts. | :red_circle: | :red_circle: | :large_blue_circle: |
 | 1.1.2.3.8 Members shall be able to create direct messaging sessions with other members. | :red_circle: | :red_circle: | :red_circle: |
 | 1.1.2.3.9 Members shall be able to semantically search for posts, users, workout and diet programs. | :red_circle: | :red_circle: | :red_circle: |
 | 1.1.2.3.10 Members shall be able to rank other users for the leaderboard. | :red_circle: | :red_circle: | :red_circle: |
-| 1.1.2.3.11 Members shall be able to follow and unfollow other members. | :red_circle: | :red_circle: | :red_circle: |
-| 1.1.2.3.12 Members shall be able to bookmark and unbookmark content. | :red_circle: | :red_circle: | :red_circle: |
+| 1.1.2.3.11 Members shall be able to follow and unfollow other members. | :red_circle: | :red_circle: | :large_blue_circle: |
+| 1.1.2.3.12 Members shall be able to bookmark and unbookmark content. | :red_circle: | :red_circle: | :large_blue_circle: |
 | 1.1.2.3.13 Members should be able to track their gym progress from the platform. | :red_circle: | :red_circle: | :red_circle: |
 | 1.1.2.3.14 Members shall be able make advanced searches using filters provided by the platform. | :red_circle: | :red_circle: | :red_circle: |
 | 1.1.2.3.15 Members should be provided statistics such as BMI which will be generated using information they provide. | :red_circle: | :red_circle: | :red_circle: |
-| 1.1.2.3.16 Members should be able to track the change in their body measurements with graphs from the platform. | :red_circle: | :red_circle: | :red_circle: |
+| 1.1.2.3.16 Members should be able to track the change in their body measurements with graphs from the platform. | :red_circle: | :red_circle: | :large_blue_circle: |
 | 1.1.2.4.1 Super-members shall be subject to all the requirements which are related to members. | :red_circle: | :red_circle: | :red_circle: |
 | 1.1.2.4.2 Super-members shall be able to provide exercise options to the workout database of the platform. | :red_circle: | :red_circle: | :red_circle: |
 | 1.1.2.4.3 Super-members should be able to provide new food options to the food database of the platform. | :red_circle: | :red_circle: | :red_circle: |
