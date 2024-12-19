@@ -460,25 +460,18 @@ test_create_exercise_normal_user (exercise_program_app.tests.CreateExerciseSuper
 test_create_exercise_superuser (exercise_program_app.tests.CreateExerciseSuperUserTestCase.test_create_exercise_superuser) ... ok
 test_workout_program (exercise_program_app.tests.WorkoutProgramTestCase.test_workout_program) ... ok
 test_rate_workout_with_score (exercise_program_app.tests.WorkoutTests.test_rate_workout_with_score)
-Test rating workout with score ... ok
 test_edit_profile (profiles_app.tests.TestProfile.test_edit_profile) ... ok
 test_view_profile_not_found (profiles_app.tests.TestProfile.test_view_profile_not_found) ... ok
 test_view_profile_other_user (profiles_app.tests.TestProfile.test_view_profile_other_user) ... ok
 test_view_profile_yourself (profiles_app.tests.TestProfile.test_view_profile_yourself) ... ok
 test_search_meals_with_calorie_filter (search_app.tests.AdvancedSearchTests.test_search_meals_with_calorie_filter)
-Test searching meals with specific calorie range filters ... ok
 test_search_multiple_categories (search_app.tests.AdvancedSearchTests.test_search_multiple_categories)
 Search for multiple categories: users, posts, and meals only. ... ok
 test_search_multiple_filters (search_app.tests.AdvancedSearchTests.test_search_multiple_filters)
-Test searching with multiple filters ... ok
 test_search_multiple_muscles (search_app.tests.AdvancedSearchTests.test_search_multiple_muscles)
-Test searching workouts filtered by muscle ... ok
 test_search_super_member_users (search_app.tests.AdvancedSearchTests.test_search_super_member_users)
-Test search for super_member users only ... ok
 test_search_users_filter (search_app.tests.AdvancedSearchTests.test_search_users_filter)
-Test searching specifically for users with a given query ... ok
 test_search_workouts_with_muscle_filter (search_app.tests.AdvancedSearchTests.test_search_workouts_with_muscle_filter)
-Test searching workouts filtered by muscle ... ok
 test_follow (simple_features_app.tests.TestFollowUnfollow.test_follow) ... ok
 test_follow_already_following (simple_features_app.tests.TestFollowUnfollow.test_follow_already_following) ... ok
 test_follow_nonexistent_user (simple_features_app.tests.TestFollowUnfollow.test_follow_nonexistent_user) ... ok
