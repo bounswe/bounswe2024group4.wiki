@@ -67,8 +67,8 @@ reasons.
 | 1.2.3.2 Search shall provide users filters to narrow their search domain down. | :red_circle: | :red_circle: | :red_circle: |
 | 1.2.3.3 Search should return the possible similar results. | :red_circle: | :red_circle: | :red_circle: |
 | 1.2.4.1 Posts shall support having text, images, diet programs, workout programs and contain user-curated content. | :red_circle: | :red_circle: | :red_circle: |
-| 1.2.5.1 Each member shall have a profile page. | :red_circle: | :red_circle: | :red_circle: |
-| 1.2.5.2 Each member shall be able to view other members’ profile pages as well as his/her own including their profile information: that member's profile photo, biography, number of followers, rating, previous posts, workout and diet programs.  | :red_circle: | :red_circle: | :red_circle: |
+| 1.2.5.1 Each member shall have a profile page. | :red_circle: | :red_circle: | :large_blue_circle: |
+| 1.2.5.2 Each member shall be able to view other members’ profile pages as well as his/her own including their profile information: that member's profile photo, biography, number of followers, rating, previous posts, workout and diet programs.  | :red_circle: | :red_circle: | :large_blue_circle: |
 | 1.2.5.3 Profile pages of users shall be visible to all unblocked users. | :red_circle: | :red_circle: | :red_circle: |
 
 ### API Endpoints
