@@ -73,7 +73,8 @@ reasons.
 
 ### API Endpoints
 
-- The api documentation is accessible from the url http://68.183.213.92:8000/swagger
+- API documentation: http://68.183.213.92:8000/swagger
+- API base url: http://68.183.213.92:3000
 
 
 ### User Interface / User Experience
