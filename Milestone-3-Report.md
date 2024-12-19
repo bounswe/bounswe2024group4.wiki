@@ -433,6 +433,8 @@ In the management part of the project, I attended all the meetings and labs and 
 - [#584](https://github.com/bounswe/bounswe2024group4/pull/584) [#606](https://github.com/bounswe/bounswe2024group4/pull/606) [#622](https://github.com/bounswe/bounswe2024group4/pull/622) [#626](https://github.com/bounswe/bounswe2024group4/pull/626) small updates
 
 #### Unit Tests:
+I implemented the following unit tests for backend
+```
 test_create_food_all_api (diet_program_app.tests.TestCreateMealFood.test_create_food_all_api) ... ok
 test_create_food_all_api_mulitple_ingrdients (diet_program_app.tests.TestCreateMealFood.test_create_food_all_api_mulitple_ingrdients) ... ok
 test_create_food_all_fail (diet_program_app.tests.TestCreateMealFood.test_create_food_all_fail) ... ok
@@ -488,7 +490,7 @@ test_unfollow_yourself (simple_features_app.tests.TestFollowUnfollow.test_unfoll
 test_get_leaderboard (simple_features_app.tests.TestLeaderboard.test_get_leaderboard) ... ok
 test_get_meal_leaderboard (simple_features_app.tests.TestLeaderboard.test_get_meal_leaderboard) ... ok
 test_get_workout_leaderboard (simple_features_app.tests.TestLeaderboard.test_get_workout_leaderboard) ... ok
-
+```
 #### Additional Information:
 
 </details>
