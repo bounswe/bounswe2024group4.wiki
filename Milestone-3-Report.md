@@ -102,7 +102,7 @@ This report summarizes the successful completion of the project, highlights the 
 | Nurullah Uçan |  |
 | Murat Can Kocakulak |  |
 | Ceyhun Sonyürek |  |
-| Talha Ordukaya |  |
+| Talha Ordukaya | - Solved authentication problems by fixing bugs in the login and signup flows. <br> - Implemented search functionality in the backend, covering users, posts, meals, and workouts. <br> - Added delete endpoints for posts and comments, enabling users to manage their content. <br> - Implemented edit functionality for meal-related endpoints. <br> - Added unit tests for various endpoints, ensuring code quality and reliability. <br> -  Updated Swagger documentation for feed, auth, search, post, and workout endpoints. |
 
 ### Status of Requirements
 - :red_circle: Not started
