@@ -975,7 +975,7 @@ When a team member from frontend team left the project, I took on additional res
 </details>
 
 <details>
-<summary>Member: Bilge Kaan Güneyli (Backend Team)</summary>
+<summary>Member: Bilge Kaan Güneyli (Backend)</summary>
 
 #### Responsibilities: 
 In this milestone, I had three main responsibilities which are backend for the meal component,  advanced search, exercise creation and deployment. Among these creating the whole meal component was the biggest one. In case of search, I updated the existing search endpoint in order to add filters of advanced search feature. I was also responsible for the theoretical design of this part. In the third part, I created the super member logic and the exercise creation privilege of it.  After the implementation, I created the unit tests and documentation of the endpoints. I was also responsible for deploying the project when the we needed to test the implemented features in the deployed environment.
