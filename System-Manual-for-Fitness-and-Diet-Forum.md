@@ -6,7 +6,7 @@ We are using a 4 GB RAM 2 vCPU 80 GB disk space AMD machine on DigitalOcean, whi
 
 Follow [this guide](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04) to install Docker on a DigitalOcean machine. 
 
-## Installing the app
+## Installing the app (backend and frontend)
 
 Whole application can be run either with Docker compose or by running each component on its own. 
 
@@ -53,6 +53,18 @@ REACT_APP_API_URL=127.0.0.1
 3) Follow through the frontend's [`README`](https://github.com/bounswe/bounswe2024group4/blob/main/frontend/fitness-diet-forum/README.md) to run frontend.
 
 Frontend will be up at `http://127.0.0.1:3000`.
+
+### Mobile
+
+1) Set the .env file under `mobile` directory to 
+```
+EXPO_PUBLIC_API_URL=DEPLOY_URL
+```
+2) Run `npm install`.
+3) Create an Android device in Android Studio. 
+4) Run `npx expo start` and press `a` to run Android emulation on Android Studio.
+
+
 
 
 
