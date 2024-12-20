@@ -95,7 +95,7 @@ This report summarizes the successful completion of the project, highlights the 
 ### Summary of Work Performed by Each Team member
 | **Member** | **Work Done** |
 |------------------|-------------|
-| Zeynep Buse Aydın |  |
+| Zeynep Buse Aydın | - Implemented meal component, meal creation, meal deletion, and meal rating in frontend. <br> - Implemented post component, post creation, post deletion, post like functionality, and feed in frontend. <br> - Implemented exercise program deletion in frontend. <br> - Implemented 'edit profile' functionality and weight-date graph in profile page in frontend. <br> - Implemented activity streams on a separate page in frontend. <br> - Implemented super-user features in frontend (super_member UI, food and exercise creation). <br> - Implemented advanced filters for meal search in frontend. <br> - Changed authentication system in frontend. <br> - Wrote frontend unit tests. <br> - Solved bugs. |
 | Bilge Kaan Güneyli |  |
 | Ahmet Batuhan Canlı |  |
 | Berat Yılmaz |  |
