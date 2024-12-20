@@ -1331,6 +1331,71 @@ Test successful user registration ... ok
 
 </details>
 
+<details>
+
+<summary> Member: Berat Yılmaz (Mobile) </summary>
+
+Responsibilities: 
+For this milestone I worked on adding post features to the mobile app, namely commenting, bookmarking and liking. Also reworked the workout component to improve its UI, fixed a bug related to storing workout programs, and added bookmarking and rating workout programs. Additionally, I added unit tests for the feed page. I also generated the APK file for the app for this milestone.
+
+#### Main contributions:
+##### Code-Related Significant Issues:
+- [#531](https://github.com/bounswe/bounswe2024group4/issues/531) Implement post actions in mobile
+- [#572](https://github.com/bounswe/bounswe2024group4/issues/572) Adding workouts while creating posts do not work properly
+- [#591](https://github.com/bounswe/bounswe2024group4/issues/591) Add bookmarks page to mobile
+- [#596](https://github.com/bounswe/bounswe2024group4/issues/596) Add rating functionality to workout program component
+- [#602](https://github.com/bounswe/bounswe2024group4/issues/602) Add bookmarking to workout component 
+
+##### Management-Related Significant Issues:
+- [#643](https://github.com/bounswe/bounswe2024group4/issues/643) Writing system manual for the final milestone report
+
+#### Pull Requests:
+
+- [#590](https://github.com/bounswe/bounswe2024group4/pull/590) 
+Add post actions to mobile
+- [#599](https://github.com/bounswe/bounswe2024group4/pull/590) 
+Fix workout save bug
+- [#603](https://github.com/bounswe/bounswe2024group4/pull/603) 
+Add bookmarking and rating workout programs
+- [#621](https://github.com/bounswe/bounswe2024group4/pull/621) 
+Add bookmarking and rating workout programs
+
+#### Reviewed Pull Requests
+
+- [#533](https://github.com/bounswe/bounswe2024group4/pull/533) 
+Add and Remove Program Functionality in WeeklyProgram
+- [#570](https://github.com/bounswe/bounswe2024group4/pull/570) 
+Enhance Profile Screens with Backend Integration and Improved UI
+- [#593](https://github.com/bounswe/bounswe2024group4/pull/593) 
+Enhance WeeklyProgram Component with Unit Tests and Validation
+- [#617](https://github.com/bounswe/bounswe2024group4/pull/617) 
+Implement FeedScreen Component for Rendering User Posts
+- [#618](https://github.com/bounswe/bounswe2024group4/pull/618) 
+Connecting some meal features to backend
+
+#### Unit Tests:
+For `index-test.tsx` which tests the feed page of the mobile app. I wrote the following unit tests.
+
+```
+renders loading state initially
+renders feed header
+loads and displays posts
+handles authentication error
+handles API error
+stops polling when component unmounts
+```
+
+For `home-test.tsx` which tests the page that redirects to login and signup of the mobile app I wrote the following unit tests.
+
+``` 
+renders correctly 
+navigates to login screen on Log In button press
+ navigates to signup screen on Sign Up button press
+```
+
+
+</details>
+
 ## Manuals
 ### User Manual: 
 [User Manual for Fitness and Diet Forum](https://github.com/bounswe/bounswe2024group4/wiki/User-Manual-for-Fitness-and-Diet-Forum)
