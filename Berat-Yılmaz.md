@@ -247,6 +247,7 @@ Hey, I'm Berat! I'm a senior computer engineering student. In the times I'm not 
 
 | Description | Type | Duration | Additional Info |
 |-------------|------|-------|-----------------|
+| Attend weekly lab | Communication | 2 hours | - |
 
 </details>
 
@@ -255,6 +256,92 @@ Hey, I'm Berat! I'm a senior computer engineering student. In the times I'm not 
 
 | Description | Type | Duration | Additional Info |
 |-------------|------|-------|-----------------|
+
+</details>
+
+<details>
+  <summary>Week 7</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+
+</details>
+
+<details>
+  <summary>Week 8</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Attend weekly lab | Communication | 2 hours | - |
+| Implement exercise UI.| Implementation | 4 hours | - |
+
+</details>
+
+<details>
+  <summary>Week 9</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Attend weekly lab | Communication | 2 hours | - |
+
+
+</details>
+
+<details>
+  <summary>Week 10</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+
+</details>
+
+<details>
+  <summary>Week 11</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+
+
+</details>
+
+<details>
+  <summary>Week 12</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Attend weekly lab | Communication | 2 hours | - |
+| Implement sign up and login navigation. | Implementation | 4 hours | - |
+| Connect backend to exercises. | Implementation | 4 hours | - |
+| Add unit tests to mobile home page. | Implementation | 1 hours | - |
+
+
+
+</details>
+
+<details>
+  <summary>Week 13</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Attend weekly lab | Communication | 2 hours | - |
+
+
+
+</details>
+
+<details>
+  <summary>Week 14</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Attend weekly lab | Communication | 2 hours | - |
+| Add post actions. | Implementation | 6 hours | - |
+| Fix workout save bug. | Implementation | 3 hours | - |
+| Add bookmarking and rating workout programs | Implementation | 5 hours | - |
+| Writing system manual for the final milestone report | Deliverable | 1 hours | - |
+
+
+
 
 </details>
 
