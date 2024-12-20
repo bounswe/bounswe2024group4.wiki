@@ -511,7 +511,7 @@ The milestone report has been prepared, covering progress based on teamwork, sta
 - [#616](https://github.com/bounswe/bounswe2024group4/issues/616) Implement Feed Screen to Display Posts
 
 #### Non-code-related significant issues:
-- [#](https://github.com/bounswe/bounswe2024group4/issues/)
+- [#632](https://github.com/bounswe/bounswe2024group4/issues/632) Prepare "Progress Based on Teamwork" Section for Milestone Report
 
 #### Pull requests:
 -  [#527](https://github.com/bounswe/bounswe2024group4/pull/527) Integrate profile workout section with backend
