@@ -486,6 +486,55 @@ test_get_workout_leaderboard (simple_features_app.tests.TestLeaderboard.test_get
 #### Additional Information:
 
 </details>
+<details>
+<summary>Member: Nurullah Uçan</summary>
+
+#### Responsibilities:
+The primary responsibilities include ensuring the integration of the application with the backend and implementing this integration in assigned sections such as Weekly Program and Profile. Additionally, assisting with incomplete parts and improving them to contribute to the overall functionality of the project is a key duty. Writing and maintaining unit tests to validate the reliability and accuracy of implemented features is another important aspect of the role. Providing additional support where needed during the development process, making enhancements to improve the overall functionality of the application, and contributing to team efforts are also significant responsibilities.Furthermore, Preparing the milestone report involves completing the assigned section and documenting progress.
+
+#### Main contributions:
+I integrated backend functionalities into key application components such as Weekly Program and Profile. For the Weekly Program component, I added features like adding and removing workout programs as well as viewing summaries of the last 5 weeks. Additionally, I contributed to the development of the Discover Page to display dynamic activity streams and implemented the Feed Screen (within profiles) to enable users to share and view posts.
+
+I developed a dedicated Bookmark Screen to help users efficiently manage and view their saved content. For the Edit Profile Page, I completed backend integration, allowing users to update their profiles effortlessly. Furthermore, I wrote unit tests for components such as Weekly Program and Edit Profile Screen, ensuring functionality and maintaining code reliability.
+
+I also supported other areas of the application, contributing to the overall development process. Throughout the project, I worked on various sections and collaborated with my teammates to address and resolve issues effectively.
+The milestone report has been prepared, covering progress based on teamwork, status of requirements, user interface and experience, and standards compliance.
+
+#### Code-related significant issues:
+- [#526](https://github.com/bounswe/bounswe2024group4/issues/526) Backend integration for profile workout section
+- [#532](https://github.com/bounswe/bounswe2024group4/issues/532) Implement Add and Remove Program Functionality in Weekly Program 
+- [#562](https://github.com/bounswe/bounswe2024group4/issues/562) Enhance Weekly Program and Daily Exercise Management with Last 5 Weekly View
+- [#567](https://github.com/bounswe/bounswe2024group4/issues/567) Backend Integration for Edit Profile Page (Mobile)
+- [#582](https://github.com/bounswe/bounswe2024group4/issues/582) Add unit test for WeeklyProgram on mobile
+- [#594](https://github.com/bounswe/bounswe2024group4/issues/594) Implement Discover Page for Activity Streams in Mobile
+- [#612](https://github.com/bounswe/bounswe2024group4/issues/612) Display Bookmarked Posts in a Separate Screen
+- [#616](https://github.com/bounswe/bounswe2024group4/issues/616) Implement Feed Screen to Display Posts
+
+#### Non-code-related significant issues:
+- [#](https://github.com/bounswe/bounswe2024group4/issues/)
+
+#### Pull requests:
+-  [#527](https://github.com/bounswe/bounswe2024group4/pull/527) Integrate profile workout section with backend
+- [#533](https://github.com/bounswe/bounswe2024group4/pull/533) Add and Remove Program Functionality in WeeklyProgram
+- [#570](https://github.com/bounswe/bounswe2024group4/pull/570) Enhance Profile Screens with Backend Integration and Improved UI 
+- [#593](https://github.com/bounswe/bounswe2024group4/pull/593) Enhance WeeklyProgram Component with Unit Tests and Validation
+- [#605](https://github.com/bounswe/bounswe2024group4/pull/605) Improved Discover screen with activity fetching and bug fixes
+- [#613](https://github.com/bounswe/bounswe2024group4/pull/613) Added BookmarkScreen to display bookmarked posts
+- [#617](https://github.com/bounswe/bounswe2024group4/pull/617) Implement FeedScreen Component for Rendering User Posts
+
+#### Unit Tests
+* [EditProfileScreen-test.tsx](https://github.com/bounswe/bounswe2024group4/blob/main/mobile/__tests__/EditProfileScreen-test.tsx)
+Ensures the "Edit Profile" screen renders correctly with all input fields and buttons. Validates email format, password matching, and input values for weight and height, showing appropriate error messages for invalid data. 
+<img width="589" alt="Ekran Resmi 2024-12-20 10 21 20" src="https://github.com/user-attachments/assets/4f6cc9fe-78fd-40ff-8985-c28cc1c878b9" />
+
+* [weekly-test.tsx](https://github.com/bounswe/bounswe2024group4/blob/main/mobile/__tests__/weekly-test.tsx)
+Tests the functionality of rendering weekly programs, including loading spinner and days of the week. Verifies adding, removing, and saving programs to specific days, as well as modal interactions like program selection and closing.
+<img width="458" alt="Ekran Resmi 2024-12-20 10 22 23" src="https://github.com/user-attachments/assets/01c8d602-729e-4c44-9411-b5454c890032" />
+
+
+#### Additional information:
+
+</details>
 
 ## Manuals
 ### User Manual: 
