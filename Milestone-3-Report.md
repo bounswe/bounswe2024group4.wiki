@@ -1058,6 +1058,8 @@ test_get_workout_leaderboard (simple_features_app.tests.TestLeaderboard.test_get
 ```
 #### Additional Information:
 
+In case of communication, I was very active in this milestone as I took responsibility in all the meetings and labs, also since I was responsible for the requirements and some of the most important features like meal and semantic search, I had comprehensive knowledge about the desired state of the project. 
+
 </details>
 
 
