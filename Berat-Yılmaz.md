@@ -242,3 +242,19 @@ Hey, I'm Berat! I'm a senior computer engineering student. In the times I'm not 
 
 </details>
 
+<details>
+  <summary>Week 5</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+
+</details>
+
+<details>
+  <summary>Week 6</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+
+</details>
+
