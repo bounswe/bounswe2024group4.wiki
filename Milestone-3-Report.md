@@ -1158,7 +1158,7 @@ My contributions included implementing critical features such as Activity Stream
 </details>
 
 <details>
-<summary>Member: Nurullah Uçan</summary>
+<summary>Member: Nurullah Uçan (Mobile)</summary>
 
 #### Responsibilities:
 The primary responsibilities include ensuring the integration of the application with the backend and implementing this integration in assigned sections such as Weekly Program and Profile. Additionally, assisting with incomplete parts and improving them to contribute to the overall functionality of the project is a key duty. Writing and maintaining unit tests to validate the reliability and accuracy of implemented features is another important aspect of the role. Providing additional support where needed during the development process, making enhancements to improve the overall functionality of the application, and contributing to team efforts are also significant responsibilities.Furthermore, Preparing the milestone report involves completing the assigned section and documenting progress.
