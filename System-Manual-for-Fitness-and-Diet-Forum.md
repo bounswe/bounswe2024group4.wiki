@@ -14,4 +14,39 @@ Whole application can be run either with Docker compose or by running each compo
 
 1) Install `docker compose` by following [this guide](https://docs.docker.com/compose/install/linux/#install-using-the-repository).
 
-2) 
+2) Set the `.env` file under root directory to 
+
+```
+DB_NAME=fitness_app
+DB_USER=root
+DB_PASSWORD=****
+DB_HOST=localhost
+DB_PORT=3306
+EXERCISES_API_KEY=
+EDAMAM_APP_ID=
+EDAMAM_APP_KEY=
+FIREBASE_TYPE="service_account"
+FIREBASE_PROJECT_ID=
+FIREBASE_PRIVATE_KEY_ID=
+FIREBASE_PRIVATE_KEY=
+FIREBASE_CLIENT_EMAIL=
+FIREBASE_CLIENT_ID=
+FIREBASE_AUTH_URI=
+FIREBASE_TOKEN_URI=
+FIREBASE_AUTH_PROVIDER_X509_CERT_URL="https://www.googleapis.com/oauth2/v1/certs"
+FIREBASE_CLIENT_X509_CERT_URL=
+FIREBASE_UNIVERSE_DOMAIN="googleapis.com"
+```
+
+Set the .env file under `frontend` to:
+
+```
+REACT_APP_API_URL=127.0.0.1
+```
+
+3) Run `docker compose up`. 
+
+### Separate components approach
+
+1) Set the .env files in the same manner as step 2 of `Docker compose approach`.
+
