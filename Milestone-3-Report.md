@@ -44,7 +44,10 @@ This report provides a comprehensive overview of the current status of the **Fit
 
 #### **Bug Fixes**
 - Resolved authentication issues between frontend and backend systems.  
-- Fixed UI bugs in the weekly program and activity streams.  
+- Fixed UI bugs in the weekly program and activity streams.
+
+#### Note
+There was a bug we encountered in the deployed application, but can not recreate in local where the transition from normal member to super member doesn't work. Hence, if you would like to test the super member specific features, you can login to one of our already-existing super member accounts with username "kaan" and password "Kaan1234".
 
 ### Development Process Changes
 
