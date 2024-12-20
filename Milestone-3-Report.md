@@ -1012,6 +1012,133 @@ Tests the functionality of rendering weekly programs, including loading spinner 
 
 </details>
 
+<details>
+<summary>Member: Talha Ordukaya (Backend)</summary>
+
+#### Responsibilities: 
+In this milestone, I had three main responsibilities: resolving authentication issues, implementing backend search functionality, and adding delete and edit operations for posts and meals. Among these, fixing authentication problems was a critical task as it involved addressing issues where all endpoints required a token, even when it was unnecessary. I ensured proper configuration so that token validation was enforced only where needed, enhancing both security and usability. For search, I implemented new endpoints that allowed users to search for posts, meals, workouts, and other users effectively. Additionally, I developed delete endpoints for posts and comments, enabling users to manage their content, and added edit functionality for meal-related endpoints, providing flexibility for updates. Beyond these, I focused on improving code quality by writing comprehensive unit tests for various endpoints and updating the Swagger documentation to ensure clarity for team members and future development. These tasks collectively strengthened the backend functionality and ensured smooth integration with frontend and mobile components.
+
+#### Main contributions:
+
+In the code-related part of the project, I resolved critical authentication issues that affected all endpoints requiring a token, ensuring token validation was applied only where necessary. This involved debugging and updating the backend logic to improve both security and usability across the platform. My second major task was implementing the search functionality, where I created endpoints to allow users to search for posts, meals, workouts, and other users. This included designing the search logic and ensuring efficient query handling to return accurate results. Additionally, I added delete and edit functionalities for posts and meal-related endpoints. I also wrote extensive unit tests for all my endpoints, including those related to feed, authentication, search, posts, and workouts, to ensure code quality and reliability. Furthermore, I updated the Swagger documentation for these endpoints, making them easier to understand and integrate.
+
+In the management part of the project, I actively participated in team meetings and contributed to discussions on task allocation and resolving technical blockers. I collaborated with frontend and mobile teams to ensure smooth integration of backend APIs and addressed any issues that arose during development. Additionally, I supported the milestone reporting process by documenting the functionalities I implemented and providing technical insights for the group report.
+
+##### Code-Related Significant Issues:
+
+- [#520](https://github.com/bounswe/bounswe2024group4/issues/520) Solved authentication problems by fixing bugs in the login and signup flows.
+- [#563](https://github.com/bounswe/bounswe2024group4/issues/563) Implemented search functionality in the backend, covering users, posts, meals, and workouts.
+- [#565](https://github.com/bounswe/bounswe2024group4/issues/565) Added delete endpoints for posts and comments, enabling users to manage their content.
+- [#568](https://github.com/bounswe/bounswe2024group4/issues/568)  Implemented edit functionality for meal-related endpoints.
+- [#575](https://github.com/bounswe/bounswe2024group4/issues/575) Added unit tests for various endpoints, ensuring code quality and reliability.
+- [#577](https://github.com/bounswe/bounswe2024group4/issues/577) Updated Swagger documentation for feed, auth, search, post, and workout endpoints.
+
+##### Non-Code-Related Significant Issues:
+- [#632](https://github.com/bounswe/bounswe2024group4/issues/632) Prepared standards part in "Progress Based on Teamwork" Section for Milestone Report
+- [#638](https://github.com/bounswe/bounswe2024group4/issues/638) Contributed to the milestone report by documenting individual contributions.
+
+#### Pull Requests:
+- [#529](https://github.com/bounswe/bounswe2024group4/pull/529) Fixed authentication issues and enhanced session handling.
+- [#564](https://github.com/bounswe/bounswe2024group4/pull/564) Added an endpoint to search users, posts, meals, and workouts.
+- [#569](https://github.com/bounswe/bounswe2024group4/pull/569) Added meal-related endpoints for delete and edit operations.
+- [#573](https://github.com/bounswe/bounswe2024group4/pull/573) Added delete post and comment endpoints.
+- [#576](https://github.com/bounswe/bounswe2024group4/pull/576) Wrote unit tests for feed, auth, search, post, and workout endpoints.
+- [#578](https://github.com/bounswe/bounswe2024group4/pull/578) Added Swagger documentation for all related endpoints.
+
+#### Unit Tests:
+I implemented the following unit tests for backend
+```
+
+test_rate_workout_success (exercise_program_app.tests.WorkoutTests.test_rate_workout_success)
+Test successful workout rating ... ok
+test_rate_workout_with_score (exercise_program_app.tests.WorkoutTests.test_rate_workout_with_score)
+Test rating workout with score ... ok
+test_toggle_bookmark_nonexistent_workout (exercise_program_app.tests.WorkoutTests.test_toggle_bookmark_nonexistent_workout)
+Test bookmarking nonexistent workout ... ok
+test_toggle_bookmark_workout_success (exercise_program_app.tests.WorkoutTests.test_toggle_bookmark_workout_success)
+Test bookmarking and unbookmarking workout ... ok
+test_unauthorized_requests (exercise_program_app.tests.WorkoutTests.test_unauthorized_requests)
+Test endpoints without authentication ... ok
+test_bookmarked_posts (posts_app.tests.PostsTests.test_bookmarked_posts)
+Test getting bookmarked posts ... ok
+test_comment_missing_content (posts_app.tests.PostsTests.test_comment_missing_content)
+Test comment creation without content ... ok
+test_comment_success (posts_app.tests.PostsTests.test_comment_success)
+Test successful comment creation ... ok
+test_create_post_missing_content (posts_app.tests.PostsTests.test_create_post_missing_content)
+Test post creation without content ... ok
+test_create_post_success (posts_app.tests.PostsTests.test_create_post_success)
+Test successful post creation ... ok
+test_create_post_with_invalid_workout (posts_app.tests.PostsTests.test_create_post_with_invalid_workout)
+Test creating post with nonexistent workout ... ok
+test_create_post_with_meal (posts_app.tests.PostsTests.test_create_post_with_meal)
+Test creating post with meal reference ... ok
+test_create_post_with_workout (posts_app.tests.PostsTests.test_create_post_with_workout)
+Test creating post with workout reference ... ok
+test_liked_posts (posts_app.tests.PostsTests.test_liked_posts)
+Test getting liked posts ... ok
+test_toggle_bookmark_success (posts_app.tests.PostsTests.test_toggle_bookmark_success)
+Test successful bookmark toggle ... ok
+test_toggle_like_nonexistent_post (posts_app.tests.PostsTests.test_toggle_like_nonexistent_post)
+Test liking nonexistent post ... ok
+test_toggle_like_success (posts_app.tests.PostsTests.test_toggle_like_success)
+Test successful like toggle ... ok
+test_unauthorized_requests (posts_app.tests.PostsTests.test_unauthorized_requests)
+Test endpoints without authentication ... ok
+test_search_all (search_app.tests.SearchTests.test_search_all)
+Test search across all content types ... ok
+test_search_case_insensitive (search_app.tests.SearchTests.test_search_case_insensitive)
+Test case-insensitive search ... ok
+test_search_invalid_type (search_app.tests.SearchTests.test_search_invalid_type)
+Test search with invalid category parameter ... ok
+test_search_meals (search_app.tests.SearchTests.test_search_meals)
+Test search meals only ... ok
+test_search_missing_query (search_app.tests.SearchTests.test_search_missing_query)
+Test search without query parameter ... ok
+test_search_no_results (search_app.tests.SearchTests.test_search_no_results)
+Test search with no matching results ... ok
+test_search_posts (search_app.tests.SearchTests.test_search_posts)
+Test search posts only ... ok
+test_search_unauthorized (search_app.tests.SearchTests.test_search_unauthorized)
+Test search without authentication ... ok
+test_search_users (search_app.tests.SearchTests.test_search_users)
+Test search users only ... ok
+test_search_workouts (search_app.tests.SearchTests.test_search_workouts)
+Test search workouts only ... ok
+test_feed_invalid_method (social_feed_app.tests.FeedViewTestCase.test_feed_invalid_method) ... ok
+test_feed_success (social_feed_app.tests.FeedViewTestCase.test_feed_success) ... ok
+test_feed_unauthorized (social_feed_app.tests.FeedViewTestCase.test_feed_unauthorized) ... ok
+test_following_feed_invalid_method (social_feed_app.tests.FollowingFeedViewTestCase.test_following_feed_invalid_method) ... ok
+test_following_feed_success (social_feed_app.tests.FollowingFeedViewTestCase.test_following_feed_success) ... ok
+test_following_feed_unauthorized (social_feed_app.tests.FollowingFeedViewTestCase.test_following_feed_unauthorized) ... ok
+test_csrf_token (user_auth_app.tests.AuthenticationTests.test_csrf_token)
+Test CSRF token endpoint ... ok
+test_csrf_token_wrong_method (user_auth_app.tests.AuthenticationTests.test_csrf_token_wrong_method)
+Test CSRF token endpoint with wrong HTTP method ... ok
+test_login_nonexistent_user (user_auth_app.tests.AuthenticationTests.test_login_nonexistent_user)
+Test login with non-existent user ... ok
+test_login_success (user_auth_app.tests.AuthenticationTests.test_login_success)
+Test successful login ... ok
+test_login_wrong_password (user_auth_app.tests.AuthenticationTests.test_login_wrong_password)
+Test login with wrong password ... ok
+test_logout_success (user_auth_app.tests.AuthenticationTests.test_logout_success)
+Test successful logout ... ok
+test_logout_unauthorized (user_auth_app.tests.AuthenticationTests.test_logout_unauthorized)
+Test logout without authentication ... ok
+test_signup_duplicate_email (user_auth_app.tests.AuthenticationTests.test_signup_duplicate_email)
+Test signup with existing email ... ok
+test_signup_duplicate_username (user_auth_app.tests.AuthenticationTests.test_signup_duplicate_username)
+Test signup with existing username ... ok
+test_signup_missing_fields (user_auth_app.tests.AuthenticationTests.test_signup_missing_fields)
+Test signup with missing required fields ... ok
+test_signup_success (user_auth_app.tests.AuthenticationTests.test_signup_success)
+Test successful user registration ... ok
+
+```
+#### Additional Information:
+
+</details>
+
 ## Manuals
 ### User Manual: 
 [User Manual for Fitness and Diet Forum](https://github.com/bounswe/bounswe2024group4/wiki/User-Manual-for-Fitness-and-Diet-Forum)
