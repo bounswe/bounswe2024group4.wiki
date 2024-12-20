@@ -1369,6 +1369,44 @@ Attended all labs, worked hard, implemented lots of codes and contributed to our
 
 </details>
 
+<details>
+<summary>Member: Ahmet Batuhan Canlı (Frontend)</summary>
+
+#### Responsibilities:
+As a member of the frontend team, my responsibilities include completing the workout logging feature and implementing a history to track past activities. I am also tasked with developing a bookmark feature for workouts, posts, and meals, enabling users to save content for quick access. Additionally, I am responsible for implementing comments on posts to enhance user engagement and creating an advanced search feature to improve content discoverability. Lastly, I am in charge of preparing the User Manual for the Milestone 3 report, which will serve as a comprehensive guide for users to navigate and utilize the platform effectively.
+
+#### Main contributions:
+As a member of the frontend team, I successfully implemented the commenting feature and the bookmark functionality for posts and workouts. Additionally, I completed writing the User Manual for the Milestone 3 report. Regarding the advanced search and workout history features, I made significant progress and, with Buse’s assistance, we were able to implement these functionalities effectively.
+
+##### Code-related significant issues:
+- [#515](https://github.com/bounswe/bounswe2024group4/issues/515) Workout logging and history 
+- [#516](https://github.com/bounswe/bounswe2024group4/issues/516) Exercise program bookmarking and its page
+- [#542](https://github.com/bounswe/bounswe2024group4/issues/542) Advanced Search
+- [#543](https://github.com/bounswe/bounswe2024group4/issues/543) Comment
+- [#544](https://github.com/bounswe/bounswe2024group4/issues/544) Post Bookmark 
+
+
+
+##### Non-code-related significant issues:
+- [#629](https://github.com/bounswe/bounswe2024group4/issues/629) Create User manual
+
+#### Pull requests:
+- [#610](https://github.com/bounswe/bounswe2024group4/pull/610) weekly program connection with backend, exercise logging and history
+- [#604](https://github.com/bounswe/bounswe2024group4/pull/604) Advanced Search
+- [#574](https://github.com/bounswe/bounswe2024group4/pull/574) Comment
+- [#551](https://github.com/bounswe/bounswe2024group4/pull/551) Post Bookmark
+- [#525](https://github.com/bounswe/bounswe2024group4/pull/525) Exercise Bookmark
+- [#625](https://github.com/bounswe/bounswe2024group4/pull/625) Meal Bookmark
+
+
+#### Unit Tests
+- [#644](https://github.com/bounswe/bounswe2024group4/pull/644) Search Test
+
+#### Additional information:
+I actively participated in the planning phase of the project, playing a significant role in shaping its direction. Additionally, I took an active part in preparing the script for the presentation, ensuring it effectively conveyed our work and objectives.
+
+</details>
+
 ## Manuals
 ### User Manual: 
 [User Manual for Fitness and Diet Forum](https://github.com/bounswe/bounswe2024group4/wiki/User-Manual-for-Fitness-and-Diet-Forum)
