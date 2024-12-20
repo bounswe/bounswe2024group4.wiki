@@ -1371,7 +1371,7 @@ Attended all labs, worked hard, implemented lots of codes and contributed to our
 
 <details>
 <summary> Member: Berat Yılmaz (Mobile) </summary>
-Responsibilities: 
+#### Responsibilities: 
 For this milestone I worked on adding post features to the mobile app, namely commenting, bookmarking and liking. Also reworked the workout component to improve its UI, fixed a bug related to storing workout programs, and added bookmarking and rating workout programs. Additionally, I added unit tests for the feed page. I also generated the APK file for the app for this milestone.
 #### Main contributions:
 ##### Code-Related Significant Issues:
@@ -1383,25 +1383,16 @@ For this milestone I worked on adding post features to the mobile app, namely co
 ##### Management-Related Significant Issues:
 - [#643](https://github.com/bounswe/bounswe2024group4/issues/643) Writing system manual for the final milestone report
 #### Pull Requests:
-- [#590](https://github.com/bounswe/bounswe2024group4/pull/590) 
-Add post actions to mobile
-- [#599](https://github.com/bounswe/bounswe2024group4/pull/590) 
-Fix workout save bug
-- [#603](https://github.com/bounswe/bounswe2024group4/pull/603) 
-Add bookmarking and rating workout programs
-- [#621](https://github.com/bounswe/bounswe2024group4/pull/621) 
-Add bookmarking and rating workout programs
+- [#590](https://github.com/bounswe/bounswe2024group4/pull/590)  Add post actions to mobile
+- [#599](https://github.com/bounswe/bounswe2024group4/pull/590)  Fix workout save bug
+- [#603](https://github.com/bounswe/bounswe2024group4/pull/603)  Add bookmarking and rating workout programs
+- [#621](https://github.com/bounswe/bounswe2024group4/pull/621)  Add bookmarking and rating workout programs
 #### Reviewed Pull Requests
-- [#533](https://github.com/bounswe/bounswe2024group4/pull/533) 
-Add and Remove Program Functionality in WeeklyProgram
-- [#570](https://github.com/bounswe/bounswe2024group4/pull/570) 
-Enhance Profile Screens with Backend Integration and Improved UI
-- [#593](https://github.com/bounswe/bounswe2024group4/pull/593) 
-Enhance WeeklyProgram Component with Unit Tests and Validation
-- [#617](https://github.com/bounswe/bounswe2024group4/pull/617) 
-Implement FeedScreen Component for Rendering User Posts
-- [#618](https://github.com/bounswe/bounswe2024group4/pull/618) 
-Connecting some meal features to backend
+- [#533](https://github.com/bounswe/bounswe2024group4/pull/533)  Add and Remove Program Functionality in WeeklyProgram
+- [#570](https://github.com/bounswe/bounswe2024group4/pull/570)  Enhance Profile Screens with Backend Integration and Improved UI
+- [#593](https://github.com/bounswe/bounswe2024group4/pull/593)  Enhance WeeklyProgram Component with Unit Tests and Validation
+- [#617](https://github.com/bounswe/bounswe2024group4/pull/617)  Implement FeedScreen Component for Rendering User Posts
+- [#618](https://github.com/bounswe/bounswe2024group4/pull/618)  Connecting some meal features to backend
 #### Unit Tests:
 For `index-test.tsx` which tests the feed page of the mobile app. I wrote the following unit tests.
 ```
