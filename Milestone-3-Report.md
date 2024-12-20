@@ -736,6 +736,103 @@ test_get_workout_leaderboard (simple_features_app.tests.TestLeaderboard.test_get
 #### Additional Information:
 
 </details>
+
+
+<details>
+<summary>Member: Murat Can Kocakulak</summary>
+Responsibilities: 
+For this milestone I have mainly worked on Workout Log addition and Activity Stream implementation. Activity Stream implementation was a bigger topic than I thought because it included finding a new database in order to integrate the data in json format. For this task, I have found a nosql database and learned the requirements and implementation process of it to our code. Because we have always worked with mysql, It was hard at first to get used to a new database and its implementation but after learning its proper way I have managed to write the required functions and loggings inside the code. Afterward I have updated the ReadMe so that this new db additions can be used on all my teammates local environments. Besides that, I have also actively worked on retaining necessary postman inputs work all of the view functions inside backend and tested them from my console if they get a valid output. I have also helped Kaan deploy the project which is compatible with the new firebase database implementation.
+
+
+#### Main contributions:
+In the code related part, my contributions to the project’s code base focused on implementing critical functionalities that adhere to W3C Activity Streams standards and improving workout tracking features. These include:
+1. Activity Stream Implementation
+    * Integrated W3C Activity Streams into the project using Firebase Firestore.
+    * Designed and implemented structured JSON-based activity logs for core functionalities such as:
+        * Workout Creation
+        * Workout Logging
+        * Meal Creation
+    * Ensured the @context field points to the W3C Activity Streams namespace, aligning with global standards 
+2. Workout Logging Feature
+    * Implemented functionality for users to log their workouts, capturing key data such as:
+        * Date of the workout
+        * Exercises performed (name, muscle group, type)
+        * Performance details (sets, repetitions, and weight for each exercise)
+    * Ensured data is stored and retrieved efficiently from Firestore, allowing users to track progress. 
+
+For the management-related significant issues part, I played an active role in managing and coordinating project efforts, ensuring effective teamwork and smooth progress. My contributions include:
+1. Executive Summary Creation
+    * Wrote the Executive Summary for the final project report, summarizing the project status, deliverables, and improvements made during development.
+    * Highlighted lessons learned and provided insights on alternative approaches to improve the process.
+2. Meeting Participation and Communication
+    * Attended all project meetings, actively contributing to discussions and decisions regarding milestones and deliverables.
+    * Facilitated communication between team members, ensuring everyone remained aligned on project goals and responsibilities.
+3. Task Coordination
+    * Assisted in dividing tasks among team members for both frontend and backend development.
+    * Monitored progress and ensured that all deadlines were met efficiently.
+4. Collaboration and Problem-Solving
+    * Collaborated with teammates to resolve issues and blockers, particularly around integrating W3C standards and logging features.
+    * Provided feedback and supported team members throughout the development cycle.
+
+
+##### Code-Related Significant Issues:
+
+- [#634](https://github.com/bounswe/bounswe2024group4/issues/634) Implementing Activity Stream logging and getting logs
+- [#636](https://github.com/bounswe/bounswe2024group4/issues/636) Implement Workout Logging with needed fields
+
+##### Management-Related Significant Issues:
+- [#512](https://github.com/bounswe/bounswe2024group4/issues/512) Add the planning part of the report
+- [#635](https://github.com/bounswe/bounswe2024group4/issues/635) Creating executive summary part
+
+#### Pull Requests:
+I have done all my adjustments on two pull requests:
+
+- [#559](https://github.com/bounswe/bounswe2024group4/pull/559) 
+*readme updated with firestore credentials
+*requirements updated for firestore and google operations
+*minor bug on delete workout fixed
+*Activity stream added same way to workout log and create meal
+*dockercompse updated with firebase credentials
+*activity stream removed
+*workout log field additions and modifications
+*final modifications for competence with other prs
+
+- [#637](https://github.com/bounswe/bounswe2024group4/pull/637) 
+*tests implemented for activity streams and workout logs
+
+
+#### Unit Tests:
+I implemented following unit tests for backend:
+test_workout_log_invalid_date (exercise_program_app.tests.WorkoutLogTestCase) ... ok
+test_workout_log_invalid_exercise (exercise_program_app.tests.WorkoutLogTestCase) ... ok
+test_workout_log_no_exercises (exercise_program_app.tests.WorkoutLogTestCase) ... ok
+test_workout_log_success (exercise_program_app.tests.WorkoutLogTestCase) ... ok
+test_get_workout_activities_failure (exercise_program_app.tests.GetWorkoutActivitiesTestCase)
+Test workout activities retrieval with Firestore error ... ok
+test_get_workout_activities_no_data (exercise_program_app.tests.GetWorkoutActivitiesTestCase)
+Test workout activities retrieval with no data ... ok
+test_get_workout_activities_success (exercise_program_app.tests.GetWorkoutActivitiesTestCase)
+Test successful retrieval of workout activities ... ok
+test_get_workout_log_activities_failure (exercise_program_app.tests.GetWorkoutLogActivitiesTestCase)
+Test workout log activities retrieval with Firestore error ... ok
+test_get_workout_log_activities_no_data (exercise_program_app.tests.GetWorkoutLogActivitiesTestCase)
+Test workout log activities retrieval with no data ... ok
+test_get_workout_log_activities_success (exercise_program_app.tests.GetWorkoutLogActivitiesTestCase)
+Test successful retrieval of workout log activities ... ok
+test_get_meal_activities_failure (diet_program_app.tests.GetMealActivitiesTestCase)
+Test meal activities retrieval with Firestore error ... ok
+test_get_meal_activities_no_data (diet_program_app.tests.GetMealActivitiesTestCase)
+Test meal activities retrieval with no data ... ok
+test_get_meal_activities_success (diet_program_app.tests.GetMealActivitiesTestCase)
+Test successful retrieval of meal activities ... ok
+
+#### Additional Information:
+
+My contributions included implementing critical features such as Activity Streams and Workout Logging while adhering to W3C standards. On the management side, I prepared the Executive Summary, actively participated in meetings, and ensured effective communication and collaboration among team members. I took responsibility for implementing a new database and learning its environment in order to achieve a nice functionality in our app. I also actively worked on keeping the functionality of the backend and kept in touch with my teammates Talha and Kaan on backend, also with Buse on frontend
+
+
+</details>
+
 <details>
 <summary>Member: Nurullah Uçan</summary>
 
