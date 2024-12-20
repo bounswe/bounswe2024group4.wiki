@@ -530,6 +530,123 @@ Notes:
 <img width="900" alt="Screenshot 2024-12-20 at 13 23 28" src="https://github.com/user-attachments/assets/84338c8b-e9e2-475a-b71a-acce72b079ba" />
 </details>
 
+#### Mobile
+##### The UI/UX Components and Pages Codes
+
+| **Components**                                                                                   | **Pages**                                                                                  |
+| ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| [CommentModal](https://github.com/bounswe/bounswe2024group4/blob/main/mobile/components/CommentModal.tsx) | [Home](https://github.com/bounswe/bounswe2024group4/blob/main/mobile/app/(tabs)/index.tsx) |
+| [FeedScreen](https://github.com/bounswe/bounswe2024group4/blob/main/mobile/components/FeedScreen.tsx) | [Discover](https://github.com/bounswe/bounswe2024group4/blob/main/mobile/app/(tabs)/discover.tsx) |
+| [Food](https://github.com/bounswe/bounswe2024group4/blob/main/mobile/components/Food.tsx)         | [Weekly](https://github.com/bounswe/bounswe2024group4/blob/main/mobile/app/(tabs)/WeeklyProgram.tsx) |
+| [MealProgram](https://github.com/bounswe/bounswe2024group4/blob/main/mobile/components/MealProgram.tsx) | [Exercises](https://github.com/bounswe/bounswe2024group4/blob/main/mobile/app/(tabs)/exercises.tsx) |
+| [MealsScreen](https://github.com/bounswe/bounswe2024group4/blob/main/mobile/components/MealsScreen.tsx)   | [Meals](https://github.com/bounswe/bounswe2024group4/blob/main/mobile/app/(tabs)/meals.tsx) |
+| [Post](https://github.com/bounswe/bounswe2024group4/blob/main/mobile/components/Post.tsx) | [Leaderboard](https://github.com/bounswe/bounswe2024group4/blob/main/mobile/app/(tabs)/leaderboard.tsx) |
+| [EditProfileScreen](https://github.com/bounswe/bounswe2024group4/blob/main/mobile/app/EditProfileScreen.tsx)     | [Profile](https://github.com/bounswe/bounswe2024group4/blob/main/mobile/app/(tabs)/profile.tsx) |
+| [last_five_programs](https://github.com/bounswe/bounswe2024group4/blob/main/mobile/app/last_five_programs.tsx)               | [Index](https://github.com/bounswe/bounswe2024group4/blob/main/mobile/app/index.tsx) |
+| [createPostScreen](https://github.com/bounswe/bounswe2024group4/blob/main/mobile/app/createPostScreen.tsx)                  |  [Login](https://github.com/bounswe/bounswe2024group4/blob/main/mobile/app/login.tsx)  |
+| [daily_exercise](https://github.com/bounswe/bounswe2024group4/blob/main/mobile/app/daily_exercise.tsx)   | [Signup](https://github.com/bounswe/bounswe2024group4/blob/main/mobile/app/signup.tsx)  |
+| [BookmarksScreen](https://github.com/bounswe/bounswe2024group4/blob/main/mobile/components/BookmarksScreen.tsx)   |                                                                                          |
+| [PostCreate](https://github.com/bounswe/bounswe2024group4/blob/main/mobile/components/PostCreate.tsx)                    |                        |
+| [_layout](https://github.com/bounswe/bounswe2024group4/blob/main/mobile/app/_layout.tsx)              |                           |
+| [others-profile](https://github.com/bounswe/bounswe2024group4/blob/main/mobile/app/others-profile.tsx)            |                                    |
+| [WorkoutEdit](https://github.com/bounswe/bounswe2024group4/blob/main/mobile/components/WorkoutEdit.tsx)                |                                            |
+| [exerciseProgramCreator](https://github.com/bounswe/bounswe2024group4/blob/main/mobile/app/exerciseProgramCreator.tsx)      |                                                         |
+| [exerciseSelector](https://github.com/bounswe/bounswe2024group4/blob/main/mobile/app/exerciseSelector.tsx)      |                                                                                          |
+| [mealProgramCreator](https://github.com/bounswe/bounswe2024group4/blob/main/mobile/app/mealProgramCreator.tsx)      |                                                                                          |
+| [muscleGroupSelector](https://github.com/bounswe/bounswe2024group4/blob/main/mobile/app/muscleGroupSelector.tsx)      |                                                                                          |
+| [_layout](https://github.com/bounswe/bounswe2024group4/blob/main/mobile/app/(tabs)/_layout.tsx)      |                                                                                          |
+
+
+
+##### Screenshots
+
+<details>
+<summary>Index</summary>
+<img width="230"  src="https://github.com/user-attachments/assets/ac1f962d-bca3-461e-880d-627f11049e2e" />
+</details>
+<details>
+<summary>Sign Up</summary>
+<img width="230"  src="https://github.com/user-attachments/assets/1e201395-5d60-4644-bd83-e8d0105abc1c" />
+</details>
+<details>
+<summary>Login</summary>
+<img width="230" src="https://github.com/user-attachments/assets/782d1e69-c624-4260-983e-1011cc59f919" />
+</details>
+<details>
+<summary>Feed</summary>
+<img width="230" src="https://github.com/user-attachments/assets/c67e5790-939c-4f6d-b2e0-bf8f6c09761f" />
+</details>
+<details>
+<summary>Bookmarked Posts</summary>
+<img width="230" src="https://github.com/user-attachments/assets/d981a011-215b-467e-a700-9a609454e179" />
+</details>
+<details>
+<summary>Profile - Posts</summary>
+<img width="230"  src="https://github.com/user-attachments/assets/4cfabb73-ddd7-4c2d-acab-85f04a72f158" />
+</details>
+<details>
+<summary>Profile - Meals</summary>
+<img width="230" src="https://github.com/user-attachments/assets/d4d70366-e1f1-4158-9108-5d558b672df4" />
+</details>
+<details>
+<summary>Profile - Exercises</summary>
+<img width="230" src="https://github.com/user-attachments/assets/51799d50-c4e5-472c-80b4-073577769e97" />
+</details>
+<details>
+<summary>Profile - Edit Profile</summary>
+<img width="230" src="https://github.com/user-attachments/assets/b0f4428f-b40d-4d97-ae9c-35bb466c2785" />
+</details>
+<details>
+<summary>Discover</summary>
+<img width="230" src="https://github.com/user-attachments/assets/f9135e1b-9877-48f2-9ce7-77f0a422c3c8" />
+</details>
+<details>
+<summary>Meals</summary>
+<img width="230" src="https://github.com/user-attachments/assets/f038b1fa-9d5c-470a-bc45-7a9f93a27cd9" />
+</details>
+<details>
+<summary>Exercises Weekly Program</summary>
+<img width="230" src="https://github.com/user-attachments/assets/1fb36b53-5cb1-455e-bca8-7522de8bdbfb" />
+<img width="230" src="https://github.com/user-attachments/assets/5a7e9860-f5b9-437d-841e-883629995837" />
+</details>
+<details>
+<summary>Exercises </summary>
+<img width="230" src="https://github.com/user-attachments/assets/12f82b2a-d08b-4c16-9933-9e7cfbf57a24" />
+</details>
+<details>
+<summary>Create Exercise </summary>
+<img width="230" src="https://github.com/user-attachments/assets/2a6895a2-c178-42b9-b697-b7d56b78cf74" />
+<img width="230" src="https://github.com/user-attachments/assets/2ade0349-bf06-4767-9511-eec6f648c1fd" />
+<img width="230" src="https://github.com/user-attachments/assets/6ffc3f79-80ce-4147-91c5-f9fa80f4f558" />
+</details>
+<details>
+<summary>Leaderboards</summary>
+<img width="230" src="https://github.com/user-attachments/assets/8d7d47e4-951c-4924-9508-cdf8659f6eed" />
+<img width="230" src="https://github.com/user-attachments/assets/2281c67c-f85d-4c8a-ba5c-4a9534bb5ae7" />
+<img width="230" src="https://github.com/user-attachments/assets/bff3d693-6ce9-401a-81b4-4dc5e7ca4ce4" />
+</details>
+<details>
+<summary>Create a Post</summary>
+<img width="230" src="https://github.com/user-attachments/assets/dfaf735e-9e90-4b6d-a679-aef274e63b1a" />
+</details>
+<details>
+<summary>Last Five Programs</summary>
+<img width="230" src="https://github.com/user-attachments/assets/3c69ba62-046f-4a9a-833d-bf7dfb846627" />
+<img width="230" src="https://github.com/user-attachments/assets/03e1f996-5a48-4b89-baf9-8e22a7653e54" />
+</details>
+<details>
+<summary>Weekly Overview</summary>
+<img width="230" src="https://github.com/user-attachments/assets/7bfc6da0-9bfd-4aae-af52-1e9dc57aa87d" />
+</details>
+<details>
+<summary>Daily Exercise</summary>
+<img width="230" src="https://github.com/user-attachments/assets/f73ddcb5-43d2-40f6-b622-ed31e1bda566" />
+</details>
+<details>
+<summary>Weight History</summary>
+<img width="230" src="https://github.com/user-attachments/assets/8bf943f1-d20f-4934-a0ac-bcbc1b74f17d" />
+</details>
+
 ### Standards: Work Completed Towards Applying W3C Standards
 
 In this project, the team successfully applied **W3C Activity Streams standards** by integrating them with **Firebase Firestore**. Activity Streams were used to structure and standardize user activities such as creating workouts, logging exercises, and tracking meals. The following work was completed:
