@@ -325,6 +325,8 @@ Notes:
 
 ### Standards:
 
+
+
 ### Scenario 1: Super User Kaan
 #### Persona:
 Name: Bilge Kaan Güneyli \
@@ -343,15 +345,12 @@ Background: Kaan is very famous actually (from our milestones), but let us give 
 - Feeling inspired by his achievements, Kaan edits his profile to reflect his new role and contributions as a superuser. He creates a post featuring his new meal and workout program, encouraging others to try them.
 - Before logging out, Kaan visits the Leaderboards to see his rank. Spotting his name among the top rated users fills him with pride and motivates him to stay active in the community.
 
-
 ### Scenario 2: Newbie Batuhan
-
 #### Persona:
 Name: Ahmet Batuhan Canlı \
 Age: 23 \
 Occupation: Computer Engineering Student \
 Background: Batuhan became Kaan's friend when they met on Batuhan's first day at the gym. He heard about the "Fitness and Diet Forum" from Kaan, he is very curious and ready to explore the forum as a new member. 
-
 #### Scenario:
 - Batuhan signs up to the "Fitness and Diet Forum" with a unique username, email address and password.
 - He searches for "Kaan", he sees the results containing his friend Kaan's profile, his workouts, meals and posts. From there he goes to Kaan's profile page.
@@ -370,7 +369,52 @@ After applying these filters, Batuhan finds several meals that match his criteri
 - Batuhan also wants to add "Chocolate Cake" to the meal as well. He searches for "Chocolate Cake" but it says that 'The food was not found'. So he finds the picture, recipe and ingredients of the cake he wants. He enters them and then clicks on "Get Nutrients" button. All the micro- and macronutrients, vitamins, and calories of the chocolate cake are displayed on the page. He clicks on "Add Food to Meal" button, and he can see both "Chicken Salad" and "Chocolate Cake" added to the new meal.
 - He finally clicks on "Save and Finalize Meal" button and "My Lunch" meal is created and visible in Batuhan's "Meals" tab.
 
+### Features and Work Completed for the Scenarios
 
+#### Authentication and Profile Management
+##### User Authentication and Authorization
+- Implemented user registration with validation for unique usernames, emails, and secure password storage.
+- Developed login functionality using secure token-based authentication, enabling users to securely access their accounts.
+##### Profile Features
+- Enabled profile customization, including the ability to update profile information, roles (e.g., superuser).
+- Added a dynamic weight-tracking graph that visualizes a user’s fitness journey based on historical weight entries.
+
+#### Meal Management
+##### Meal Creation
+- Designed a comprehensive meal creation flow with options for adding foods manually or searching the food database.
+- Allowed superusers to manually input detailed food information, including macro- and micronutrients, calories, vitamins, ingredients, recipe, and food image.
+##### Food Search and Input
+- Implemented a search functionality that fetches food information from a pre-populated food database.
+- For missing foods, superusers can manually input data and save it for future use. Normal users can input the food name, ingredients, recipe and food image and  extract nutritional data from the API, then add this food.
+##### Meal Rating and Search
+- Developed meal rating functionality to allow users to rate meals from 1 to 5 stars.
+- Added search filters to discover meals based on min and max calories, protein, fat, carbs, and fiber amounts.
+
+#### Exercise and Exercise Program Management
+##### Exercise Creation and Customization
+- Allowed superusers to create new exercises, including attributes such as muscle group, exercise type, difficulty, equipment, and instructions.
+##### Exercise Programs
+- Developed a feature to create exercise programs with the exercises on the forum.
+##### Exercise Program Search and Bookmarking
+- Integrated a search bar with filtering options (e.g., muscle groups) to discover exercises.
+- Enabled users to bookmark exercise programs for quick access.
+##### Workout Tracking
+- Developed functionality for users to add exercises to specific days of the week and customize their weekly workout plans.
+- Enabled users to initiate workout sessions with a “Run” button and select the exercises they did, enter the number of sets, repetitions they did and weight they used.
+- Logged completed workouts and saved them in a history section for progress tracking.
+
+#### Community Features
+##### Feed and Interactions
+- Designed a dynamic feed where users can view, like, comment, and bookmark posts shared by the users they follow.
+##### Superuser Privileges
+- Highlighted superuser privileges with tooltips and badges (e.g., crowns) on profiles.
+- Enabled superusers to create food with providing all the details and create exercises that other users can explore and use.
+##### Discover Tab
+- Built a discovery page to explore the community activities including meal creation, exercise program creation, and exercise completion (logging).
+- Integrated user profile redirection for seamless navigation between users and their activities.
+- Utilized a relational database to store these user activities with respect to W3C Activity Streams standard.
+##### Leaderboards
+- Implemented a 3-leaderboard system that ranks users based on scores derived from their contributions. One for both meal and workout ratings (Overall Leaderboard), one for only meal ratings (Meal Leaderboard) and one for only workout ratings (Workout Leaderboard).
 
 ## Individual Contributions
 <details>
