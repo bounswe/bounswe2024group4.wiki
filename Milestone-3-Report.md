@@ -135,7 +135,7 @@ Implemented workout logging to capture workout date, exercises performed, and pe
 | 1.1.2.3.9 Members shall be able to semantically search for posts, users, workout and diet programs. | :large_blue_circle: | :large_blue_circle: | :red_circle: |
 | 1.1.2.3.10 Members shall be able to rank other users for the leaderboard. | :large_blue_circle: | :large_blue_circle: | :large_blue_circle: |
 | 1.1.2.3.11 Members shall be able to follow and unfollow other members. | :large_blue_circle: | :large_blue_circle: | :large_blue_circle: |
-| 1.1.2.3.12 Members shall be able to bookmark and unbookmark content. | :large_blue_circle: | :large_orange_diamond:*** | :large_blue_circle: |
+| 1.1.2.3.12 Members shall be able to bookmark and unbookmark content. | :large_blue_circle: | :large_orange_diamond:*** | :large_orange_diamond: |
 | 1.1.2.3.13 Members should be able to track their gym progress from the platform. | :large_blue_circle: | :large_blue_circle: | :large_orange_diamond: |
 | 1.1.2.3.14 Members shall be able make advanced searches using filters provided by the platform. | :large_blue_circle: | :large_blue_circle: | :red_circle: |
 | 1.1.2.3.15 Members should be provided statistics such as BMI which will be generated using information they provide. | :red_circle: | :red_circle: | :red_circle: |
