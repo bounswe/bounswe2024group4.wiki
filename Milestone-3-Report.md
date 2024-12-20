@@ -51,6 +51,9 @@ There was a bug we encountered in the deployed application, but can not recreate
 
 ### Development Process Changes
 
+#### **Chatting Feature Removed**
+- We removed the chat page from the project to implement other features and reach desired goals more focused.
+
 #### **Task Allocation and Specialization**
 - Tasks were divided clearly between frontend, backend, and mobile teams. This improved focus and reduced bottlenecks.  
 
