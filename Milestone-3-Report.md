@@ -764,19 +764,96 @@ After applying these filters, Batuhan finds several meals that match his criteri
 
 ## Individual Contributions
 <details>
-<summary>Member: Zeynep Buse Aydın</summary>
+<summary>Member: Zeynep Buse Aydın (Frontend)</summary>
 
 #### Responsibilities:
+As a frontend team member, I was responsible for implementing various core features in the frontend part of the project, implementing unit tests and fixing bugs. As the group’s Communicator, I managed internal communication within the team and acted as the point of contact between our team, the course instructor, and teaching assistants.
 
 #### Main contributions:
 
-#### Code-related significant issues:
+##### Code-related significant issues:
+- [#517](https://github.com/bounswe/bounswe2024group4/issues/517) Implement creating a post
+- [#518](https://github.com/bounswe/bounswe2024group4/issues/518) Connect feed to backend
+- [#519](https://github.com/bounswe/bounswe2024group4/issues/519) Implement post like feature
+- [#524](https://github.com/bounswe/bounswe2024group4/issues/524) Implement delete operations in frontend (post, meal and exercise program deletions).
+- [#534](https://github.com/bounswe/bounswe2024group4/issues/534) Change authentication system in frontend.
+- [#538](https://github.com/bounswe/bounswe2024group4/issues/538) Implement weight-date graph in profile page.
+- [#539](https://github.com/bounswe/bounswe2024group4/issues/539) Implement activity streams in frontend on a separate page.
+- [#540](https://github.com/bounswe/bounswe2024group4/issues/540) Implement create a meal, connect the meal component to backend.
+- [#541](https://github.com/bounswe/bounswe2024group4/issues/541) Implement super-user features in frontend: super_member specific UI, food creation with nutrients, exercise creation.
+- [#550](https://github.com/bounswe/bounswe2024group4/issues/550) Write frontend unit tests.
+- [#572](https://github.com/bounswe/bounswe2024group4/issues/572) Bug fix: Adding workouts while creating posts do not work properly.
+- [#588](https://github.com/bounswe/bounswe2024group4/issues/588) Embed meals into posts in frontend.
+- [#619](https://github.com/bounswe/bounswe2024group4/issues/619) Implement advanced filters for meal search.
+- [#620](https://github.com/bounswe/bounswe2024group4/issues/620) Bug fix: exercise history is not displayed.
 
-#### Non-code-related significant issues:
+
+##### Non-code-related significant issues:
+- [#630](https://github.com/bounswe/bounswe2024group4/issues/630) Write the assigned parts of the Milestone 3 Report
 
 #### Pull requests:
+- [#522](https://github.com/bounswe/bounswe2024group4/pull/522) [#598](https://github.com/bounswe/bounswe2024group4/pull/598) Implemented post component and post creation functionality in frontend.
+- [#523](https://github.com/bounswe/bounswe2024group4/pull/523) Implemented Feed page in frontend.
+- [#530](https://github.com/bounswe/bounswe2024group4/pull/530) Implemented 'post like' functionality in frontend.
+- [#535](https://github.com/bounswe/bounswe2024group4/pull/535) Updated the authentication in frontend with respect to the new version implemented in backend.
+- [#536](https://github.com/bounswe/bounswe2024group4/pull/536) Implemented 'edit profile' functionality in frontend.
+- [#547](https://github.com/bounswe/bounswe2024group4/pull/547) Implemented weight graph on profile page.
+- [#548](https://github.com/bounswe/bounswe2024group4/pull/548) Super-member specific UI in frontend is implemented
+- [#549](https://github.com/bounswe/bounswe2024group4/pull/549)  [#623](https://github.com/bounswe/bounswe2024group4/pull/623) Implemented frontend unit tests for CreatePostModal.js, EditProfileForm.js, ExerciseProgram.js, Feed.js, LeaderBoard.js, Post.js, and ProfilePage.js.
+- [#555](https://github.com/bounswe/bounswe2024group4/pull/555) Implemented 'delete workout' functionality.
+- [#561](https://github.com/bounswe/bounswe2024group4/pull/561) Implemented Discover page using activity streams.
+- [#583](https://github.com/bounswe/bounswe2024group4/pull/583) [#615](https://github.com/bounswe/bounswe2024group4/pull/615) [#627](https://github.com/bounswe/bounswe2024group4/pull/627) bug fixes
+- [#589](https://github.com/bounswe/bounswe2024group4/pull/589) Implemented meal component, 'meal creation' functionality and food addition via getting the nutrients from the API.
+- [#592](https://github.com/bounswe/bounswe2024group4/pull/592) Implemented 'exercise creation' for super members.
+- [#595](https://github.com/bounswe/bounswe2024group4/pull/595) Implemented 'delete post' functionality.
+- [#597](https://github.com/bounswe/bounswe2024group4/pull/597) Implemented 'delete meal' functionality.
+- [#600](https://github.com/bounswe/bounswe2024group4/pull/600) Implemented meal rating.
+- [#601](https://github.com/bounswe/bounswe2024group4/pull/601) Implemented super members' feature to create food via giving its all info (including the nutrients).
+- [#614](https://github.com/bounswe/bounswe2024group4/pull/614) Helped Batuhan implementing advanced meal search.
+
+#### Unit Tests
+I implemented the following frontend unit tests:
+- "EditProfileForm Component renders the form with pre-filled user data",
+- "EditProfileForm Component calls onClose when the Cancel button is clicked",
+- "EditProfileForm Component updates the form state when inputs change",
+- "EditProfileForm Component submits the form and calls the API",
+- "EditProfileForm Component shows an error alert if the API call fails",
+- "CreatePostModal renders modal when isModalOpen is true",
+- "CreatePostModal does not render modal when isModalOpen is false",
+- "CreatePostModal fetches workouts when modal is opened",
+- "CreatePostModal handles workout selection and displays selected workout",
+- "CreatePostModal handles creating post with content and workout selection",
+- "CreatePostModal handles cancel button and resets state",
+- "CreatePostModal disables submit button when post content and workout are empty",
+- "CreatePostModal enables submit button when post content and workout are provided",
+- "ProfilePage should render profile information correctly",
+- "ProfilePage should show error message when user is not found",
+- "ProfilePage should handle follow button click",
+- "ProfilePage should render stars based on score",
+- "Post Component renders the Post component",
+- "Post Component displays the like count correctly",
+- "Post Component handles like toggle correctly",
+- "Post Component displays unlike button if post is already liked",
+- "Post Component handles unlike toggle correctly",
+- "Post Component renders user's score correctly",
+- "Post Component handles API error on like action",
+- "LeaderBoard should render loading message when data is fetching",
+- "LeaderBoard should render error message when API fails",
+- "LeaderBoard should display leaderboards when data is fetched",
+- "LeaderBoard should render correct number of stars for valid ratings",
+- "LeaderBoard should not render stars for invalid ratings",
+- "Feed component renders posts successfully from API",
+- "Feed component displays an error message if fetching posts fails",
+- "Feed component displays error message if server returns non-200 status",
+- "Feed component displays \"No posts found\" when no posts are available",
+- "Feed component renders posts with correct data",
+- "ExerciseProgram Component renders ExerciseProgram component correctly",
+- "ExerciseProgram Component submits rating and updates the UI",
+- "ExerciseProgram Component calls onDelete function when Remove Program button is clicked",
+- "ExerciseProgram Component handles API errors gracefully when submitting rating"
 
 #### Additional information:
+When a team member from frontend team left the project, I took on additional responsibilities to help cover the extra workload, ensuring that the project remained on track and deadlines were met. I remained actively involved in all aspects of the project, attending every lab session, meeting, and lecture. I created the scenario to present in customer demo with my teammates and presented the demo of our project.
 
 </details>
 
