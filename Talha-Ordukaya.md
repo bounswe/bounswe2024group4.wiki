@@ -265,4 +265,38 @@ Hi, I am Talha, a fourth-year computer engineering student. I am interested in m
 
 </details>
 
+<details>
+  <summary>Week 11</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Attended lab session | Communication | 2 Hours | - |
+| Solved authentication issues | Bug Fixing | 5 Hours | - |
+| Implemented search functionality | Deliverable | 3 Hours | - |
+
+</details>
+
+<details>
+  <summary>Week 12</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Attended lab session | Communication | 2 Hours | - |
+| Added delete endpoints for posts and comments | Deliverable | 2 Hours | - |
+| Implemented edit functionality for meal-related endpoints. | Deliverable | 1 Hour | - |
+
+</details>
+
+<details>
+  <summary>Week 13</summary>
+
+| Description | Type | Duration | Additional Info |
+|-------------|------|-------|-----------------|
+| Attended final milestone presentations | Communication | 2 Hours | - |
+| Added Swagger documentation | Documentation | 2 Hours | - |
+| Wrote unit tests for all my endpoints | Testing | 4 Hours |
+| Added my parts to Milestone 3 Report | Documentation | 2 Hours | - |
+
+</details>
+
 </details>
