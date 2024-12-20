@@ -1048,7 +1048,6 @@ In the management part of the project, I actively participated in team meetings 
 #### Unit Tests:
 I implemented the following unit tests for backend
 ```
-
 test_rate_workout_success (exercise_program_app.tests.WorkoutTests.test_rate_workout_success)
 Test successful workout rating ... ok
 test_rate_workout_with_score (exercise_program_app.tests.WorkoutTests.test_rate_workout_with_score)
@@ -1133,7 +1132,6 @@ test_signup_missing_fields (user_auth_app.tests.AuthenticationTests.test_signup_
 Test signup with missing required fields ... ok
 test_signup_success (user_auth_app.tests.AuthenticationTests.test_signup_success)
 Test successful user registration ... ok
-
 ```
 #### Additional Information:
 
