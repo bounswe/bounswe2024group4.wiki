@@ -630,17 +630,6 @@ After applying these filters, Batuhan finds several meals that match his criteri
 
 #### Main contributions:
 
-
-
-#### API contributions:
-
-
-##### Endpoint: 
-##### Request Payload:
-
-##### Response:
-
-
 #### Code-related significant issues:
 
 #### Non-code-related significant issues:
