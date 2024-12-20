@@ -100,7 +100,8 @@ This report summarizes the successful completion of the project, highlights the 
 | Ahmet Batuhan Canlı |  |
 | Berat Yılmaz |  |
 | Nurullah Uçan |  |
-| Murat Can Kocakulak |  |
+| Murat Can Kocakulak | - Focused on Workout Log addition and Activity Stream implementation. <br> - Integrated a NoSQL database (Firebase Firestore) to support JSON-based data. <br> - Learned and implemented Firestore integration, replacing MySQL for Activity Streams. <br> - Wrote functions and loggings to integrate Activity Streams into the code. <br> - Updated the ReadMe file for database integration across teammates' environments. <br> - Created and tested Postman inputs for all backend view functions to ensure valid outputs. <br> - Assisted Kaan in deploying the project with compatibility for the new Firebase database implementation. <br> - Implemented W3C Activity Streams to log: workout creation, workout logging, and meal creation. <br>
+Implemented workout logging to capture workout date, exercises performed, and performance details. <br> Authored the Executive Summary for the final project report. <br>
 | Ceyhun Sonyürek |  |
 | Talha Ordukaya | - Solved authentication problems by fixing bugs in the login and signup flows. <br> - Implemented search functionality in the backend, covering users, posts, meals, and workouts. <br> - Added delete endpoints for posts and comments, enabling users to manage their content. <br> - Implemented edit functionality for meal-related endpoints. <br> - Added unit tests for various endpoints, ensuring code quality and reliability. <br> -  Updated Swagger documentation for feed, auth, search, post, and workout endpoints. |
 
