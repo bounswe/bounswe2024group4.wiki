@@ -529,7 +529,147 @@ Notes:
 <img width="900" alt="Screenshot 2024-12-20 at 13 23 28" src="https://github.com/user-attachments/assets/84338c8b-e9e2-475a-b71a-acce72b079ba" />
 </details>
 
-### Standards:
+### Standards: Work Completed Towards Applying W3C Standards
+
+In this project, the team successfully applied **W3C Activity Streams standards** by integrating them with **Firebase Firestore**. Activity Streams were used to structure and standardize user activities such as creating workouts, logging exercises, and tracking meals. The following work was completed:
+
+---
+
+#### 1. Data Representation Using W3C Activity Streams
+
+Activities were designed to align with the W3C standard schema, ensuring consistency and compatibility.
+
+##### Structure of Activities
+Each activity stored in Firestore includes the following components:
+- `@context`: W3C Activity Streams context URL.
+- `type`: The type of activity (e.g., "Create," "Log").
+- `actor`: Details about the user performing the action.
+- `object`: The specific item being acted upon (workout, exercise, or meal).
+- `summary`: A human-readable summary of the activity.
+- `published`: Timestamp of when the activity occurred.
+
+---
+
+#### 2. Implementation Details
+
+##### a) Workout Activities
+Stored data for when users created new workouts:
+```json
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "type": "Create",
+  "actor": {
+    "id": 1,
+    "name": "zaydin",
+    "isSuperUser": false
+  },
+  "object": {
+    "id": 8,
+    "name": "Standing dumbbell shrug",
+    "muscle": "traps",
+    "reps": "5",
+    "sets": "2",
+    "type": "strength"
+  },
+  "summary": "zaydin created a new workout program 'buse new'",
+  "published": "2024-12-16T12:50:58.782680"
+}
+```
+##### b) Workout Log Activities
+
+Stored data for logging completed workouts:
+```json
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "type": "Log",
+  "actor": {
+    "id": 1,
+    "name": "mcankk",
+    "isSuperUser": true
+  },
+  "object": {
+    "exercises": [
+      {
+        "id": 115,
+        "name": "Barbell Squat",
+        "muscle": "legs",
+        "performance": {
+          "actual_sets": 3,
+          "actual_reps": 12,
+          "weight": 50.5
+        }
+      }
+    ]
+  },
+  "summary": "mcankk logged their 'Full Body Workout' workout",
+  "published": "2024-12-13T19:25:44.635581"
+}
+```
+##### c) Meal Activities
+
+Stored data for creating meals and food tracking:
+```json
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "type": "Create",
+  "actor": {
+    "id": 20,
+    "name": "testuser1",
+    "isSuperUser": false
+  },
+  "object": {
+    "id": 10,
+    "name": "Apple",
+    "ingredients": "100 gr apple",
+    "nutrients": {
+      "calories": "52.0 kcal",
+      "carbohydrates": "13.8 g",
+      "protein": "0.26 g"
+    }
+  },
+  "summary": "testuser1 created a new meal 'Apple Breakfast'",
+  "published": "2024-12-19T23:27:21.253527"
+}
+```
+#### 3. Integration with Firestore
+
+##### Adding Data
+View functions were updated to include Firestore database calls when creating activities. For example:
+```python
+db.collection('workoutActivities').add({
+    "@context": "https://www.w3.org/ns/activitystreams",
+    "type": "Create",
+    "actor": {"id": user_id, "name": username},
+    "object": {"name": workout_name, "muscle": muscle, "reps": reps},
+    "published": datetime.utcnow()
+}) 
+```
+##### Retrieving Data
+
+New GET functions were written to retrieve logs and activities from Firestore. Example:
+```python
+def get_workout_logs():
+    logs = db.collection('workoutLogActivities').stream()
+    return [log.to_dict() for log in logs]
+```
+#### 4. Benefits of Applying W3C Standards
+
+- **Consistency**: Uniform JSON-based data representation for activities like "Create" and "Log."
+- **Scalability**: W3C-compatible data can be integrated with other platforms that follow the same standard.
+- **Flexibility**: The JSON structure makes it easy to extend activities with new fields or actions (e.g., "Update," "Delete").
+- **Interoperability**: W3C Activity Streams allow data to be shared or exported without format conversions.
+
+---
+
+#### 5. Summary of Work
+
+The team successfully implemented **W3C Activity Streams standards** using Firebase Firestore as the database. This included:
+- Structuring workout, log, and meal activities to align with the W3C schema.
+- Ensuring all activities were stored in a standardized JSON format.
+- Writing view functions to add and retrieve data efficiently from Firestore.
+
+This approach ensures that the system adheres to global standards, improving long-term scalability, interoperability, and maintainability.
+
 
 
 
