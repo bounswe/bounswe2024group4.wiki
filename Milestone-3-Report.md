@@ -148,7 +148,7 @@ Implemented workout logging to capture workout date, exercises performed, and pe
 | 1.2.1.3 The platform shall return the nutritional values of foods which shall be retrieved from the Edamam Nutrition API. | :large_blue_circle: | :large_blue_circle: | :red_circle: |
 | 1.2.1.4 The platform shall provide links to recipes of foods which shall be retrieved from the Edamam Nutrition API. | :red_circle: | :red_circle: | :red_circle: |
 | 1.2.1.5 The platform shall display images of foods which shall be retrieved from the Wikidata API. | :red_circle: | :red_circle: | :red_circle: |
-| 1.2.2.1 Members shall be provided muscle options to combine in their workout program. | :large_blue_circle: | :large_blue_circle: | :red_circle: |
+| 1.2.2.1 Members shall be provided muscle options to combine in their workout program. | :large_blue_circle: | :large_blue_circle: | :large_blue_circle: |
 | 1.2.2.2 Members shall be provided exercise options for the muscles they have chosen which shall be retrieved from the Ninjas Exercises API and platform database to create exercise programs. | :large_blue_circle: | :large_blue_circle: | :large_blue_circle: |
 | 1.2.2.3 Members shall be provided with the difficulty level and instructions of the exercise options which shall be retrieved from the Ninjas Exercises API and platform database to create exercise programs. | :large_blue_circle: | :large_blue_circle: | :red_circle: |
 | 1.2.2.4 The platform database of exercises shall include the exercise options provided by the super-members. | :large_orange_diamond: | :large_orange_diamond: | :red_circle: |
