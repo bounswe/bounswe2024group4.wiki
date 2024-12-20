@@ -49,4 +49,10 @@ REACT_APP_API_URL=127.0.0.1
 ### Separate components approach
 
 1) Set the .env files in the same manner as step 2 of `Docker compose approach`.
+2) Follow through the backend's [`README`](https://github.com/bounswe/bounswe2024group4/blob/main/backend/README.md) to run the backend.
+3) Follow through the frontend's [`README`](https://github.com/bounswe/bounswe2024group4/blob/main/frontend/fitness-diet-forum/README.md) to run frontend.
+
+Frontend will be up at `http://127.0.0.1:3000`.
+
+
 
