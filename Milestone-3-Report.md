@@ -1550,4 +1550,4 @@ EXPO_PUBLIC_API_URL=DEPLOY_URL
 - Unit tests
 	- [frontend](https://github.com/bounswe/bounswe2024group4/tree/main/frontend/fitness-diet-forum/src/__tests__)
  	- [mobile](https://github.com/bounswe/bounswe2024group4/tree/main/mobile/__tests__)
- 	- backend: all the files with the name `test.py` under the path `backend/*_app`
+ 	- backend: all the files with the name `test.py` under the path `backend/*_app` [backend folder](https://github.com/bounswe/bounswe2024group4/tree/main/backend)
