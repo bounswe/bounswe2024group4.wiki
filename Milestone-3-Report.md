@@ -1339,7 +1339,7 @@ Test successful user registration ... ok
 
 <summary> Member: Ceyhun Sonyürek (Mobile) </summary>
 
-Responsibilities: 
+#### Responsibilities: 
 In this milestone, my primary responsibility was to develop features on the mobile side that had pre-designed user interfaces and integrate them with the backend endpoints. Additionally, I was tasked with adjusting the mobile app's routing and the handling of tokens and parameters between pages to align with changes made to the backend endpoints, which were updated to address authentication-related issues. Beyond my own development tasks, I worked to ensure that all the features I implemented were compatible with the application and as error-free as possible. Furthermore, I reviewed the work done by my teammates, provided constructive feedback, and contributed to improving the overall quality of the project.
 
 #### Main contributions:
@@ -1352,7 +1352,7 @@ First, I worked on updating the user interface for displaying workout programs f
 - [#642](https://github.com/bounswe/bounswe2024group4/issues/642) Update leaderboard unit test on mobile
 
 ##### Management-Related Significant Issues:
-- [#635](https://github.com/bounswe/bounswe2024group4/issues/643) Creating executive summary part
+- [#635](https://github.com/bounswe/bounswe2024group4/issues/635) Creating executive summary part
 
 #### Pull Requests:
 - [#528](https://github.com/bounswe/bounswe2024group4/pull/528) Create workout programs on mobile
@@ -1362,6 +1362,9 @@ First, I worked on updating the user interface for displaying workout programs f
 
 #### Unit Tests:
 - __tests__/leaderboard-test.tsx
+
+#### Additional Information:
+Attended all labs, worked hard, implemented lots of codes and contributed to our strong teamwork. Also reviewed and gave feedback many pull requests developed by mobile team.
 
 
 </details>
