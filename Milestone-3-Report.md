@@ -1331,69 +1331,37 @@ Test successful user registration ... ok
 ```
 #### Additional Information:
 
+
+
 </details>
 
 <details>
 
-<summary> Member: Berat Yılmaz (Mobile) </summary>
+<summary> Member: Ceyhun Sonyürek (Mobile) </summary>
 
 Responsibilities: 
-For this milestone I worked on adding post features to the mobile app, namely commenting, bookmarking and liking. Also reworked the workout component to improve its UI, fixed a bug related to storing workout programs, and added bookmarking and rating workout programs. Additionally, I added unit tests for the feed page. I also generated the APK file for the app for this milestone.
+In this milestone, my primary responsibility was to develop features on the mobile side that had pre-designed user interfaces and integrate them with the backend endpoints. Additionally, I was tasked with adjusting the mobile app's routing and the handling of tokens and parameters between pages to align with changes made to the backend endpoints, which were updated to address authentication-related issues. Beyond my own development tasks, I worked to ensure that all the features I implemented were compatible with the application and as error-free as possible. Furthermore, I reviewed the work done by my teammates, provided constructive feedback, and contributed to improving the overall quality of the project.
 
 #### Main contributions:
+First, I worked on updating the user interface for displaying workout programs fetched from the backend. Then, I implemented the functionality to retrieve exercises from the backend based on the selected muscle group during the exercise creation process. I also ensured that newly created workout programs were sent to the backend and saved in the database. After fully integrating the exercise section with the backend, I made adjustments to the mobile code to align with changes made to the backend endpoints to resolve authentication issues. Following this, I connected the section that displays user-created meal programs to the backend and designed the user interface for meal creation. Additionally, I updated the test written for the leaderboard to ensure it remained accurate and functional after recent changes. These contributions collectively improved the app’s functionality and user experience.
+
 ##### Code-Related Significant Issues:
-- [#531](https://github.com/bounswe/bounswe2024group4/issues/531) Implement post actions in mobile
-- [#572](https://github.com/bounswe/bounswe2024group4/issues/572) Adding workouts while creating posts do not work properly
-- [#591](https://github.com/bounswe/bounswe2024group4/issues/591) Add bookmarks page to mobile
-- [#596](https://github.com/bounswe/bounswe2024group4/issues/596) Add rating functionality to workout program component
-- [#602](https://github.com/bounswe/bounswe2024group4/issues/602) Add bookmarking to workout component 
+- [#639](https://github.com/bounswe/bounswe2024group4/issues/639) Adding create workout feature to mobile
+- [#640](https://github.com/bounswe/bounswe2024group4/issues/640) Update mobile according to backend authentication changes
+- [#641](https://github.com/bounswe/bounswe2024group4/issues/641) Connect meal programs to backend on mobile
+- [#642](https://github.com/bounswe/bounswe2024group4/issues/642) Update leaderboard unit test on mobile
 
 ##### Management-Related Significant Issues:
-- [#643](https://github.com/bounswe/bounswe2024group4/issues/643) Writing system manual for the final milestone report
+- [#635](https://github.com/bounswe/bounswe2024group4/issues/643) Creating executive summary part
 
 #### Pull Requests:
-
-- [#590](https://github.com/bounswe/bounswe2024group4/pull/590) 
-Add post actions to mobile
-- [#599](https://github.com/bounswe/bounswe2024group4/pull/590) 
-Fix workout save bug
-- [#603](https://github.com/bounswe/bounswe2024group4/pull/603) 
-Add bookmarking and rating workout programs
-- [#621](https://github.com/bounswe/bounswe2024group4/pull/621) 
-Add bookmarking and rating workout programs
-
-#### Reviewed Pull Requests
-
-- [#533](https://github.com/bounswe/bounswe2024group4/pull/533) 
-Add and Remove Program Functionality in WeeklyProgram
-- [#570](https://github.com/bounswe/bounswe2024group4/pull/570) 
-Enhance Profile Screens with Backend Integration and Improved UI
-- [#593](https://github.com/bounswe/bounswe2024group4/pull/593) 
-Enhance WeeklyProgram Component with Unit Tests and Validation
-- [#617](https://github.com/bounswe/bounswe2024group4/pull/617) 
-Implement FeedScreen Component for Rendering User Posts
-- [#618](https://github.com/bounswe/bounswe2024group4/pull/618) 
-Connecting some meal features to backend
+- [#528](https://github.com/bounswe/bounswe2024group4/pull/528) Create workout programs on mobile
+- [#546](https://github.com/bounswe/bounswe2024group4/pull/546) Mobile auth update
+- [#618](https://github.com/bounswe/bounswe2024group4/pull/618) Connecting some meal features to backend
+- [#624](https://github.com/bounswe/bounswe2024group4/pull/624) Leaderboard test update 
 
 #### Unit Tests:
-For `index-test.tsx` which tests the feed page of the mobile app. I wrote the following unit tests.
-
-```
-renders loading state initially
-renders feed header
-loads and displays posts
-handles authentication error
-handles API error
-stops polling when component unmounts
-```
-
-For `home-test.tsx` which tests the page that redirects to login and signup of the mobile app I wrote the following unit tests.
-
-``` 
-renders correctly 
-navigates to login screen on Log In button press
- navigates to signup screen on Sign Up button press
-```
+- __tests__/leaderboard-test.tsx
 
 
 </details>
