@@ -1534,7 +1534,7 @@ EXPO_PUBLIC_API_URL=DEPLOY_URL
 3) Create an Android device in Android Studio. 
 4) Run `npx expo start` and press `a` to run Android emulation on Android Studio.
 
-#### Other Artifacts
+## Other Artifacts
 - [Software Requirements Specification (SRS)](https://github.com/bounswe/bounswe2024group4/wiki/Requirements-Fitness-and-Diet-Forum)
 - Software design documents
 	- [Sequence Diagrams](https://github.com/bounswe/bounswe2024group4/wiki/Sequence-Diagrams:-Fitness-and-Diet-Forum)
