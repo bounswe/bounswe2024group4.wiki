@@ -195,7 +195,7 @@ Attend Weekly Lab | Communication |  2 hours  | 2 hours   | |
 | Description | Type | Estimation |Duration | Additional Info |
 |-------------|------|-------|-----------------|- |
 |Participating in project demo presentation |Communication  | 1 hour  | 1 hour | |
-| |  |   |  | |
+| Prepare "Progress Based on Teamwork" Section for Milestone Report | Documentation |  2 hours  | 2 hours | |
 
 
 </details>
