@@ -8,7 +8,7 @@ Feed
 <img width="1470" alt="Screenshot 2024-12-20 at 13 06 16" src="https://github.com/user-attachments/assets/35021531-bf15-4271-8cb4-fec709989dfa" />
 
 Bookmarked Posts
-<img width="1470" alt="Screenshot 2024-12-20 at 13 07 13" src="https://github.com/user-attachments/assets/ad551f9d-bd37-4d57-af60-a929bd603cce" />
+<img width="1470" alt="Screenshot 2024-12-20 at 13 21 00" src="https://github.com/user-attachments/assets/2e111004-f0eb-4111-b243-3b3d87726ad9" />
 
 normal member profile - posts
 <img width="1470" alt="Screenshot 2024-12-20 at 13 07 38" src="https://github.com/user-attachments/assets/fe3fc758-7546-4429-ae5b-f787a85f698b" />
@@ -60,3 +60,13 @@ search filters
 
 search results
 <img width="1470" alt="Screenshot 2024-12-20 at 13 16 15" src="https://github.com/user-attachments/assets/6445829b-f687-4278-a234-aa5172605d20" />
+
+SUPER MEMBER SPECIFIC SCREENSHOTS
+profile page
+<img width="1470" alt="Screenshot 2024-12-20 at 13 22 25" src="https://github.com/user-attachments/assets/1f5db410-8aec-4c36-ad09-d10c6cf1c0be" />
+
+add food with nutrients input
+<img width="1470" alt="Screenshot 2024-12-20 at 13 23 01" src="https://github.com/user-attachments/assets/488ed637-2842-44a9-b34f-448573ef4231" />
+
+create exercise
+<img width="1470" alt="Screenshot 2024-12-20 at 13 23 28" src="https://github.com/user-attachments/assets/84338c8b-e9e2-475a-b71a-acce72b079ba" />
