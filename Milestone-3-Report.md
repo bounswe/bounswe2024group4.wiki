@@ -159,9 +159,9 @@ This report summarizes the successful completion of the project, highlights the 
 | 1.2.5.2 Each member shall be able to view other members’ profile pages as well as his/her own including their profile information: that member's profile photo, biography, number of followers, rating, previous posts, workout and diet programs.  | :large_blue_circle: | :large_blue_circle: | :large_blue_circle: |
 | 1.2.5.3 Profile pages of users shall be visible to all unblocked users. | :red_circle: | :red_circle: | :red_circle: |
 
-\* The passwords do not necessarily comply with the secure password.
-\** Images and links are missing.
-\*** Meal bookmark is missing.
+\* The passwords do not necessarily comply with the secure password. \
+\** Images and links are missing. \
+\*** Meal bookmark is missing. \
 \**** Images are missing.
 
 ### API Endpoints
